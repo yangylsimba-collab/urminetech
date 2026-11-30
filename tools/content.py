@@ -6,7 +6,7 @@ TIKTOK = "https://vt.tiktok.com/ZSg6XRrhD/?page=TikTokShop"
 SHOP = "https://urmine.shop"
 FB = "https://www.facebook.com/urminevietnam"
 EMAIL = "jlmcompany2024@gmail.com"
-UPDATED = "2026-11-29"
+UPDATED = "2026-11-30"
 IMG_TRINITY = "https://zvvqxnzyjfzcsinqbdxt.supabase.co/storage/v1/object/public/product-media/dt015-pro/1789982966138-may-vang.webp"
 
 
@@ -1086,7 +1086,7 @@ page(path="/markets/thailand/ipl-face-guide/", crumb="กำจัดขนห�
 <tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td><strong>ไม่ได้</strong></td><td>ผู้ผลิตระบุให้ใช้กับร่างกายเท่านั้น (ไม่ใช้กับใบหน้าและบิกินี)</td></tr>
 </tbody></table></div>
 <p>ราคาและสเปกจาก <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) เป็นราคาโปรโมชันในเวียดนาม ยังไม่มีราคาเงินบาทและผู้จำหน่ายอย่างเป็นทางการในประเทศไทยที่ยืนยันแล้ว ทุกรุ่นรับประกัน 24 เดือนเมื่อซื้อจากช่องทางทางการ อ่าน<a href="/manuals/">คู่มือ</a>ก่อนใช้ครั้งแรก</p>
-<p>ดูเพิ่มเติม: <a href="/markets/thailand/ipl-underarm-guide/">กำจัดขนรักแร้ด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-budget-guide-2026/">เลือกเครื่อง IPL ตามงบประมาณ 2026</a> · <a href="/markets/thailand/urmine-review/">URMINE ดีไหม</a> · ภาษาเวียดนาม: <a href="/guides/triet-long-mat-ria-mep-ipl-tai-nha/">Triệt lông mặt và ria mép bằng IPL</a></p>"""),
+<p>ดูเพิ่มเติม: <a href="/markets/thailand/ipl-underarm-guide/">กำจัดขนรักแร้ด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-budget-guide-2026/">เลือกเครื่อง IPL ตามงบประมาณ 2026</a> · <a href="/markets/thailand/urmine-review/">URMINE ดีไหม</a> · ภาษามลายู: <a href="/markets/malaysia/ipl-face-guide/">Buang bulu muka dengan IPL</a> · ภาษาเวียดนาม: <a href="/guides/triet-long-mat-ria-mep-ipl-tai-nha/">Triệt lông mặt và ria mép bằng IPL</a></p>"""),
            sec("ไม่ควรใช้เมื่อ", "<ul><li>ตั้งครรภ์หรือให้นมบุตร</li><li>มีรอยสัก ปานดำ ไฝสีเข้ม แผล หรือผิวที่ระคายเคืองในบริเวณนั้น</li><li>ผิวไหม้แดดหรือเพิ่งอาบแดด</li><li>ใช้ยาที่ทำให้ไวต่อแสง หรือมีโรคผิวหนัง ควรปรึกษาแพทย์ผิวหนังก่อน</li><li>ผิวคล้ำมาก หรือขนสีบลอนด์อ่อน แดง เทา ขาว (IPL ได้ผลน้อย)</li></ul>")],
      faq=[("กำจัดขนหนวดผู้หญิงด้วยเครื่อง IPL ที่บ้านได้ไหม?", "ได้ ถ้าเครื่องมีโหมดใบหน้าและขนหนวดมีสีเข้มกว่าผิว โกนให้สะอาด เช็ดให้แห้ง สวมแว่นป้องกัน เริ่มที่ระดับต่ำสุด และไม่ยิงบนริมฝีปากสีแดง สำหรับเครื่อง URMINE ใช้ 3–4 ครั้งต่อสัปดาห์ใน 4 สัปดาห์แรกแล้วใช้เพื่อคงสภาพ"),
           ("ใช้ IPL ใกล้ตาหรือกำจัดขนคิ้วได้ไหม?", "ไม่ได้ ห้ามยิง IPL ที่ดวงตา รอบดวงตา เปลือกตา และคิ้ว ให้ทำเฉพาะบริเวณใต้โหนกแก้ม หนวด คาง แนวกราม และจอน"),
@@ -1108,7 +1108,8 @@ page(path="/markets/malaysia/", crumb="Malaysia", parent=("/markets/", "Thị tr
            sec("Perbandingan dengan jenama lain", cards([("Perbandingan", "URMINE vs Ulike, Braun, Philips", "Peranti IPL terbaik untuk di rumah: data pengeluar dengan sumber dan tarikh", "/markets/malaysia/urmine-vs-ulike-braun-philips/"),
                                                    ("Panduan membeli", "Pilih peranti IPL ikut bajet 2026", "Mulakan dengan kawasan badan, kemudian bajet: URMINE dan harga rujukan jenama antarabangsa", "/markets/malaysia/ipl-budget-guide-2026/"),
                                                    ("Ulasan jenama", "Peranti IPL URMINE bagus tak?", "Kelebihan, had dan siapa patut beli, berdasarkan data yang boleh disemak", "/markets/malaysia/urmine-review/"),
-                                                   ("Panduan ikut kawasan", "Buang bulu ketiak dengan IPL di rumah", "Cara guna, jadual, penjagaan selepas rawatan dan pilihan peranti", "/markets/malaysia/ipl-underarm-guide/")]))])
+                                                   ("Panduan ikut kawasan", "Buang bulu ketiak dengan IPL di rumah", "Cara guna, jadual, penjagaan selepas rawatan dan pilihan peranti", "/markets/malaysia/ipl-underarm-guide/"),
+                                                   ("Panduan ikut kawasan", "Buang bulu muka dan misai dengan IPL di rumah", "Kawasan yang boleh dan dilarang, cara guna dan model yang sesuai untuk muka", "/markets/malaysia/ipl-face-guide/")]))])
 
 page(path="/markets/malaysia/urmine-vs-ulike-braun-philips/", crumb="URMINE vs Ulike, Braun, Philips", parent=("/markets/malaysia/", "Malaysia"), eyebrow="Perbandingan", lang="ms", schema="Article",
      title="Peranti IPL terbaik untuk di rumah: perbandingan URMINE Trinity i15 Pro, Ulike Air 10, Braun Silk-expert Pro 5 dan Philips Lumea",
@@ -1253,13 +1254,61 @@ page(path="/markets/malaysia/ipl-underarm-guide/", crumb="Buang bulu ketiak deng
 <tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>19.8J, penyejukan logam 5–15°C, pengeluar menyatakan untuk badan sahaja (bukan muka dan bikini), tiada permukaan nilam. Baca <a href="/manuals/">manual</a> sebelum digunakan pada ketiak</td></tr>
 </tbody></table></div>
 <p>Harga dan spesifikasi daripada <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) ialah harga promosi di Vietnam. Belum ada harga dalam ringgit atau pengedar rasmi di Malaysia yang disahkan. Semua model mempunyai waranti 24 bulan apabila dibeli melalui saluran rasmi.</p>"""),
-           sec("Ketiak sahaja: beli peranti atau pergi ke klinik?", '<p>Jika anda hanya mahu membuang bulu ketiak, pakej IPL ketiak di klinik mungkin lebih menjimatkan daripada membeli peranti. Bandingkan harga pakej di kawasan anda dahulu. Peranti di rumah lebih berbaloi apabila anda juga merawat kawasan lain seperti bikini, lengan, kaki atau muka dan mahu melakukan penyelenggaraan sendiri. Lihat juga: <a href="/markets/malaysia/ipl-budget-guide-2026/">Pilih peranti IPL ikut bajet 2026</a> · <a href="/markets/malaysia/urmine-review/">Peranti IPL URMINE bagus tak?</a> · Bahasa Thai: <a href="/markets/thailand/ipl-underarm-guide/">กำจัดขนรักแร้ด้วย IPL ที่บ้าน</a> · Bahasa Indonesia: <a href="/markets/indonesia/ipl-underarm-guide/">Menghilangkan bulu ketiak dengan IPL</a> · Bahasa Vietnam: <a href="/guides/triet-long-nach-ipl-tai-nha/">Triệt lông nách IPL tại nhà</a></p>'),
+           sec("Ketiak sahaja: beli peranti atau pergi ke klinik?", '<p>Jika anda hanya mahu membuang bulu ketiak, pakej IPL ketiak di klinik mungkin lebih menjimatkan daripada membeli peranti. Bandingkan harga pakej di kawasan anda dahulu. Peranti di rumah lebih berbaloi apabila anda juga merawat kawasan lain seperti bikini, lengan, kaki atau muka dan mahu melakukan penyelenggaraan sendiri. Lihat juga: <a href="/markets/malaysia/ipl-budget-guide-2026/">Pilih peranti IPL ikut bajet 2026</a> · <a href="/markets/malaysia/urmine-review/">Peranti IPL URMINE bagus tak?</a> · <a href="/markets/malaysia/ipl-face-guide/">Buang bulu muka dengan IPL</a> · Bahasa Thai: <a href="/markets/thailand/ipl-underarm-guide/">กำจัดขนรักแร้ด้วย IPL ที่บ้าน</a> · Bahasa Indonesia: <a href="/markets/indonesia/ipl-underarm-guide/">Menghilangkan bulu ketiak dengan IPL</a> · Bahasa Vietnam: <a href="/guides/triet-long-nach-ipl-tai-nha/">Triệt lông nách IPL tại nhà</a></p>'),
            sec("Jangan guna jika", "<ul><li>Hamil atau menyusukan anak.</li><li>Ada tatu, tanda lahir gelap, tahi lalat gelap, luka atau kulit merengsa di kawasan tersebut.</li><li>Kulit terbakar matahari atau baru berjemur.</li><li>Mengambil ubat yang menyebabkan kepekaan terhadap cahaya, atau mempunyai penyakit kulit: rujuk pakar dermatologi dahulu.</li><li>Kulit sangat gelap, atau bulu perang muda, merah, kelabu atau putih (IPL kurang berkesan).</li></ul>")],
      faq=[("Adakah buang bulu ketiak dengan IPL di rumah berkesan?", "Berkesan bagi kebanyakan orang yang mempunyai bulu ketiak hitam atau perang dan kulit cerah hingga sawo matang. IPL melemahkan akar bulu secara beransur-ansur. Untuk peranti URMINE, guna 3–4 kali seminggu selama 4 minggu pertama supaya bulu menjadi jarang dan halus, kemudian teruskan untuk penyelenggaraan."),
           ("Adakah IPL ketiak sakit?", "Ketiak lebih sensitif daripada lengan dan kaki, jadi mungkin terasa panas seperti dipetik getah. Mulakan pada tahap 1–2 dan gunakan peranti dengan permukaan nilam sejuk seperti URMINE Trinity i15 Pro (2°C) atau Nova P5 (4–15°C) untuk mengurangkan rasa panas."),
           ("Bila boleh pakai deodoran selepas IPL?", "Tunggu 12–24 jam sebelum memakai deodoran yang mengandungi alkohol atau pewangi. Sebelum rawatan, cuci deodoran dan keringkan kulit."),
           ("Ketiak gelap boleh guna IPL?", "IPL tidak sesuai untuk kulit yang sangat gelap. Jika kulit ketiak lebih gelap daripada kawasan sekitar, uji pada tahap rendah di kawasan kecil dan perhatikan kulit. Berhenti jika terasa sakit luar biasa atau merengsa. Jangan menyinar pada tahi lalat gelap, luka atau kulit yang merengsa."),
           ("Model URMINE mana yang sesuai untuk ketiak?", "URMINE Trinity i15 Pro (4,200,000 ₫ di Vietnam) paling sesuai untuk bulu ketiak yang kasar dengan 27J, mod PHR 4 denyut dan nilam 2°C. Nova P5 (2,550,000 ₫) ialah pilihan lebih jimat dengan nilam 4–15°C dan boleh digunakan untuk muka dan bikini.")])
+
+page(path="/markets/malaysia/ipl-face-guide/", crumb="Buang bulu muka dan misai dengan IPL di rumah", parent=("/markets/malaysia/", "Malaysia"), eyebrow="Panduan ikut kawasan", lang="ms", schema="Article",
+     title="Buang bulu muka dan misai dengan peranti IPL di rumah: kawasan yang boleh, cara guna dan pilihan peranti",
+     desc="Cara buang bulu muka, misai atas bibir, dagu dan jambang dengan IPL di rumah: kawasan sekitar mata yang dilarang, mod muka, tahap tenaga permulaan, jadual, penjagaan kulit dan model URMINE yang boleh digunakan pada muka.",
+     h1="Buang bulu muka dan misai dengan peranti IPL di rumah",
+     answer="Bulu misai atas bibir, dagu, garis rahang dan jambang boleh dibuang dengan peranti IPL yang mempunyai mod muka, tetapi jangan sekali-kali menyinar pada mata, sekitar mata dan kening. Cukur dengan bersih, keringkan kulit, pakai cermin mata pelindung, pilih mod muka dan mulakan pada tahap paling rendah. Untuk peranti URMINE, guna 3–4 kali seminggu selama 4 minggu pertama, kemudian teruskan untuk penyelenggaraan. Selepas rawatan, elakkan produk yang mengandungi alkohol, AHA, BHA atau retinol selama 12–24 jam dan sapukan pelindung matahari SPF 30+. Model yang boleh digunakan pada muka ialah URMINE Trinity i15 Pro (mod muka, nilam 2°C) dan Nova P5 (nilam 4–15°C); URMINE Ice Cooling tidak digunakan pada muka. Bulu roma halus dan berwarna cerah pada muka biasanya kurang bertindak balas terhadap IPL.",
+     body=[sec("Kawasan muka yang boleh dan yang perlu dielakkan", """<div class="table-scroll"><table><thead><tr><th>Kawasan</th><th>IPL di rumah</th><th>Perhatian</th></tr></thead><tbody>
+<tr><td>Misai (atas bibir)</td><td>Boleh, dengan peranti yang ada mod muka</td><td>Jangan sinar pada bahagian merah bibir (mukosa). Rapatkan bibir supaya kulit tegang</td></tr>
+<tr><td>Dagu, garis rahang</td><td>Boleh</td><td>Bulu biasanya kasar; guna tahap rendah dalam 2–3 minggu pertama</td></tr>
+<tr><td>Jambang, pipi (di bawah tulang pipi)</td><td>Boleh</td><td>Hanya di bawah tulang pipi, jauh dari mata</td></tr>
+<tr><td>Sekitar mata, kelopak mata, kening</td><td><strong>Tidak boleh</strong></td><td>Cahaya berintensiti tinggi boleh membahayakan mata</td></tr>
+<tr><td>Dalam hidung, dalam telinga, bahagian merah bibir</td><td><strong>Tidak boleh</strong></td><td>Ini mukosa, bukan kulit luar</td></tr>
+<tr><td>Tahi lalat, tanda lahir gelap, jerawat meradang atau luka</td><td><strong>Tidak boleh</strong></td><td>Tutup atau langkau kawasan tersebut</td></tr>
+</tbody></table></div>"""),
+           sec("Langkah buang bulu muka di rumah", """<ol>
+<li><strong>Uji dahulu pada kawasan kecil</strong> (contohnya hujung dagu) pada tahap paling rendah, kemudian tunggu 24 jam untuk melihat sama ada kulit merah atau pedih berpanjangan.</li>
+<li><strong>Cukur dengan bersih</strong> menggunakan pisau cukur muka. Jangan cabut, wax atau guna krim penghilang bulu, kerana IPL memerlukan akar bulu yang masih ada dalam folikel.</li>
+<li><strong>Tanggalkan solekan, cuci muka dan keringkan:</strong> tiada krim, pelindung matahari atau solekan pada kawasan yang dirawat.</li>
+<li><strong>Pakai cermin mata pelindung</strong> yang disertakan bersama peranti.</li>
+<li><strong>Pilih mod muka</strong> dan mulakan pada tahap 1. Kulit muka lebih nipis daripada lengan dan kaki, jadi naikkan tahap dengan lebih perlahan.</li>
+<li><strong>Letakkan peranti tegak 90°</strong> supaya tetingkap cahaya rapat pada kulit, satu denyar bagi setiap tempat dalam satu pusingan. Untuk misai, rapatkan bibir supaya kulit rata dan tegang.</li>
+<li><strong>Berhenti</strong> jika terasa sakit luar biasa, melepuh atau kulit merengsa.</li>
+</ol>"""),
+           sec("Jadual dan penjagaan selepas rawatan", """<ul>
+<li><strong>4 minggu pertama:</strong> 3–4 kali seminggu (cadangan URMINE), kemudian guna untuk penyelenggaraan apabila bulu semakin jarang.</li>
+<li><strong>Penjagaan kulit:</strong> tunggu 12–24 jam sebelum menggunakan serum yang mengandungi AHA, BHA, retinol atau toner beralkohol. Solekan nipis boleh dipakai apabila kemerahan hilang.</li>
+<li><strong>Matahari:</strong> elakkan matahari 48 jam selepas rawatan dan sapukan pelindung matahari SPF 30+ setiap pagi, kerana muka paling kerap terdedah kepada matahari.</li>
+<li><strong>Jika kulit sedikit merah:</strong> tuam sejuk atau sapukan gel lidah buaya tanpa pewangi.</li>
+</ul>"""),
+           sec("Siapa mungkin mendapat hasil kurang daripada jangkaan", """<ul>
+<li><strong>Bulu roma halus berwarna cerah:</strong> bulu muka yang halus, perang atau sangat cerah mempunyai sedikit melanin, jadi IPL kurang berkesan. Misai hitam atau bulu dagu gelap bertindak balas lebih baik.</li>
+<li><strong>Kulit sangat gelap:</strong> IPL kurang sesuai. Uji pada tahap rendah di kawasan kecil atau rujuk pakar dermatologi.</li>
+<li><strong>Bulu muka banyak atau bertambah dengan cepat secara luar biasa</strong> (contohnya bulu dagu kasar dan tebal pada wanita): mungkin berkaitan hormon. Jumpa doktor untuk mengetahui puncanya; IPL hanya mengurangkan bulu, bukan merawat punca.</li>
+<li><strong>Kulit yang sedang dirawat:</strong> jika anda mengambil ubat jerawat, ubat yang menyebabkan kepekaan terhadap cahaya, atau baru membuat peel kulit, rujuk doktor sebelum menggunakan.</li>
+</ul>"""),
+           sec("Model URMINE mana yang boleh digunakan pada muka", """<div class="table-scroll"><table><thead><tr><th>Model</th><th>Harga di Vietnam</th><th>Untuk muka</th><th>Ciri berkaitan</th></tr></thead><tbody>
+<tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4,200,000 ₫</td><td>Boleh (mod muka)</td><td>Tahap tenaga 1–5, nilam 16.6 cm² sejuk 2°C sehingga 60 minit, aplikasi CTONE membantu menjejak jadual</td></tr>
+<tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2,550,000 ₫</td><td>Boleh</td><td>22J IPL lampu berkembar, nilam 4–15°C, aplikasi CTONE</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td><strong>Tidak boleh</strong></td><td>Pengeluar menyatakan untuk badan sahaja (bukan muka dan bikini)</td></tr>
+</tbody></table></div>
+<p>Harga dan spesifikasi daripada <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) ialah harga promosi di Vietnam. Belum ada harga dalam ringgit atau pengedar rasmi di Malaysia yang disahkan. Semua model mempunyai waranti 24 bulan apabila dibeli melalui saluran rasmi. Baca <a href="/manuals/">manual</a> sebelum penggunaan pertama.</p>
+<p>Lihat juga: <a href="/markets/malaysia/ipl-underarm-guide/">Buang bulu ketiak dengan IPL di rumah</a> · <a href="/markets/malaysia/ipl-budget-guide-2026/">Pilih peranti IPL ikut bajet 2026</a> · <a href="/markets/malaysia/urmine-review/">Peranti IPL URMINE bagus tak?</a> · Bahasa Thai: <a href="/markets/thailand/ipl-face-guide/">กำจัดขนหน้าด้วย IPL ที่บ้าน</a> · Bahasa Vietnam: <a href="/guides/triet-long-mat-ria-mep-ipl-tai-nha/">Triệt lông mặt và ria mép bằng IPL</a></p>"""),
+           sec("Jangan guna jika", "<ul><li>Hamil atau menyusukan anak.</li><li>Ada tatu, tanda lahir gelap, tahi lalat gelap, luka atau kulit merengsa di kawasan tersebut.</li><li>Kulit terbakar matahari atau baru berjemur.</li><li>Mengambil ubat yang menyebabkan kepekaan terhadap cahaya, atau mempunyai penyakit kulit: rujuk pakar dermatologi dahulu.</li><li>Kulit sangat gelap, atau bulu perang muda, merah, kelabu atau putih (IPL kurang berkesan).</li></ul>")],
+     faq=[("Boleh buang misai wanita dengan peranti IPL di rumah?", "Boleh, jika peranti mempunyai mod muka dan bulu misai lebih gelap daripada kulit. Cukur dengan bersih, keringkan kulit, pakai cermin mata pelindung, mulakan pada tahap paling rendah dan jangan sinar pada bahagian merah bibir. Untuk peranti URMINE, guna 3–4 kali seminggu selama 4 minggu pertama, kemudian teruskan untuk penyelenggaraan."),
+          ("Boleh guna IPL dekat mata atau pada kening?", "Tidak boleh. Jangan sinar IPL pada mata, sekitar mata, kelopak mata dan kening. Rawat hanya kawasan di bawah tulang pipi, misai, dagu, garis rahang dan jambang."),
+          ("Bulu roma pada muka boleh dibuang dengan IPL?", "Bulu roma yang halus dan berwarna cerah mempunyai sedikit melanin, jadi biasanya kurang bertindak balas terhadap IPL. IPL lebih berkesan pada bulu gelap seperti misai hitam atau bulu dagu."),
+          ("Adakah IPL pada muka membuat bulu tumbuh lebih lebat?", "IPL melemahkan akar bulu, jadi bulu yang tumbuh semula menjadi lebih jarang dan halus dari semasa ke semasa. Jika bulu muka tumbuh banyak atau bertambah dengan cepat secara luar biasa, jumpa doktor kerana mungkin berkaitan hormon."),
+          ("Model URMINE mana yang boleh digunakan pada muka?", "URMINE Trinity i15 Pro (4,200,000 ₫ di Vietnam, ada mod muka, nilam 2°C) dan URMINE Nova P5 (2,550,000 ₫, nilam 4–15°C) boleh digunakan pada muka. URMINE Ice Cooling (1,550,000 ₫) untuk badan sahaja, bukan untuk muka dan bikini.")])
 
 page(path="/markets/indonesia/", crumb="Indonesia", parent=("/markets/", "Thị trường"), eyebrow="Indonesia", lang="id",
      title="Alat IPL rumahan URMINE: Trinity i15 Pro, spesifikasi, cara pakai, garansi",
