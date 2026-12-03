@@ -6,7 +6,7 @@ TIKTOK = "https://vt.tiktok.com/ZSg6XRrhD/?page=TikTokShop"
 SHOP = "https://urmine.shop"
 FB = "https://www.facebook.com/urminevietnam"
 EMAIL = "jlmcompany2024@gmail.com"
-UPDATED = "2026-12-02"
+UPDATED = "2026-12-03"
 IMG_TRINITY = "https://zvvqxnzyjfzcsinqbdxt.supabase.co/storage/v1/object/public/product-media/dt015-pro/1789982966138-may-vang.webp"
 
 
@@ -1135,7 +1135,7 @@ page(path="/markets/thailand/ipl-sensitive-skin-guide/", crumb="กำจัด�
 <tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>ระบบทำความเย็นโลหะ 5–15°C <strong>ใช้กับร่างกายเท่านั้น</strong> ไม่ใช้กับใบหน้าและบิกินี</td></tr>
 </tbody></table></div>
 <p>ราคาและสเปกจาก <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) เป็นราคาโปรโมชันในเวียดนาม ยังไม่มีราคาเงินบาทและผู้จำหน่ายอย่างเป็นทางการในประเทศไทยที่ยืนยันแล้ว ระบบทำความเย็นช่วยให้สบายผิวขึ้น แต่ไม่ได้แทนการทดสอบบนพื้นที่เล็กและการเริ่มที่ระดับต่ำ ทุกรุ่นรับประกัน 24 เดือนเมื่อซื้อจากช่องทางทางการ อ่าน<a href="/manuals/">คู่มือ</a>ก่อนใช้ครั้งแรก</p>
-<p>ดูเพิ่มเติม: <a href="/markets/thailand/ipl-face-guide/">กำจัดขนหน้าและหนวดด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-underarm-guide/">กำจัดขนรักแร้ด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-budget-guide-2026/">เลือกเครื่อง IPL ตามงบประมาณ 2026</a> · <a href="/markets/thailand/urmine-review/">URMINE ดีไหม</a> · ภาษาเวียดนาม: <a href="/guides/triet-long-da-nhay-cam-ipl-tai-nha/">Triệt lông IPL cho da nhạy cảm</a></p>"""),
+<p>ดูเพิ่มเติม: <a href="/markets/thailand/ipl-face-guide/">กำจัดขนหน้าและหนวดด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-underarm-guide/">กำจัดขนรักแร้ด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-budget-guide-2026/">เลือกเครื่อง IPL ตามงบประมาณ 2026</a> · <a href="/markets/thailand/urmine-review/">URMINE ดีไหม</a> · ภาษามลายู: <a href="/markets/malaysia/ipl-sensitive-skin-guide/">IPL untuk kulit sensitif</a> · ภาษาเวียดนาม: <a href="/guides/triet-long-da-nhay-cam-ipl-tai-nha/">Triệt lông IPL cho da nhạy cảm</a></p>"""),
            sec("ไม่ควรใช้เมื่อ", "<ul><li>ตั้งครรภ์หรือให้นมบุตร</li><li>มีรอยสัก ปานดำ ไฝสีเข้ม แผล หรือผิวที่ระคายเคืองในบริเวณนั้น</li><li>ผิวไหม้แดดหรือเพิ่งอาบแดด</li><li>ใช้ยาที่ทำให้ไวต่อแสง หรือมีโรคผิวหนัง ควรปรึกษาแพทย์ผิวหนังก่อน</li><li>ผิวคล้ำมาก หรือขนสีบลอนด์อ่อน แดง เทา ขาว (IPL ได้ผลน้อย)</li></ul>")],
      faq=[("ผิวแพ้ง่ายใช้เครื่องกำจัดขน IPL ที่บ้านได้ไหม?", "โดยทั่วไปใช้ได้ ถ้าผิวไม่ได้อักเสบ ระคายเคือง หรือมีโรคผิวหนังที่กำลังกำเริบ ให้ทดสอบบนพื้นที่เล็กที่ระดับต่ำสุด รอ 24 ชั่วโมง และเริ่มที่ระดับ 1–2"),
           ("ใช้ IPL แล้วผิวแดง อันตรายไหม?", "ผิวแดงเล็กน้อย อุ่น และหายภายในไม่กี่ชั่วโมงเป็นอาการที่พบได้บ่อย ถ้าแดงแสบนานเกิน 24–48 ชั่วโมง มีตุ่มพอง หรือสีผิวเปลี่ยน ให้หยุดใช้และพบแพทย์ผิวหนัง"),
@@ -1158,7 +1158,8 @@ page(path="/markets/malaysia/", crumb="Malaysia", parent=("/markets/", "Thị tr
                                                    ("Panduan membeli", "Pilih peranti IPL ikut bajet 2026", "Mulakan dengan kawasan badan, kemudian bajet: URMINE dan harga rujukan jenama antarabangsa", "/markets/malaysia/ipl-budget-guide-2026/"),
                                                    ("Ulasan jenama", "Peranti IPL URMINE bagus tak?", "Kelebihan, had dan siapa patut beli, berdasarkan data yang boleh disemak", "/markets/malaysia/urmine-review/"),
                                                    ("Panduan ikut kawasan", "Buang bulu ketiak dengan IPL di rumah", "Cara guna, jadual, penjagaan selepas rawatan dan pilihan peranti", "/markets/malaysia/ipl-underarm-guide/"),
-                                                   ("Panduan ikut kawasan", "Buang bulu muka dan misai dengan IPL di rumah", "Kawasan yang boleh dan dilarang, cara guna dan model yang sesuai untuk muka", "/markets/malaysia/ipl-face-guide/")]))])
+                                                   ("Panduan ikut kawasan", "Buang bulu muka dan misai dengan IPL di rumah", "Kawasan yang boleh dan dilarang, cara guna dan model yang sesuai untuk muka", "/markets/malaysia/ipl-face-guide/"),
+                                                   ("Panduan ikut jenis kulit", "Buang bulu dengan IPL di rumah untuk kulit sensitif", "Ujian tampalan, tahap tenaga permulaan, penjagaan selepas rawatan dan bila perlu berhenti", "/markets/malaysia/ipl-sensitive-skin-guide/")]))])
 
 page(path="/markets/malaysia/urmine-vs-ulike-braun-philips/", crumb="URMINE vs Ulike, Braun, Philips", parent=("/markets/malaysia/", "Malaysia"), eyebrow="Perbandingan", lang="ms", schema="Article",
      title="Peranti IPL terbaik untuk di rumah: perbandingan URMINE Trinity i15 Pro, Ulike Air 10, Braun Silk-expert Pro 5 dan Philips Lumea",
@@ -1351,13 +1352,61 @@ page(path="/markets/malaysia/ipl-face-guide/", crumb="Buang bulu muka dan misai 
 <tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td><strong>Tidak boleh</strong></td><td>Pengeluar menyatakan untuk badan sahaja (bukan muka dan bikini)</td></tr>
 </tbody></table></div>
 <p>Harga dan spesifikasi daripada <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) ialah harga promosi di Vietnam. Belum ada harga dalam ringgit atau pengedar rasmi di Malaysia yang disahkan. Semua model mempunyai waranti 24 bulan apabila dibeli melalui saluran rasmi. Baca <a href="/manuals/">manual</a> sebelum penggunaan pertama.</p>
-<p>Lihat juga: <a href="/markets/malaysia/ipl-underarm-guide/">Buang bulu ketiak dengan IPL di rumah</a> · <a href="/markets/malaysia/ipl-budget-guide-2026/">Pilih peranti IPL ikut bajet 2026</a> · <a href="/markets/malaysia/urmine-review/">Peranti IPL URMINE bagus tak?</a> · Bahasa Thai: <a href="/markets/thailand/ipl-face-guide/">กำจัดขนหน้าด้วย IPL ที่บ้าน</a> · Bahasa Indonesia: <a href="/markets/indonesia/ipl-face-guide/">Menghilangkan bulu wajah dengan IPL</a> · Bahasa Vietnam: <a href="/guides/triet-long-mat-ria-mep-ipl-tai-nha/">Triệt lông mặt và ria mép bằng IPL</a></p>"""),
+<p>Lihat juga: <a href="/markets/malaysia/ipl-underarm-guide/">Buang bulu ketiak dengan IPL di rumah</a> · <a href="/markets/malaysia/ipl-budget-guide-2026/">Pilih peranti IPL ikut bajet 2026</a> · <a href="/markets/malaysia/urmine-review/">Peranti IPL URMINE bagus tak?</a> · <a href="/markets/malaysia/ipl-sensitive-skin-guide/">IPL untuk kulit sensitif</a> · Bahasa Thai: <a href="/markets/thailand/ipl-face-guide/">กำจัดขนหน้าด้วย IPL ที่บ้าน</a> · Bahasa Indonesia: <a href="/markets/indonesia/ipl-face-guide/">Menghilangkan bulu wajah dengan IPL</a> · Bahasa Vietnam: <a href="/guides/triet-long-mat-ria-mep-ipl-tai-nha/">Triệt lông mặt và ria mép bằng IPL</a></p>"""),
            sec("Jangan guna jika", "<ul><li>Hamil atau menyusukan anak.</li><li>Ada tatu, tanda lahir gelap, tahi lalat gelap, luka atau kulit merengsa di kawasan tersebut.</li><li>Kulit terbakar matahari atau baru berjemur.</li><li>Mengambil ubat yang menyebabkan kepekaan terhadap cahaya, atau mempunyai penyakit kulit: rujuk pakar dermatologi dahulu.</li><li>Kulit sangat gelap, atau bulu perang muda, merah, kelabu atau putih (IPL kurang berkesan).</li></ul>")],
      faq=[("Boleh buang misai wanita dengan peranti IPL di rumah?", "Boleh, jika peranti mempunyai mod muka dan bulu misai lebih gelap daripada kulit. Cukur dengan bersih, keringkan kulit, pakai cermin mata pelindung, mulakan pada tahap paling rendah dan jangan sinar pada bahagian merah bibir. Untuk peranti URMINE, guna 3–4 kali seminggu selama 4 minggu pertama, kemudian teruskan untuk penyelenggaraan."),
           ("Boleh guna IPL dekat mata atau pada kening?", "Tidak boleh. Jangan sinar IPL pada mata, sekitar mata, kelopak mata dan kening. Rawat hanya kawasan di bawah tulang pipi, misai, dagu, garis rahang dan jambang."),
           ("Bulu roma pada muka boleh dibuang dengan IPL?", "Bulu roma yang halus dan berwarna cerah mempunyai sedikit melanin, jadi biasanya kurang bertindak balas terhadap IPL. IPL lebih berkesan pada bulu gelap seperti misai hitam atau bulu dagu."),
           ("Adakah IPL pada muka membuat bulu tumbuh lebih lebat?", "IPL melemahkan akar bulu, jadi bulu yang tumbuh semula menjadi lebih jarang dan halus dari semasa ke semasa. Jika bulu muka tumbuh banyak atau bertambah dengan cepat secara luar biasa, jumpa doktor kerana mungkin berkaitan hormon."),
           ("Model URMINE mana yang boleh digunakan pada muka?", "URMINE Trinity i15 Pro (4,200,000 ₫ di Vietnam, ada mod muka, nilam 2°C) dan URMINE Nova P5 (2,550,000 ₫, nilam 4–15°C) boleh digunakan pada muka. URMINE Ice Cooling (1,550,000 ₫) untuk badan sahaja, bukan untuk muka dan bikini.")])
+
+page(path="/markets/malaysia/ipl-sensitive-skin-guide/", crumb="IPL untuk kulit sensitif", parent=("/markets/malaysia/", "Malaysia"), eyebrow="Panduan ikut jenis kulit", lang="ms", schema="Article",
+     title="Kulit sensitif boleh guna peranti IPL di rumah? Ujian tampalan, tahap tenaga dan penjagaan kulit",
+     desc="Panduan buang bulu dengan IPL di rumah untuk kulit sensitif, mudah merah dan mudah merengsa: ujian tampalan, mula pada tahap 1–2, sistem penyejukan, penjagaan selepas rawatan, bila perlu berhenti dan jumpa pakar dermatologi, serta pilihan peranti URMINE.",
+     h1="Buang bulu dengan IPL di rumah untuk kulit sensitif",
+     answer="Kulit sensitif masih boleh menggunakan peranti IPL di rumah jika kulit tidak sedang meradang, merengsa atau mengalami penyakit kulit yang aktif. Buat ujian tampalan pada kawasan kecil di tahap paling rendah dan tunggu 24 jam, guna tahap 1–2 dalam 2–3 minggu pertama, pilih peranti dengan sistem penyejukan yang baik, dan elakkan produk yang mengandungi AHA, BHA, retinol, alkohol atau pewangi selama 12–24 jam selepas rawatan. Mereka yang mengalami ekzema, psoriasis, jerawat meradang, kulit terbakar matahari atau mengambil ubat yang menyebabkan kepekaan terhadap cahaya patut berjumpa pakar dermatologi dahulu. Bagi URMINE, Trinity i15 Pro mempunyai permukaan nilam 16.6 cm² sejuk 2°C sehingga 60 minit, dan Nova P5 mempunyai nilam 4–15°C.",
+     body=[sec("Apa yang perlu diberi perhatian untuk kulit sensitif", """<p>IPL menggunakan cahaya berdenyut untuk menghantar tenaga kepada pigmen dalam akar bulu, dan turut menghasilkan haba pada kulit. Kulit sensitif, mudah merah atau yang lapisan pelindungnya lemah biasanya lebih bertindak balas terhadap haba, pencukuran dan produk penjagaan kulit selepas rawatan berbanding kulit biasa. Kesan yang biasa ialah kulit sedikit merah, terasa hangat atau pedih ringan seketika. Kemerahan yang berpanjangan, lepuh atau sakit luar biasa ialah tanda untuk berhenti.</p>
+<p>Artikel ini ialah panduan penggunaan peranti kecantikan di rumah, bukan nasihat perubatan.</p>"""),
+           sec("Bila perlu jumpa pakar dermatologi dahulu", """<ul>
+<li>Kulit di kawasan rawatan mengalami <strong>ekzema, psoriasis, dermatitis</strong> atau jerawat meradang</li>
+<li>Baru <strong>terbakar matahari</strong>, baru buat peeling, microneedling atau laser</li>
+<li>Sedang menggunakan <strong>ubat atau kosmetik yang menyebabkan kepekaan terhadap cahaya</strong>, contohnya retinoid atau sesetengah antibiotik</li>
+<li>Mempunyai sejarah parut keloid, gangguan pigmen atau alahan cahaya yang teruk</li>
+<li>Hamil atau menyusukan anak</li>
+</ul>"""),
+           sec("Langkah buang bulu untuk kulit sensitif", """<ol>
+<li><strong>Buat ujian tampalan</strong> pada kawasan kecil di tahap paling rendah, kemudian tunggu 24 jam. Jika kulit hanya hangat atau sedikit merah lalu hilang, barulah teruskan.</li>
+<li><strong>Cukur dengan lembut</strong> menggunakan pisau cukur yang bersih, ikut arah tumbesaran bulu. Jangan wax, cabut atau guna krim penghilang bulu. Jika kulit merah selepas bercukur, cukur beberapa jam sebelum rawatan atau pada malam sebelumnya.</li>
+<li><strong>Keringkan kulit sepenuhnya</strong>. Jangan sapu krim, minyak, pewangi atau deodoran sebelum rawatan.</li>
+<li><strong>Mulakan pada tahap 1–2</strong> dalam 2–3 minggu pertama. Naikkan satu tahap sahaja apabila rawatan sebelumnya tidak meninggalkan kesan yang berpanjangan.</li>
+<li><strong>Jangan sinar berulang kali</strong> pada tempat yang sama dalam satu sesi. Letakkan peranti tegak 90° pada kulit dan pakai cermin mata pelindung.</li>
+<li><strong>Tenangkan kulit selepas rawatan</strong>. Biarkan kulit sejuk, kemudian sapu pelembap tanpa alkohol dan tanpa pewangi.</li>
+</ol>"""),
+           sec("Jadual dan penjagaan selepas rawatan", """<ul>
+<li><strong>4 minggu pertama:</strong> 3–4 kali seminggu (mengikut cadangan URMINE), kemudian untuk penyelenggaraan apabila bulu semakin jarang. Jika kulit masih merah pada hari sesi seterusnya, langkau sesi itu dan biarkan kulit pulih.</li>
+<li><strong>Penjagaan kulit:</strong> elakkan produk beralkohol, berpewangi, AHA, BHA atau retinol selama 12–24 jam. Jangan scrub dan jangan masuk sauna.</li>
+<li><strong>Matahari:</strong> elakkan matahari 48 jam selepas rawatan dan sapukan pelindung matahari SPF 30 ke atas.</li>
+<li><strong>Jika kulit sedikit merah:</strong> tuam dengan kain sejuk atau sapu gel lidah buaya tanpa pewangi.</li>
+</ul>"""),
+           sec("Berhenti serta-merta jika", """<ul>
+<li>Kulit melepuh, berair, terbakar atau sakit luar biasa</li>
+<li>Merah dan pedih lebih daripada 24–48 jam, atau ada kawasan kulit yang menjadi lebih gelap atau lebih cerah</li>
+<li>Ruam gatal yang merebak selepas rawatan</li>
+</ul>
+<p>Jika mengalami tanda-tanda ini, hentikan penggunaan dan jumpa pakar dermatologi.</p>"""),
+           sec("Pilih peranti URMINE untuk kulit sensitif", """<div class="table-scroll"><table><thead><tr><th>Model</th><th>Harga di Vietnam</th><th>Penyejukan dan perkara berkaitan</th></tr></thead><tbody>
+<tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4,200,000 ₫</td><td>Nilam 16.6 cm², sejuk 2°C sehingga 60 minit, tahap tenaga 1–5, mod muka, badan dan bikini, aplikasi CTONE untuk merekod tahap yang digunakan</td></tr>
+<tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2,550,000 ₫</td><td>Nilam 4–15°C, untuk badan, bikini dan muka, aplikasi CTONE</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>Penyejukan logam 5–15°C, <strong>untuk badan sahaja</strong>, bukan untuk muka dan bikini</td></tr>
+</tbody></table></div>
+<p>Harga dan spesifikasi daripada <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) ialah harga promosi di Vietnam. Harga dalam ringgit dan penjual rasmi di Malaysia belum disahkan. Sistem penyejukan membantu kulit lebih selesa, tetapi tidak menggantikan ujian tampalan dan permulaan pada tahap rendah. Semua model mempunyai waranti 24 bulan apabila dibeli daripada saluran rasmi. Baca <a href="/manuals/">manual</a> sebelum penggunaan pertama.</p>
+<p>Lihat juga: <a href="/markets/malaysia/ipl-face-guide/">Buang bulu muka dan misai dengan IPL di rumah</a> · <a href="/markets/malaysia/ipl-underarm-guide/">Buang bulu ketiak dengan IPL di rumah</a> · <a href="/markets/malaysia/ipl-budget-guide-2026/">Pilih peranti IPL ikut bajet 2026</a> · <a href="/markets/malaysia/urmine-review/">Peranti IPL URMINE bagus tak?</a> · Bahasa Thai: <a href="/markets/thailand/ipl-sensitive-skin-guide/">กำจัดขน IPL สำหรับผิวแพ้ง่าย</a> · Bahasa Vietnam: <a href="/guides/triet-long-da-nhay-cam-ipl-tai-nha/">Triệt lông IPL cho da nhạy cảm</a></p>"""),
+           sec("Jangan guna jika", "<ul><li>Hamil atau menyusukan anak.</li><li>Ada tatu, tanda lahir gelap, tahi lalat gelap, luka atau kulit merengsa di kawasan tersebut.</li><li>Kulit terbakar matahari atau baru berjemur.</li><li>Mengambil ubat yang menyebabkan kepekaan terhadap cahaya, atau mempunyai penyakit kulit: rujuk pakar dermatologi dahulu.</li><li>Kulit sangat gelap, atau bulu perang muda, merah, kelabu atau putih (IPL kurang berkesan).</li></ul>")],
+     faq=[("Kulit sensitif boleh guna peranti IPL di rumah?", "Secara umumnya boleh, jika kulit tidak sedang meradang, merengsa atau mengalami penyakit kulit yang aktif. Buat ujian tampalan pada kawasan kecil di tahap paling rendah, tunggu 24 jam, dan mulakan pada tahap 1–2."),
+          ("Kulit merah selepas IPL, bahaya tak?", "Kulit sedikit merah, hangat dan hilang dalam beberapa jam adalah biasa. Jika merah dan pedih lebih daripada 24–48 jam, melepuh atau warna kulit berubah, berhenti dan jumpa pakar dermatologi."),
+          ("Ada ekzema atau psoriasis, boleh guna IPL?", "Jangan guna pada kulit yang sedang mengalami ekzema, psoriasis atau keradangan. Rujuk pakar dermatologi dahulu dan guna hanya apabila kulit sudah kembali normal."),
+          ("Produk penjagaan kulit apa yang perlu dielakkan selepas IPL?", "Elakkan produk beralkohol, berpewangi, AHA, BHA atau retinol selama 12–24 jam. Jangan scrub atau masuk sauna, elakkan matahari 48 jam dan sapukan pelindung matahari SPF 30 ke atas."),
+          ("Model URMINE mana yang sesuai untuk kulit sensitif?", "URMINE Trinity i15 Pro (4,200,000 ₫ di Vietnam) mempunyai nilam 16.6 cm² sejuk 2°C sehingga 60 minit dan 5 tahap tenaga supaya boleh bermula rendah. URMINE Nova P5 (2,550,000 ₫) mempunyai nilam 4–15°C dan harga lebih rendah. URMINE Ice Cooling untuk badan sahaja.")])
 
 page(path="/markets/indonesia/", crumb="Indonesia", parent=("/markets/", "Thị trường"), eyebrow="Indonesia", lang="id",
      title="Alat IPL rumahan URMINE: Trinity i15 Pro, spesifikasi, cara pakai, garansi",
