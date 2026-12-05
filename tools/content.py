@@ -6,7 +6,7 @@ TIKTOK = "https://vt.tiktok.com/ZSg6XRrhD/?page=TikTokShop"
 SHOP = "https://urmine.shop"
 FB = "https://www.facebook.com/urminevietnam"
 EMAIL = "jlmcompany2024@gmail.com"
-UPDATED = "2026-12-04"
+UPDATED = "2026-12-05"
 IMG_TRINITY = "https://zvvqxnzyjfzcsinqbdxt.supabase.co/storage/v1/object/public/product-media/dt015-pro/1789982966138-may-vang.webp"
 
 
@@ -412,7 +412,7 @@ page(path="/guides/triet-long-cho-nam-ipl-tai-nha/", crumb="Triệt lông cho na
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2.550.000 ₫</td><td>22J, 78W, IPL tia kép, sapphire 4–15°C, số xung không giới hạn, app CTONE</td></tr>
 <tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>19,8J, 35W, IPL 1 tia, làm lạnh kim loại 5–15°C, 999.900 xung; chỉ dành cho body, phù hợp tay chân lông không quá dày</td></tr>
 </tbody></table></div>
-<p>Giá và thông số theo <a href="https://urmine.shop">urmine.shop</a> (18/10/2026). Cả ba máy được bảo hành 24 tháng khi mua tại kênh chính thức. Đọc <a href="/manuals/">sách hướng dẫn</a> trước buổi triệt đầu tiên. Nếu muốn so sánh với thương hiệu khác, xem <a href="/compare/">các trang so sánh</a>.</p>"""),
+<p>Giá và thông số theo <a href="https://urmine.shop">urmine.shop</a> (18/10/2026). Cả ba máy được bảo hành 24 tháng khi mua tại kênh chính thức. Đọc <a href="/manuals/">sách hướng dẫn</a> trước buổi triệt đầu tiên. Nếu muốn so sánh với thương hiệu khác, xem <a href="/compare/">các trang so sánh</a>. Bản tiếng Thái: <a href="/markets/thailand/ipl-men-guide/">กำจัดขน IPL สำหรับผู้ชาย</a>.</p>"""),
            sec("Không triệt khi", AVOID_VI),
            STORES_VI],
      faq=[("Nam giới có dùng máy triệt lông IPL tại nhà được không?", "Được. IPL tác động lên melanin trong sợi lông, không phân biệt nam hay nữ. Nam giới có lông đen hoặc nâu và da sáng đến ngăm thường đáp ứng tốt ở ngực, bụng, lưng, tay, chân và nách."),
@@ -894,7 +894,8 @@ page(path="/markets/thailand/", crumb="ประเทศไทย", parent=("/m
                                                    ("รีวิวแบรนด์", "เครื่องกำจัดขน URMINE ดีไหม?", "จุดเด่น ข้อจำกัด และใครควรซื้อ จากข้อมูลที่ตรวจสอบได้", "/markets/thailand/urmine-review/"),
                                                    ("คู่มือตามบริเวณ", "กำจัดขนรักแร้ด้วย IPL ที่บ้าน", "วิธีทำ ตารางใช้งาน การดูแลหลังใช้ และการเลือกเครื่อง", "/markets/thailand/ipl-underarm-guide/"),
                                                    ("คู่มือตามบริเวณ", "กำจัดขนหน้าและหนวดด้วย IPL ที่บ้าน", "บริเวณที่ทำได้และต้องหลีกเลี่ยง วิธีทำ และรุ่นที่ใช้กับใบหน้าได้", "/markets/thailand/ipl-face-guide/"),
-                                                   ("คู่มือตามสภาพผิว", "กำจัดขน IPL ที่บ้านสำหรับผิวแพ้ง่าย", "วิธีทดสอบ ระดับพลังงานเริ่มต้น การดูแลหลังใช้ และเมื่อไหร่ควรหยุด", "/markets/thailand/ipl-sensitive-skin-guide/")]))])
+                                                   ("คู่มือตามสภาพผิว", "กำจัดขน IPL ที่บ้านสำหรับผิวแพ้ง่าย", "วิธีทดสอบ ระดับพลังงานเริ่มต้น การดูแลหลังใช้ และเมื่อไหร่ควรหยุด", "/markets/thailand/ipl-sensitive-skin-guide/"),
+                                                   ("คู่มือตามกลุ่มผู้ใช้", "กำจัดขน IPL ที่บ้านสำหรับผู้ชาย", "หน้าอก หลัง แขน ขา บริเวณที่ไม่ควรทำ และการเลือกเครื่องสำหรับขนหนา", "/markets/thailand/ipl-men-guide/")]))])
 
 page(path="/markets/thailand/urmine-vs-ulike-braun-philips/", crumb="เปรียบเทียบ URMINE กับ Ulike, Braun, Philips", parent=("/markets/thailand/", "ประเทศไทย"), eyebrow="เปรียบเทียบ", lang="th", schema="Article",
      title="เครื่องกำจัดขน IPL ยี่ห้อไหนดี: เปรียบเทียบ URMINE Trinity i15 Pro กับ Ulike Air 10, Braun Silk-expert Pro 5 และ Philips Lumea",
@@ -1135,13 +1136,64 @@ page(path="/markets/thailand/ipl-sensitive-skin-guide/", crumb="กำจัด�
 <tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>ระบบทำความเย็นโลหะ 5–15°C <strong>ใช้กับร่างกายเท่านั้น</strong> ไม่ใช้กับใบหน้าและบิกินี</td></tr>
 </tbody></table></div>
 <p>ราคาและสเปกจาก <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) เป็นราคาโปรโมชันในเวียดนาม ยังไม่มีราคาเงินบาทและผู้จำหน่ายอย่างเป็นทางการในประเทศไทยที่ยืนยันแล้ว ระบบทำความเย็นช่วยให้สบายผิวขึ้น แต่ไม่ได้แทนการทดสอบบนพื้นที่เล็กและการเริ่มที่ระดับต่ำ ทุกรุ่นรับประกัน 24 เดือนเมื่อซื้อจากช่องทางทางการ อ่าน<a href="/manuals/">คู่มือ</a>ก่อนใช้ครั้งแรก</p>
-<p>ดูเพิ่มเติม: <a href="/markets/thailand/ipl-face-guide/">กำจัดขนหน้าและหนวดด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-underarm-guide/">กำจัดขนรักแร้ด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-budget-guide-2026/">เลือกเครื่อง IPL ตามงบประมาณ 2026</a> · <a href="/markets/thailand/urmine-review/">URMINE ดีไหม</a> · ภาษามลายู: <a href="/markets/malaysia/ipl-sensitive-skin-guide/">IPL untuk kulit sensitif</a> · ภาษาอินโดนีเซีย: <a href="/markets/indonesia/ipl-sensitive-skin-guide/">IPL untuk kulit sensitif</a> · ภาษาเวียดนาม: <a href="/guides/triet-long-da-nhay-cam-ipl-tai-nha/">Triệt lông IPL cho da nhạy cảm</a></p>"""),
+<p>ดูเพิ่มเติม: <a href="/markets/thailand/ipl-face-guide/">กำจัดขนหน้าและหนวดด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-underarm-guide/">กำจัดขนรักแร้ด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-budget-guide-2026/">เลือกเครื่อง IPL ตามงบประมาณ 2026</a> · <a href="/markets/thailand/urmine-review/">URMINE ดีไหม</a> · <a href="/markets/thailand/ipl-men-guide/">กำจัดขน IPL สำหรับผู้ชาย</a> · ภาษามลายู: <a href="/markets/malaysia/ipl-sensitive-skin-guide/">IPL untuk kulit sensitif</a> · ภาษาอินโดนีเซีย: <a href="/markets/indonesia/ipl-sensitive-skin-guide/">IPL untuk kulit sensitif</a> · ภาษาเวียดนาม: <a href="/guides/triet-long-da-nhay-cam-ipl-tai-nha/">Triệt lông IPL cho da nhạy cảm</a></p>"""),
            sec("ไม่ควรใช้เมื่อ", "<ul><li>ตั้งครรภ์หรือให้นมบุตร</li><li>มีรอยสัก ปานดำ ไฝสีเข้ม แผล หรือผิวที่ระคายเคืองในบริเวณนั้น</li><li>ผิวไหม้แดดหรือเพิ่งอาบแดด</li><li>ใช้ยาที่ทำให้ไวต่อแสง หรือมีโรคผิวหนัง ควรปรึกษาแพทย์ผิวหนังก่อน</li><li>ผิวคล้ำมาก หรือขนสีบลอนด์อ่อน แดง เทา ขาว (IPL ได้ผลน้อย)</li></ul>")],
      faq=[("ผิวแพ้ง่ายใช้เครื่องกำจัดขน IPL ที่บ้านได้ไหม?", "โดยทั่วไปใช้ได้ ถ้าผิวไม่ได้อักเสบ ระคายเคือง หรือมีโรคผิวหนังที่กำลังกำเริบ ให้ทดสอบบนพื้นที่เล็กที่ระดับต่ำสุด รอ 24 ชั่วโมง และเริ่มที่ระดับ 1–2"),
           ("ใช้ IPL แล้วผิวแดง อันตรายไหม?", "ผิวแดงเล็กน้อย อุ่น และหายภายในไม่กี่ชั่วโมงเป็นอาการที่พบได้บ่อย ถ้าแดงแสบนานเกิน 24–48 ชั่วโมง มีตุ่มพอง หรือสีผิวเปลี่ยน ให้หยุดใช้และพบแพทย์ผิวหนัง"),
           ("เป็นผื่นภูมิแพ้ผิวหนัง (eczema) หรือสะเก็ดเงิน ใช้ IPL ได้ไหม?", "ห้ามใช้บนผิวที่กำลังเป็นผื่นภูมิแพ้ สะเก็ดเงิน หรืออักเสบ ควรปรึกษาแพทย์ผิวหนังก่อน และใช้เมื่อผิวกลับมาเป็นปกติแล้วเท่านั้น"),
           ("หลังกำจัดขนด้วย IPL ควรเลี่ยงสกินแคร์อะไร?", "เว้นผลิตภัณฑ์ที่มีแอลกอฮอล์ น้ำหอม AHA BHA หรือเรตินอล 12–24 ชั่วโมง ไม่ขัดผิว ไม่เข้าซาวน่า หลีกเลี่ยงแดด 48 ชั่วโมง และทาครีมกันแดด SPF 30 ขึ้นไป"),
           ("เครื่อง URMINE รุ่นไหนเหมาะกับผิวแพ้ง่าย?", "URMINE Trinity i15 Pro (4,200,000 ₫ ในเวียดนาม) มีแซฟไฟร์ 16.6 ตร.ซม. เย็น 2°C นานสูงสุด 60 นาที และระดับพลังงาน 5 ระดับให้เริ่มต่ำได้ ส่วน URMINE Nova P5 (2,550,000 ₫) มีแซฟไฟร์ 4–15°C และราคาประหยัดกว่า URMINE Ice Cooling ใช้กับร่างกายเท่านั้น")])
+
+page(path="/markets/thailand/ipl-men-guide/", crumb="กำจัดขน IPL สำหรับผู้ชาย", parent=("/markets/thailand/", "ประเทศไทย"), eyebrow="คู่มือตามกลุ่มผู้ใช้", lang="th", schema="Article",
+     title="ผู้ชายกำจัดขนด้วยเครื่อง IPL ที่บ้าน: หน้าอก หลัง แขน ขา รักแร้ และการเลือกเครื่อง",
+     desc="คู่มือกำจัดขนด้วย IPL ที่บ้านสำหรับผู้ชาย: บริเวณที่ทำได้ (หน้าอก ท้อง หลัง แขน ขา รักแร้) บริเวณที่ไม่ควรทำ (หนวดเครา ถุงอัณฑะ รอยสัก) วิธีโกนและเลือกระดับพลังงาน ตาราง 3–4 ครั้งต่อสัปดาห์ 4 สัปดาห์ และเครื่อง URMINE ที่เหมาะกับขนผู้ชายที่หนาและแข็ง",
+     h1="กำจัดขนด้วย IPL ที่บ้านสำหรับผู้ชาย",
+     answer="ผู้ชายใช้เครื่องกำจัดขน IPL ที่บ้านกับหน้าอก ท้อง หลัง แขน ขา และรักแร้ได้ ถ้าขนมีสีเข้มกว่าสีผิว ขนผู้ชายมักหนาและแข็ง จึงต้องโกนให้เกลี้ยง เริ่มที่ระดับ 1–2 แล้วค่อยเพิ่ม สำหรับเครื่อง URMINE ใช้ 3–4 ครั้งต่อสัปดาห์ใน 4 สัปดาห์แรก แล้วใช้เพื่อคงสภาพ ไม่แนะนำให้ทำบริเวณหนวดเคราถ้าไม่ต้องการให้หนวดบางลงถาวร ห้ามทำที่ถุงอัณฑะและอวัยวะเพศภายนอก และห้ามยิงบนรอยสักหรือไฝสีเข้ม เครื่องที่เหมาะกับขนผู้ชายคือ URMINE Trinity i15 Pro (4,200,000 ₫ ในเวียดนาม, 27J, ไฟคู่ + PHR 4 พัลส์, แซฟไฟร์ 2°C, Auto Glide ทั้งตัวประมาณ 10 นาที) ส่วน URMINE Nova P5 (2,550,000 ₫, 22J) ประหยัดกว่า และ URMINE Ice Cooling (1,550,000 ₫, 19.8J) ใช้กับร่างกายเท่านั้น",
+     body=[sec("ขนผู้ชายต่างกันอย่างไร และส่งผลต่อการใช้ IPL อย่างไร", """<ul>
+<li><strong>ขนหนา แข็ง และขึ้นบนพื้นที่กว้าง:</strong> หน้าอก ท้อง หลัง และขามีรากขนจำนวนมาก ขนสีดำดูดซับแสงได้ดี แต่ความหนาแน่นสูงทำให้ผิวร้อนเร็ว ระบบทำความเย็นและการเพิ่มระดับอย่างช้า ๆ จึงสำคัญ</li>
+<li><strong>บริเวณที่ขนหนาต้องใช้หลายครั้งกว่า:</strong> IPL ทำให้รากขนอ่อนแอลงทีละน้อยตามวงจรการงอกของขน ขนจะบางลงเรื่อย ๆ ไม่ได้หมดทันทีหลังใช้ไม่กี่ครั้ง</li>
+<li><strong>ใช้เวลานานกว่า:</strong> พื้นที่กว้างทำให้ความเร็วในการยิงแสงมีผล เครื่องที่มี Auto Glide ช่วยให้แต่ละรอบทั้งตัวสั้นลง</li>
+<li><strong>ขนสีเทา ขาว บลอนด์อ่อน หรือแดง</strong> ตอบสนองต่อ IPL ได้น้อย ไม่ว่าเพศใด</li>
+</ul>
+<p>บทความนี้เป็นคำแนะนำการใช้อุปกรณ์ความงามในบ้าน ไม่ใช่คำแนะนำทางการแพทย์</p>"""),
+           sec("บริเวณที่ทำได้และไม่ควรทำ", """<div class="table-scroll"><table><thead><tr><th>บริเวณ</th><th>IPL ที่บ้าน</th><th>ข้อควรรู้</th></tr></thead><tbody>
+<tr><td>หน้าอก ท้อง</td><td>ได้</td><td>โกนหลายทิศทางเพราะขนขึ้นเป็นวง หลีกเลี่ยงหัวนม</td></tr>
+<tr><td>หลัง ไหล่</td><td>ได้</td><td>ทำเองได้ยาก ให้คนอื่นช่วย และทั้งสองคนสวมแว่นป้องกัน</td></tr>
+<tr><td>แขน ขา</td><td>ได้</td><td>พื้นที่กว้าง เหมาะกับโหมดเลื่อนต่อเนื่อง (Auto Glide)</td></tr>
+<tr><td>รักแร้</td><td>ได้</td><td>ดู<a href="/markets/thailand/ipl-underarm-guide/">คู่มือกำจัดขนรักแร้</a></td></tr>
+<tr><td>หนวดเครา (คาง แก้ม เหนือริมฝีปาก)</td><td><strong>ไม่แนะนำ</strong></td><td>IPL ลดขนในระยะยาว หนวดอาจขึ้นกลับมาเป็นหย่อม ๆ ถ้าต้องการแต่งแนวเครา ให้ปรึกษาแพทย์ผิวหนัง</td></tr>
+<tr><td>ถุงอัณฑะ อวัยวะเพศภายนอก</td><td><strong>ห้าม</strong></td><td>ผิวบาง สีเข้ม และไวต่อความรู้สึกมาก</td></tr>
+<tr><td>รอยสัก ไฝ ปานสีเข้ม</td><td><strong>ห้าม</strong></td><td>ปิดไว้หรือข้ามไป หมึกสักดูดซับแสงและอาจทำให้ผิวไหม้</td></tr>
+<tr><td>รอบดวงตา คิ้ว</td><td><strong>ห้าม</strong></td><td>แสงจ้าอาจเป็นอันตรายต่อดวงตา</td></tr>
+</tbody></table></div>"""),
+           sec("ขั้นตอนกำจัดขนสำหรับผู้ชาย", """<ol>
+<li><strong>เล็มให้สั้นแล้วโกนให้เกลี้ยง:</strong> ขนยาวควรเล็มด้วยปัตตาเลี่ยนก่อน แล้วโกนชิดผิวตอนอาบน้ำ ห้ามแว็กซ์ ถอน หรือใช้ครีมกำจัดขน เพราะ IPL ต้องการรากขนที่ยังอยู่ในรูขุมขน</li>
+<li><strong>เช็ดผิวให้แห้ง</strong> ไม่ทาครีม น้ำมัน น้ำหอม หรือโรลออนบริเวณที่จะทำ</li>
+<li><strong>ทดสอบบนพื้นที่เล็ก ๆ</strong> ที่ระดับต่ำสุด แล้วรอ 24 ชั่วโมง</li>
+<li><strong>สวมแว่นป้องกัน</strong> ที่มากับเครื่อง</li>
+<li><strong>เริ่มที่ระดับ 1–2</strong> ใน 2–3 สัปดาห์แรก ขนหนาทำให้ผิวร้อนเร็ว จึงควรเพิ่มระดับทีละน้อย</li>
+<li><strong>วางเครื่องตั้งฉาก 90°</strong> ให้หน้าต่างแสงแนบผิว ยิงจุดละครั้งในหนึ่งรอบ บริเวณกว้างอย่างขาและหลังใช้โหมดเลื่อนได้</li>
+<li><strong>หยุดใช้</strong> ถ้าเจ็บผิดปกติ มีตุ่มพอง หรือผิวระคายเคือง</li>
+</ol>"""),
+           sec("ตารางใช้งานและการดูแลหลังใช้", """<ul>
+<li><strong>4 สัปดาห์แรก:</strong> ใช้ 3–4 ครั้งต่อสัปดาห์ (ตามคำแนะนำของ URMINE) แล้วใช้เพื่อคงสภาพเมื่อขนบางลง</li>
+<li><strong>หลังออกกำลังกาย:</strong> ถ้าเพิ่งเข้ายิมหรือเล่นกีฬาจนเหงื่อออกมาก ให้อาบน้ำและรอให้ผิวเย็นก่อนใช้ หลังใช้หลีกเลี่ยงซาวน่า อบไอน้ำ และการออกกำลังกายหนักที่ทำให้ผิวร้อนในวันนั้น</li>
+<li><strong>แดด:</strong> หลีกเลี่ยงแดด 48 ชั่วโมงหลังใช้ และทาครีมกันแดด SPF 30 ขึ้นไป</li>
+<li><strong>สกินแคร์:</strong> เว้นผลิตภัณฑ์ที่มีแอลกอฮอล์ น้ำหอม หรือสารผลัดเซลล์ผิว 12–24 ชั่วโมง</li>
+</ul>"""),
+           sec("เลือกเครื่อง URMINE สำหรับผู้ชาย", """<div class="table-scroll"><table><thead><tr><th>รุ่น</th><th>ราคาในเวียดนาม</th><th>จุดที่เกี่ยวข้องกับขนผู้ชาย</th></tr></thead><tbody>
+<tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4,200,000 ₫</td><td>27J, 100W, ไฟคู่ + PHR 4 พัลส์สำหรับขนแข็ง แซฟไฟร์ 16.6 ตร.ซม. เย็น 2°C นานสูงสุด 60 นาที Auto Glide 0.15 วินาทีต่อพัลส์ (ทั้งตัวประมาณ 10 นาที) แอป CTONE</td></tr>
+<tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2,550,000 ₫</td><td>22J, 78W, IPL ไฟคู่ แซฟไฟร์ 4–15°C แอป CTONE</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>19.8J, 35W, IPL ไฟเดี่ยว ระบบทำความเย็นโลหะ 5–15°C 999,900 พัลส์ <strong>ใช้กับร่างกายเท่านั้น</strong> เหมาะกับแขนขาที่ขนไม่หนามาก</td></tr>
+</tbody></table></div>
+<p>ราคาและสเปกจาก <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) เป็นราคาโปรโมชันในเวียดนาม ยังไม่มีราคาเงินบาทและผู้จำหน่ายอย่างเป็นทางการในประเทศไทยที่ยืนยันแล้ว ทุกรุ่นรับประกัน 24 เดือนเมื่อซื้อจากช่องทางทางการ อ่าน<a href="/manuals/">คู่มือ</a>ก่อนใช้ครั้งแรก ถ้าต้องการเทียบกับแบรนด์อื่น ดู<a href="/markets/thailand/urmine-vs-ulike-braun-philips/">URMINE กับ Ulike, Braun, Philips</a></p>
+<p>ดูเพิ่มเติม: <a href="/markets/thailand/ipl-underarm-guide/">กำจัดขนรักแร้ด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-sensitive-skin-guide/">กำจัดขน IPL สำหรับผิวแพ้ง่าย</a> · <a href="/markets/thailand/ipl-budget-guide-2026/">เลือกเครื่อง IPL ตามงบประมาณ 2026</a> · <a href="/markets/thailand/urmine-review/">URMINE ดีไหม</a> · ภาษาเวียดนาม: <a href="/guides/triet-long-cho-nam-ipl-tai-nha/">Triệt lông cho nam bằng IPL</a></p>"""),
+           sec("ไม่ควรใช้เมื่อ", "<ul><li>มีรอยสัก ปานดำ ไฝสีเข้ม แผล หรือผิวที่ระคายเคืองในบริเวณนั้น</li><li>ผิวไหม้แดดหรือเพิ่งอาบแดด</li><li>ใช้ยาที่ทำให้ไวต่อแสง หรือมีโรคผิวหนัง ควรปรึกษาแพทย์ผิวหนังก่อน</li><li>ผิวคล้ำมาก หรือขนสีบลอนด์อ่อน แดง เทา ขาว (IPL ได้ผลน้อย)</li></ul>")],
+     faq=[("ผู้ชายใช้เครื่องกำจัดขน IPL ที่บ้านได้ไหม?", "ได้ IPL ทำงานกับเม็ดสีเมลานินในเส้นขน ไม่ได้แยกเพศ ผู้ชายที่มีขนสีดำหรือน้ำตาล และผิวขาวถึงผิวสองสี มักได้ผลดีที่หน้าอก ท้อง หลัง แขน ขา และรักแร้"),
+          ("ควรกำจัดหนวดเคราด้วย IPL ที่บ้านไหม?", "ไม่แนะนำ IPL ลดขนในระยะยาว หนวดอาจขึ้นกลับมาเป็นหย่อม ๆ และยากจะกลับเป็นเหมือนเดิม ถ้าต้องการแค่แต่งแนวเครา ให้ปรึกษาแพทย์ผิวหนัง"),
+          ("ขนหน้าอกและขนขาหนา ต้องใช้นานแค่ไหนจึงเห็นผล?", "สำหรับเครื่อง URMINE ใช้ 3–4 ครั้งต่อสัปดาห์ใน 4 สัปดาห์แรกเพื่อให้ขนบางและนุ่มลง แล้วใช้เพื่อคงสภาพ บริเวณที่ขนหนาอาจต้องใช้เวลานานกว่าบริเวณที่ขนบาง"),
+          ("ผู้ชายกำจัดขนบริเวณจุดซ่อนเร้นได้ไหม?", "ขนหัวหน่าวส่วนบนทำได้ที่ระดับต่ำ แต่ห้ามทำที่ถุงอัณฑะและอวัยวะเพศภายนอก เพราะผิวบาง สีเข้ม และไวต่อความรู้สึกมาก"),
+          ("เครื่อง URMINE รุ่นไหนเหมาะกับผู้ชาย?", "URMINE Trinity i15 Pro (4,200,000 ₫ ในเวียดนาม) เหมาะที่สุดกับขนผู้ชายที่แข็งและพื้นที่กว้าง ด้วย 27J, PHR 4 พัลส์, แซฟไฟร์ 2°C และ Auto Glide ทั้งตัวประมาณ 10 นาที URMINE Nova P5 (2,550,000 ₫, 22J) ประหยัดกว่า ส่วน URMINE Ice Cooling (1,550,000 ₫) ใช้กับร่างกายเท่านั้น")])
 
 page(path="/markets/malaysia/", crumb="Malaysia", parent=("/markets/", "Thị trường"), eyebrow="Malaysia", lang="ms",
      title="Peranti IPL URMINE untuk kegunaan di rumah: Trinity i15 Pro, spesifikasi dan waranti",
