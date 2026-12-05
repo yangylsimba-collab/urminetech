@@ -6,7 +6,7 @@ TIKTOK = "https://vt.tiktok.com/ZSg6XRrhD/?page=TikTokShop"
 SHOP = "https://urmine.shop"
 FB = "https://www.facebook.com/urminevietnam"
 EMAIL = "jlmcompany2024@gmail.com"
-UPDATED = "2026-12-05"
+UPDATED = "2026-12-06"
 IMG_TRINITY = "https://zvvqxnzyjfzcsinqbdxt.supabase.co/storage/v1/object/public/product-media/dt015-pro/1789982966138-may-vang.webp"
 
 
@@ -106,6 +106,7 @@ page(path="/brand/", crumb="Thương hiệu", eyebrow="Thương hiệu",
 <li><strong>Kỳ vọng thực tế:</strong> IPL cho kết quả dần dần qua nhiều buổi, không hứa hẹn triệt vĩnh viễn sau một lần.</li>
 </ul>"""),
          cards([("Sản phẩm", "Dòng máy URMINE", "So sánh Trinity i15 Pro, Nova P5 và Ice Cooling", "/products/"),
+                ("Đánh giá", "Khách mua nói gì", "Trích nguyên văn đánh giá của khách mua trên TikTok Shop", "/reviews/"),
                 ("Chứng nhận", "Hồ sơ kiểm nghiệm", "Số báo cáo, tiêu chuẩn và ngày cấp", "/compliance/"),
                 ("Hỗ trợ", "Bảo hành 24 tháng", "Kích hoạt và chương trình 30 ngày", "/warranty/"),
                 ("Đánh giá", "URMINE có tốt không?", "Điểm mạnh, hạn chế và ai nên mua", "/guides/urmine-may-triet-long-co-tot-khong/")]),
@@ -232,6 +233,45 @@ page(path="/compliance/", crumb="Chứng nhận", eyebrow="Chứng nhận và ki
            sec("Phạm vi áp dụng", "<p>Hồ sơ áp dụng riêng cho từng model và là bằng chứng an toàn sản phẩm, không phải cam kết về kết quả y khoa. Báo cáo thử nghiệm RED/UKCA không thay thế Tuyên bố hợp chuẩn của nhà sản xuất.</p>")])
 
 # ---------------- WARRANTY ----------------
+page(path="/reviews/", crumb="Đánh giá của khách hàng", eyebrow="Đánh giá", schema="Article",
+     title="Đánh giá máy triệt lông URMINE từ khách mua thật trên TikTok Shop",
+     desc="Trích nguyên văn 21 đánh giá của khách mua máy triệt lông URMINE trên TikTok Shop: cảm giác khi triệt, đầu làm lạnh, kết quả sau vài tuần, so với spa, và cả những nhận xét chưa thấy hiệu quả rõ.",
+     h1="Khách mua nói gì về máy triệt lông URMINE",
+     answer="Trang này trích nguyên văn 21 đánh giá của khách đã mua máy triệt lông URMINE trên TikTok Shop, chọn từ hơn 140 đánh giá có nội dung về triệt lông trong dữ liệu gian hàng xuất ngày 05/12/2026. Khách hay nhắc nhất đến đầu triệt mát lạnh, ít đau; nhiều người thấy lông mọc chậm, mảnh và dễ rụng sau khoảng 2–4 tuần triệt đều; một số người viết rằng sau 1–2 tuần chưa thấy hiệu quả rõ hoặc máy vẫn ấm ở mức cao. Kết quả khác nhau theo cơ địa, màu lông, màu da và mức độ đều đặn.",
+     body=[sec("Các đánh giá này lấy từ đâu", """<ul>
+<li><strong>Nguồn:</strong> đánh giá của người mua trên gian hàng TikTok Shop chính thức của URMINE, theo tệp do gian hàng xuất ngày 05/12/2026. Tệp gồm đánh giá cho mọi sản phẩm của gian hàng từ 04/2025; trong đó có hơn 140 đánh giá có nội dung về triệt lông.</li>
+<li><strong>Cách chọn:</strong> URMINE tự chọn 21 đánh giá có nội dung cụ thể, gồm cả những nhận xét dè dặt. Đây không phải toàn bộ đánh giá và không phải khảo sát độc lập.</li>
+<li><strong>Nguyên văn:</strong> giữ đúng câu chữ của người mua, kể cả viết tắt và lỗi chính tả. Không ghi tên người mua. Không ghi tên model vì tệp xuất chỉ có mã sản phẩm.</li>
+<li><strong>Lưu ý:</strong> đây là trải nghiệm cá nhân, không phải cam kết về hiệu quả. Hãy dùng máy theo <a href="/manuals/">sách hướng dẫn</a> và <a href="/guides/ipl-routine-and-aftercare/">lịch triệt URMINE khuyến nghị</a> (3–4 lần mỗi tuần trong 4 tuần đầu).</li>
+</ul>"""),
+           sec('Cảm giác khi triệt và đầu làm lạnh', """<blockquote><p>“Máy triệt êm, ko hề đau, mát lạnh. Dao tặng kèm có gel cạo trơn dễ lắm”</p><p class="src">Khách mua trên TikTok Shop · 09/08/2026</p></blockquote>
+<blockquote><p>“Cách đây 2-3 năm trước đã có 1 máy triệt nhưng nóng ko xài nỗi vì da mình mỏng. Đắn đo mua nhưng đáng tiền. Rất lạnh, bi mình triệt ko đau. Tia triệt mạnh, mình Sẽ quay lại đánh giá về hiệu quả sau”</p><p class="src">Khách mua trên TikTok Shop · 23/07/2026</p></blockquote>
+<blockquote><p>“Performance: Đầu đá lạnh thật, tưởng brand pr giỡn thôi nhma triệt êm thiệt, đang xài cỡ 3 tuần thấy tay chân cũng chậm dần rồi. Để cỡ hơn tháng quay lại fback thêm”</p><p class="src">Khách mua trên TikTok Shop · 11/07/2026</p></blockquote>
+<blockquote><p>“Mới nhận hàng chưa có trải nghiệm nhiều nên chưa biết độ hiệu quả đến đâu. Cảm quan thấy hình thức mẫu mã đẹp, dễ sử dụng. Đầu triệt lạnh khá mát dễ chịu. Các bạn cắm máy đợi 1 lúc cho nó lạnh đã nhé. Vừa cắm dùng ngay là vẫn nóng đấy.”</p><p class="src">Khách mua trên TikTok Shop · 14/11/2026</p></blockquote>"""),
+           sec('Kết quả sau vài tuần sử dụng', """<blockquote><p>“Sau 1 tháng dùng lông chân mình không lên nổi luôn các vùng như nách tơ hẳn bi thì thấy mọc chậm mảnh rồi. Mình từng mua 2 máy nhưng sẽ dừng lại ở máy nhà urmine quá xịn luôn. Nên mua nha xứng đáng đồng tiền”</p><p class="src">Khách mua trên TikTok Shop · 28/07/2026</p></blockquote>
+<blockquote><p>“Chân thực nhé. Chân mình dạng lông rất dày và cứng. Đã thử qua rất nhiều loại máy mà k xi nhê. Mua thử loại này dùng. Mới bắn có 3 lần mà lông mọc chậm lại và nhổ thử nó rụng luôn ấy mn ạ.trải nghiệm tốt. Mn nên mua loại này. Bắn êm lắm . Tuyệt vời”</p><p class="src">Khách mua trên TikTok Shop · 28/09/2026</p></blockquote>
+<blockquote><p>“Hiệu suất: 2 tuần đầu tiên đã thấy lông mọc mềm, có vài cọng dùng tay giật nhẹ đã ra. nhưng phải siêng nhé, mình xài cách ngày, mọi người cứ đều đặn là hiệu quả như shop nói. mình là khách thật, ko khen ảo nên mng yên tâm nhé. rất đáng tiền”</p><p class="src">Khách mua trên TikTok Shop · 23/07/2026</p></blockquote>
+<blockquote><p>“Hiệu suất: Sản phẩm đầu tiên phải tự lục lại đơn để đánh giá. Sau 6 lần triệt đã thấy nách chậm mọc. Tớ chưa từng triệt ở spa nha. Mọi người đừng ngại chốt đi, so với giá thì máy quá xịn luôn á”</p><p class="src">Khách mua trên TikTok Shop · 23/07/2026</p></blockquote>
+<blockquote><p>“Triệt cách ngày 1 lần, sau 1 tuần thấy những sợi lông mảnh bắt đầu rụng khi mình nắm nhẹ. Hiệu quả rụng lông thì đã thấy, còn hiệu quả ức chế mọc lông thì cần thêm thời gian trải nghiệm nữa.”</p><p class="src">Khách mua trên TikTok Shop · 09/08/2026</p></blockquote>
+<blockquote><p>“Lúc đầu mua cũng sợ ko triệt được vì lông tui siêu cứng vì hay cạo và da cũng dễ bị kích ứng .Nhưng dùng thử được 3-4 lần thì thấy hiệu quả .Lông ko còn lên nhanh ,mọc thưa hơn .Đặc biệt là vùng bikini rất nhạy cảm nhưng cũng OK. Tiền nào của lấy . Ra spa tốn mấy chục củ vẫn lên lông như thường thôi”</p><p class="src">Khách mua trên TikTok Shop · 23/03/2026</p></blockquote>"""),
+           sec('So với triệt ở spa', """<blockquote><p>“Xịn điên lun á máy triệt lạnh biết vậy lâu mua sớm tí đở tốn 5tr gói triệt bi mua máy này triệt toàn thân rồi Nên mua đi mn ơi đừng tốn tiền ra spa làm gì ít khi đánh giá lắm do này mua hơi mắc mà nó đáng đồng tiền,phân vâng lắm bỏ tiền ra mua mà nó đáng giờ thấy hết tiết tiền òy”</p><p class="src">Khách mua trên TikTok Shop · 20/10/2026</p></blockquote>
+<blockquote><p>“Mình đã triệt 1 liệu trình ở spa rồi mua máy về triệt duy trì thì ok lông có thưa mảnh và mộc chậm, mình đã từng dùng máy rồi nên triệt mức 6 7 vẫn ok nó hơi ấm ấm bật chế độ lớn quá thì sẽ không nghe mát, dưới mức 5 thì cảm nhận đầu triệt lạnh rất rõ 💯”</p><p class="src">Khách mua trên TikTok Shop · 24/12/2025</p></blockquote>
+<blockquote><p>“Máy triệt ok nhé mn.tính đi spa triệt bi mà ngại, tìm hiểu kĩ lắm mới dám mua.Nách từng triệt spa thì sau 2b dùng máy này là nhặt lông bằng tay đc luôn.Chân chưa từng triệt bao giờ lại còn hay cạo mà đến buổi t4 cũng động là rụng luôn.Bi thì chưa thấy gì.Đợi khi nào bi có kq t review tiếp cho mấy bà”</p><p class="src">Khách mua trên TikTok Shop · 15/07/2026</p></blockquote>"""),
+           sec('Những nhận xét dè dặt hơn', """<blockquote><p>“Sau 13 lần triệt thì thấy lông có mọc chậm hơn 1 xíu, có vài sợi dùng tay kéo nhẹ là đi luôn, ngoài ra chưa có gì rõ rệt lắm. Đối với lông cứng như chân tui nghĩ mn nên sài mức triệt PHR thì mới nhanh có kết quả tuy sẽ hơi châm chích 1 xíu. Tất nhiên mn nên cho da quen từ từ rồi hẳn tăng mức độ lên”</p><p class="src">Khách mua trên TikTok Shop · 04/11/2026</p></blockquote>
+<blockquote><p>“Mình triệt bi nhận máy được 1 tuần đã triệt 3 lần chưa thấy hiệu quả gì nhiều sẽ quay lại đánh giá sao tuy nhiên máy không nóng cảm giác mát lạnh dễ chịu”</p><p class="src">Khách mua trên TikTok Shop · 15/09/2026</p></blockquote>
+<blockquote><p>“Máy đẹp, cầm chắc tay,mua zề triệt cách ngày, chưa thấy hiệu quả rõ lắm.Chắc chờ thời gian mới biết”</p><p class="src">Khách mua trên TikTok Shop · 27/08/2026</p></blockquote>
+<blockquote><p>“Đã triệt lạnh ở spa nên máy này m triệt cảm giác nó bị nóng í”</p><p class="src">Khách mua trên TikTok Shop · 01/08/2026</p></blockquote>
+<blockquote><p>“Hiệu suất: xài tầm 30p là thấy mấy nóng nhaa nhma triệt cũng ok cũng ổn với tầm giá 1tr5 thì cũng đc”</p><p class="src">Khách mua trên TikTok Shop · 20/03/2026</p></blockquote>
+<blockquote><p>“Hàng giao nhanh đóng gói cẩn thận triệt mát kh bị nóng có giảm nhẹ sau 4 5 lần triệt nhưng cần kiên trì”</p><p class="src">Khách mua trên TikTok Shop · 21/11/2026</p></blockquote>"""),
+           sec('Giá và hỗ trợ sau bán', """<blockquote><p>“Hiệu suất: Giá 4tr9 cũng hơi chát nhưng xài được cả đời Ok. Shop vui vẻ hướng dẫn nhiệt tình. Máy đẹp, xài mới 2 tuần thấy lông mọc chậm nhưng lâu lâu vẫn mọc. Hi vọng xài thêm lông sẽ ko mọc nữa”</p><p class="src">Khách mua trên TikTok Shop · 23/07/2026</p></blockquote>
+<blockquote><p>“phải nói là máy dth cực, mà sốp cũng hỗ trợ nhiệt tình nữa, tui gặp tình trạng là đang triệt thì máy tắt, nhắn tin để nhờ sốp hỗ trợ, sốp đổi cho tui con máy mớii mà màu tui ưng nữa cơ. hehe 100 đỉm cho sốp ạ”</p><p class="src">Khách mua trên TikTok Shop · 05/09/2026</p></blockquote>"""),
+           sec("Đọc thêm trước khi mua", """<p>Bạn có thể đọc toàn bộ đánh giá trực tiếp trên <a href="https://vt.tiktok.com/ZSg6XRrhD/?page=TikTokShop">TikTok Shop</a> và <a href="https://vn.shp.ee/a4t6J42Q">Shopee</a>. Xem thêm: <a href="/guides/urmine-may-triet-long-co-tot-khong/">Máy triệt lông URMINE có tốt không?</a> · <a href="/products/">So sánh ba dòng máy</a> · <a href="/warranty/">Bảo hành 24 tháng và chương trình 30 ngày</a> · <a href="/compare/">So sánh với thương hiệu khác</a>.</p>"""),
+           STORES_VI],
+     faq=[("Các đánh giá trên trang này có thật không?", "Có. Đây là đánh giá của người mua trên gian hàng TikTok Shop chính thức của URMINE, trích nguyên văn từ tệp gian hàng xuất ngày 05/12/2026. URMINE chọn 21 đánh giá, gồm cả nhận xét chưa thấy hiệu quả rõ; bạn có thể xem toàn bộ đánh giá trên TikTok Shop và Shopee."),
+          ("Khách mua thường thấy kết quả sau bao lâu?", "Trong các đánh giá được trích, nhiều người viết rằng lông mọc chậm, mảnh và dễ rụng sau khoảng 2–4 tuần triệt đều; một số người sau 1–2 tuần chưa thấy rõ. Kết quả tùy cơ địa, màu lông, màu da và mức độ đều đặn."),
+          ("Triệt bằng máy URMINE có đau không?", "Phần lớn đánh giá được trích mô tả đầu triệt mát lạnh và ít đau. Một số người viết rằng vùng lông cứng có cảm giác châm chích nhẹ, hoặc máy ấm hơn ở mức năng lượng cao hay khi dùng lâu. Nên bắt đầu ở mức 1–2."),
+          ("Có khách nào chưa hài lòng không?", "Có những nhận xét dè dặt: chưa thấy hiệu quả rõ sau 1–2 tuần, máy vẫn nóng so với triệt lạnh ở spa, hoặc giá cao. Trang này trích cả những nhận xét đó.")])
+
 page(path="/warranty/", crumb="Bảo hành", eyebrow="Bảo hành",
      title="Bảo hành máy triệt lông URMINE 24 tháng và chương trình hoàn tiền 30 ngày",
      desc="URMINE bảo hành 24 tháng cho Trinity i15 Pro, Nova P5, Ice Cooling. Trinity i15 Pro có chương trình hoàn tiền nếu dùng đúng hướng dẫn 30 ngày không hiệu quả. Kích hoạt qua Zalo.",
@@ -805,7 +845,7 @@ page(path="/guides/urmine-may-triet-long-co-tot-khong/", crumb="URMINE có tốt
 <li><strong>Không giới hạn số xung</strong> trên Trinity i15 Pro và Nova P5; app CTONE giúp ghi lại lịch triệt.</li>
 </ul>"""),
            sec("Hạn chế cần biết trước khi mua", """<ul>
-<li><strong>Thương hiệu còn mới:</strong> hiện chưa có nhiều bài đánh giá độc lập hay so sánh của bên thứ ba như các hãng quốc tế (Philips, Braun, Ulike). Bạn nên đọc đánh giá thực tế trên Shopee Mall và TikTok Shop trước khi mua.</li>
+<li><strong>Thương hiệu còn mới:</strong> hiện chưa có nhiều bài đánh giá độc lập hay so sánh của bên thứ ba như các hãng quốc tế (Philips, Braun, Ulike). Bạn nên đọc đánh giá thực tế trên Shopee Mall và TikTok Shop trước khi mua; xem <a href="/reviews/">trích nguyên văn đánh giá của khách mua trên TikTok Shop</a>.</li>
 <li><strong>Giá là giá khuyến mãi:</strong> 4.200.000 ₫ / 2.550.000 ₫ / 1.550.000 ₫ là giá niêm yết khuyến mãi ngày 18/10/2026 và có thể thay đổi.</li>
 <li><strong>Không phải dòng nào cũng dùng cho mặt:</strong> Ice Cooling chỉ dùng cho body, không dùng cho mặt và bikini.</li>
 <li><strong>Giới hạn chung của IPL:</strong> không hợp với da rất đậm màu; lông vàng nhạt, đỏ, bạc, trắng đáp ứng kém; không triệt vĩnh viễn sau một lần mà cần dùng đều rồi duy trì.</li>
