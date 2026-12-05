@@ -32,6 +32,51 @@ STORES_VI = sec("Mua chính hãng ở đâu", f"""
 <li><a href="{FB}">Facebook Urmine Vietnam</a>: tư vấn sản phẩm.</li>
 </ul>""")
 
+# Số đánh giá đọc từ trang quản lý của gian hàng Shopee Mall URMINE.VN và TikTok Shop URMINE VN STORE ngày 06/12/2026
+# (xem Project urminetech/reviews/2026-12-06-reviews-data.md). Thứ tự sao: 5, 4, 3, 2, 1.
+RATINGS_DATE = "06/12/2026"
+RATINGS = {
+    "shop": {"Shopee": (2382, 84, 35, 11, 32), "TikTok Shop": (1160, 104, 28, 6, 39)},
+    "trinity": {"Shopee": (643, 32, 6, 3, 13), "TikTok Shop": (503, 46, 8, 1, 24)},
+    "nova": {"Shopee": (104, 0, 1, 0, 0), "TikTok Shop": (28, 9, 3, 0, 0)},
+    "ice": {"Shopee": (873, 29, 17, 5, 11), "TikTok Shop": (248, 31, 10, 3, 10)},
+}
+
+
+def _avg(c):
+    n = sum(c)
+    return sum(s * k for s, k in zip((5, 4, 3, 2, 1), c)) / n, n
+
+
+def rating_total(key):
+    tot = [sum(x) for x in zip(*RATINGS[key].values())]
+    return _avg(tot)
+
+
+def vnum(x, d=None):
+    s = f"{x:,.{d}f}" if d is not None else f"{x:,}"
+    return s.replace(",", "_").replace(".", ",").replace("_", ".")
+
+
+def rating_table(key):
+    rows = ""
+    for plat, c in list(RATINGS[key].items()) + [("Cộng hai sàn", tuple(sum(x) for x in zip(*RATINGS[key].values())))]:
+        a, n = _avg(c)
+        rows += (f'<tr><td>{plat}</td><td class="num">{vnum(n)}</td><td class="num"><strong>{vnum(a, 2)}</strong>/5</td>'
+                 + "".join(f'<td class="num">{vnum(k)}</td>' for k in c) + "</tr>")
+    return ('<div class="table-scroll"><table><thead><tr><th>Sàn</th><th>Số đánh giá</th><th>Điểm trung bình</th>'
+            '<th>5★</th><th>4★</th><th>3★</th><th>2★</th><th>1★</th></tr></thead><tbody>' + rows + "</tbody></table></div>")
+
+
+def rating_ld(key):
+    a, n = rating_total(key)
+    return (f"{a:.2f}", str(n))
+
+
+RATING_METHOD_VI = (f"<p>Số liệu đọc trực tiếp từ trang quản lý đánh giá của gian hàng Shopee Mall URMINE.VN và TikTok Shop URMINE VN STORE ngày {RATINGS_DATE}, "
+                    "gồm mọi đánh giá có sao của các tin đăng bán model này (không lọc bỏ đánh giá thấp). Điểm trung bình tính từ số lượng từng mức sao. "
+                    "Đánh giá có thể thay đổi; số mới nhất xem trực tiếp trên Shopee và TikTok Shop.</p>")
+
 TRINITY_SPECS = [
     ("Tên thương mại", "URMINE Trinity i15 Pro"), ("Mã model", "DT015 Pro"),
     ("Giá niêm yết", "4.200.000 ₫ (giá gốc 8.800.000 ₫)"), ("Năng lượng tối đa", "27J"),
@@ -134,11 +179,11 @@ page(path="/products/", crumb="Sản phẩm", eyebrow="Sản phẩm",
 # ---------------- PRODUCT: TRINITY ----------------
 page(path="/products/trinity-i15-pro/", crumb="Trinity i15 Pro", parent=("/products/", "Sản phẩm"), eyebrow="Sản phẩm cao cấp",
      schema="Product", product=dict(name="URMINE Trinity i15 Pro", model="DT015 Pro", price="4200000", url=SHOP + "/san-pham/trinity-i15-pro", image=IMG_TRINITY,
-                                     desc="Máy triệt lông IPL 27J, đèn kép + PHR 4 xung, sapphire 16,6 cm² lạnh 2°C, app CTONE, bảo hành 24 tháng.", rating=("5", "1")),
+                                     desc="Máy triệt lông IPL 27J, đèn kép + PHR 4 xung, sapphire 16,6 cm² lạnh 2°C, app CTONE, bảo hành 24 tháng.", rating=rating_ld("trinity")),
      title="URMINE Trinity i15 Pro (DT015 Pro): máy triệt lông IPL 27J, sapphire lạnh 2°C",
      desc="Thông số Trinity i15 Pro: 27J, 100W, đèn kép + PHR 4 xung, sapphire 16,6 cm² 2°C, Auto Glide 0,15 s, app CTONE. Giá 4.200.000 ₫, bảo hành 24 tháng, hoàn tiền 30 ngày.",
      h1="URMINE Trinity i15 Pro",
-     answer="Trinity i15 Pro (model DT015 Pro) là máy triệt lông IPL cao cấp nhất của URMINE: năng lượng 27J, đèn kép kết hợp PHR 4 xung, mặt sapphire 16,6 cm² làm lạnh 2°C, triệt toàn thân khoảng 10 phút với Auto Glide. Giá 4.200.000 ₫, bảo hành 24 tháng.",
+     answer="Trinity i15 Pro (model DT015 Pro) là máy triệt lông IPL cao cấp nhất của URMINE: năng lượng 27J, đèn kép kết hợp PHR 4 xung, mặt sapphire 16,6 cm² làm lạnh 2°C, triệt toàn thân khoảng 10 phút với Auto Glide. Giá 4.200.000 ₫, bảo hành 24 tháng. Trên Shopee và TikTok Shop chính thức, Trinity i15 Pro có " + vnum(rating_total("trinity")[1]) + " đánh giá, điểm trung bình " + vnum(rating_total("trinity")[0], 2) + "/5 (" + RATINGS_DATE + ").",
      body=[
          kv(TRINITY_SPECS),
          sec("Điểm khác biệt", """
@@ -150,6 +195,11 @@ page(path="/products/trinity-i15-pro/", crumb="Trinity i15 Pro", parent=("/produ
 </ul>"""),
          sec("Cách dùng", ROUTINE_VI),
          sec("Không dùng khi", AVOID_VI),
+         sec("Đánh giá của khách mua trên Shopee và TikTok Shop", rating_table("trinity") + RATING_METHOD_VI + """
+<p>Trong các đánh giá 1–4 sao trên Shopee, nhận xét hay gặp nhất là <strong>sau 3–4 tuần chưa thấy lông giảm rõ</strong>, tiếp theo là <strong>máy ấm lên sau khoảng 5–10 phút dùng liên tục và tự chuyển chế độ</strong>, và một số ý kiến không hài lòng về việc đổi trả. Ví dụ, trích nguyên văn:</p>
+<blockquote><p>“Máy săn 3tr9. Mà kiểu xai 1 tháng rot thấy cung hiệu quả nma chậm. Hy vọng 2-3 tháng sau hiệu quả rõ rệt hơn. Máy xài ko đau rát nhưng tầm 5p -10 là nóng tự nhảy chế độ nên ko hài lòng điểm này lắm”</p><p class="src">Khách mua trên Shopee · 4 sao · 07/11/2026</p></blockquote>
+<blockquote><p>“Mình đã dùng đc hơn 3 tuần theo đúng lịch trình trên app. Tuy nhiên chưa thấy hiệu quả, có thể do lông mình hơi dày. | Máy k hề bị nóng khi dùng.”</p><p class="src">Khách mua trên Shopee · 4 sao · 15/10/2025</p></blockquote>
+<p><a href="/reviews/">Xem thêm đánh giá tốt và chưa tốt của khách mua</a>.</p>"""),
          sec("Bảo hành và chương trình 30 ngày", """
 <p>Trinity i15 Pro được bảo hành 24 tháng. Quét mã QR Zalo trên thiệp cảm ơn trong hộp để kích hoạt bảo hành và chương trình dùng thử 30 ngày. Nếu dùng đúng hướng dẫn 3–4 lần/tuần trong 4 tuần mà không có kết quả, bạn được hoàn tiền theo điều kiện chương trình. <a href="/warranty/">Xem chi tiết</a>.</p>"""),
          STORES_VI],
@@ -161,11 +211,11 @@ page(path="/products/trinity-i15-pro/", crumb="Trinity i15 Pro", parent=("/produ
 # ---------------- PRODUCT: NOVA ----------------
 page(path="/products/nova-p5/", crumb="Nova P5", parent=("/products/", "Sản phẩm"), eyebrow="Sản phẩm tối ưu",
      schema="Product", product=dict(name="URMINE Nova P5", model=None, price="2550000", url=SHOP + "/san-pham/nova-p5", image=None,
-                                     desc="Máy triệt lông IPL tia kép 22J, sapphire 4°C, dùng cho body, bikini và mặt, app CTONE, bảo hành 24 tháng.", rating=None),
+                                     desc="Máy triệt lông IPL tia kép 22J, sapphire 4°C, dùng cho body, bikini và mặt, app CTONE, bảo hành 24 tháng.", rating=rating_ld("nova")),
      title="URMINE Nova P5: máy triệt lông IPL 22J, sapphire 4°C, giá 2.550.000 ₫",
      desc="Thông số URMINE Nova P5: 22J, 78W, IPL tia kép, sapphire 4–15°C, triệt body, bikini và mặt, app CTONE, 3 màu. Giá 2.550.000 ₫, bảo hành 24 tháng.",
      h1="URMINE Nova P5",
-     answer="Nova P5 là máy triệt lông IPL tia kép 22J của URMINE, có mặt sapphire làm lạnh 4°C, dùng cho body, bikini và mặt, kết nối app CTONE. Giá 2.550.000 ₫, bảo hành 24 tháng, có 3 màu tím, xanh, đen.",
+     answer="Nova P5 là máy triệt lông IPL tia kép 22J của URMINE, có mặt sapphire làm lạnh 4°C, dùng cho body, bikini và mặt, kết nối app CTONE. Giá 2.550.000 ₫, bảo hành 24 tháng, có 3 màu tím, xanh, đen. Trên Shopee và TikTok Shop chính thức, Nova P5 có " + vnum(rating_total("nova")[1]) + " đánh giá, điểm trung bình " + vnum(rating_total("nova")[0], 2) + "/5 (" + RATINGS_DATE + ").",
      body=[kv(NOVA_SPECS),
            sec("Nova P5 phù hợp với ai", """
 <ul>
@@ -173,6 +223,8 @@ page(path="/products/nova-p5/", crumb="Nova P5", parent=("/products/", "Sản ph
 <li>Người cần máy nhẹ (188 g), dễ cầm khi triệt lâu.</li>
 <li>Nếu chủ yếu triệt lông cứng vùng nách, bikini hoặc da nhạy nhiệt, hãy cân nhắc <a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> (27J, sapphire 2°C, PHR 4 xung).</li>
 </ul>"""),
+           sec("Đánh giá của khách mua trên Shopee và TikTok Shop", rating_table("nova") + RATING_METHOD_VI +
+               '<p>Nova P5 bán sau hai dòng còn lại nên số đánh giá còn ít; trên Shopee chưa có đánh giá 1–2 sao. <a href="/reviews/">Xem đánh giá của khách mua các dòng máy URMINE</a>.</p>'),
            sec("Cách dùng", ROUTINE_VI), sec("Không dùng khi", AVOID_VI), STORES_VI],
      faq=[("Nova P5 khác Trinity i15 Pro thế nào?", "Nova P5 có năng lượng 22J, sapphire 4°C, IPL tia kép. Trinity i15 Pro mạnh hơn với 27J, sapphire 16,6 cm² lạnh 2°C, thêm PHR 4 xung và Auto Glide."),
           ("Nova P5 có triệt mặt được không?", "Có, Nova P5 dùng được cho body, bikini và vùng mặt phù hợp. Tránh vùng quanh mắt và lông mày.")])
@@ -180,11 +232,11 @@ page(path="/products/nova-p5/", crumb="Nova P5", parent=("/products/", "Sản ph
 # ---------------- PRODUCT: ICE ----------------
 page(path="/products/ice-cooling/", crumb="Ice Cooling", parent=("/products/", "Sản phẩm"), eyebrow="Sản phẩm cơ bản",
      schema="Product", product=dict(name="URMINE Ice Cooling", model=None, price="1550000", url=SHOP + "/san-pham/ice-cooling", image=None,
-                                     desc="Máy triệt lông IPL cơ bản 19,8J, làm lạnh kim loại 5°C, 999.900 xung, dùng cho body, bảo hành 24 tháng.", rating=None),
+                                     desc="Máy triệt lông IPL cơ bản 19,8J, làm lạnh kim loại 5°C, 999.900 xung, dùng cho body, bảo hành 24 tháng.", rating=rating_ld("ice")),
      title="URMINE Ice Cooling: máy triệt lông IPL cơ bản 19,8J, giá 1.550.000 ₫",
      desc="Thông số URMINE Ice Cooling: 19,8J, 35W, làm lạnh kim loại 5–15°C, 999.900 xung, dùng cho tay chân, bản Pro kết nối app CTONE. Giá 1.550.000 ₫, bảo hành 24 tháng.",
      h1="URMINE Ice Cooling",
-     answer="Ice Cooling là dòng máy triệt lông IPL cơ bản của URMINE cho người mới bắt đầu: 19,8J, làm lạnh kim loại 5°C, 999.900 xung, dùng cho body (không dùng cho bikini và mặt). Giá 1.550.000 ₫, bảo hành 24 tháng.",
+     answer="Ice Cooling là dòng máy triệt lông IPL cơ bản của URMINE cho người mới bắt đầu: 19,8J, làm lạnh kim loại 5°C, 999.900 xung, dùng cho body (không dùng cho bikini và mặt). Giá 1.550.000 ₫, bảo hành 24 tháng. Trên Shopee và TikTok Shop chính thức, Ice Cooling có " + vnum(rating_total("ice")[1]) + " đánh giá, điểm trung bình " + vnum(rating_total("ice")[0], 2) + "/5 (" + RATINGS_DATE + ").",
      body=[kv(ICE_SPECS),
            sec("Ice Cooling phù hợp với ai", """
 <ul>
@@ -192,6 +244,12 @@ page(path="/products/ice-cooling/", crumb="Ice Cooling", parent=("/products/", "
 <li>Người cần mức chi phí thấp nhất trong dòng URMINE.</li>
 <li>Nếu cần triệt bikini hoặc mặt, hãy chọn <a href="/products/nova-p5/">Nova P5</a> hoặc <a href="/products/trinity-i15-pro/">Trinity i15 Pro</a>.</li>
 </ul>"""),
+           sec("Đánh giá của khách mua trên Shopee và TikTok Shop", rating_table("ice") + RATING_METHOD_VI + """
+<p>Trong các đánh giá 1–4 sao trên Shopee, nhận xét hay gặp nhất là <strong>chưa thấy lông giảm rõ sau vài tuần</strong> và <strong>máy nóng lên sau vài phút, đôi khi tự dừng phải bật lại</strong>, nên khó triệt liền một vùng lớn. Vài khách mua để triệt mặt hoặc bikini rồi mới biết Ice Cooling chỉ dùng cho body. Trích nguyên văn:</p>
+<blockquote><p>“Đóng gói ổn, máy dùng thỉnh thoảng đang bật auto nhưng tự động dừng, phải tắt máy đi bật lại mới triệt tiếp được”</p><p class="src">Khách mua trên Shopee · 2 sao · 14/10/2026</p></blockquote>
+<blockquote><p>“Mua máy triệt thi chủ yêu là triệt mặt, nách, bi.. Mà mua xong hỏi cách xài thì shop nói k nên dùng cho vùng mặt, bi... Là sao chèn.”</p><p class="src">Khách mua trên Shopee · 2 sao · 16/08/2026</p></blockquote>
+<blockquote><p>“mình đã dùng được 3 tuần rồi, mỗi tuần 2-3l thì bây giờ mình quay lại đánh giá, hiện tại thì mình có thấy lông tay mọc chậm hơn còn chân và nách thì chưa thấy gì, có làm mát nma nếu liên tục thì vẫn có nóng nhẹ nma chịu được mình nghĩ cần phải dùng liên tục”</p><p class="src">Khách mua trên Shopee · 4 sao · 07/09/2026</p></blockquote>
+<p>Nếu bạn cần triệt một vùng lớn liên tục, hoặc triệt bikini, mặt, hãy cân nhắc <a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> hoặc <a href="/products/nova-p5/">Nova P5</a>. <a href="/reviews/">Xem thêm đánh giá của khách mua</a>.</p>"""),
            sec("Cách dùng", ROUTINE_VI), sec("Không dùng khi", AVOID_VI), STORES_VI],
      faq=[("Ice Cooling bản thường và bản Pro khác nhau gì?", "Bản Pro kết nối được app CTONE để theo dõi liệu trình; bản thường không có kết nối app."),
           ("Ice Cooling có dùng cho bikini được không?", "Không. Ice Cooling chỉ dùng cho body, không dùng cho vùng bikini và mặt.")])
@@ -234,14 +292,18 @@ page(path="/compliance/", crumb="Chứng nhận", eyebrow="Chứng nhận và ki
 
 # ---------------- WARRANTY ----------------
 page(path="/reviews/", crumb="Đánh giá của khách hàng", eyebrow="Đánh giá", schema="Article",
-     title="Đánh giá máy triệt lông URMINE từ khách mua thật trên TikTok Shop",
-     desc="Trích nguyên văn 21 đánh giá của khách mua máy triệt lông URMINE trên TikTok Shop: cảm giác khi triệt, đầu làm lạnh, kết quả sau vài tuần, so với spa, và cả những nhận xét chưa thấy hiệu quả rõ.",
+     title="Đánh giá máy triệt lông URMINE: điểm trên Shopee, TikTok Shop và nhận xét thật của khách mua",
+     desc="Máy triệt lông URMINE có " + vnum(rating_total("shop")[1]) + " đánh giá trên Shopee Mall và TikTok Shop chính thức, trung bình " + vnum(rating_total("shop")[0], 2) + "/5 (" + RATINGS_DATE + "). Điểm theo từng model, trích nguyên văn đánh giá 5 sao và cả đánh giá 1–3 sao.",
      h1="Khách mua nói gì về máy triệt lông URMINE",
-     answer="Trang này trích nguyên văn 21 đánh giá của khách đã mua máy triệt lông URMINE trên TikTok Shop, chọn từ hơn 140 đánh giá có nội dung về triệt lông trong dữ liệu gian hàng xuất ngày 05/12/2026. Khách hay nhắc nhất đến đầu triệt mát lạnh, ít đau; nhiều người thấy lông mọc chậm, mảnh và dễ rụng sau khoảng 2–4 tuần triệt đều; một số người viết rằng sau 1–2 tuần chưa thấy hiệu quả rõ hoặc máy vẫn ấm ở mức cao. Kết quả khác nhau theo cơ địa, màu lông, màu da và mức độ đều đặn.",
-     body=[sec("Các đánh giá này lấy từ đâu", """<ul>
-<li><strong>Nguồn:</strong> đánh giá của người mua trên gian hàng TikTok Shop chính thức của URMINE, theo tệp do gian hàng xuất ngày 05/12/2026. Tệp gồm đánh giá cho mọi sản phẩm của gian hàng từ 04/2025; trong đó có hơn 140 đánh giá có nội dung về triệt lông.</li>
-<li><strong>Cách chọn:</strong> URMINE tự chọn 21 đánh giá có nội dung cụ thể, gồm cả những nhận xét dè dặt. Đây không phải toàn bộ đánh giá và không phải khảo sát độc lập.</li>
-<li><strong>Nguyên văn:</strong> giữ đúng câu chữ của người mua, kể cả viết tắt và lỗi chính tả. Không ghi tên người mua. Không ghi tên model vì tệp xuất chỉ có mã sản phẩm.</li>
+     answer="Ngày " + RATINGS_DATE + ", gian hàng URMINE có " + vnum(rating_total("shop")[1]) + " đánh giá trên Shopee Mall và TikTok Shop, điểm trung bình " + vnum(rating_total("shop")[0], 2) + "/5 (Shopee " + vnum(_avg(RATINGS["shop"]["Shopee"])[0], 2) + " với " + vnum(_avg(RATINGS["shop"]["Shopee"])[1]) + " đánh giá; TikTok Shop " + vnum(_avg(RATINGS["shop"]["TikTok Shop"])[0], 2) + " với " + vnum(_avg(RATINGS["shop"]["TikTok Shop"])[1]) + "). Theo model: Trinity i15 Pro " + vnum(rating_total("trinity")[0], 2) + "/5 (" + vnum(rating_total("trinity")[1]) + " đánh giá), Ice Cooling " + vnum(rating_total("ice")[0], 2) + "/5 (" + vnum(rating_total("ice")[1]) + "), Nova P5 " + vnum(rating_total("nova")[0], 2) + "/5 (" + vnum(rating_total("nova")[1]) + "). Khách khen nhiều nhất đầu triệt mát, ít đau và lông mọc chậm, mảnh hơn sau 2–4 tuần; khách chấm thấp thường nói chưa thấy hiệu quả rõ sau vài tuần, máy nóng lên khi dùng lâu hoặc tự dừng, và chưa hài lòng về đổi trả.",
+     body=[sec("Điểm đánh giá trên Shopee và TikTok Shop", "<h3>Toàn gian hàng (mọi sản phẩm)</h3>" + rating_table("shop")
+               + "<h3>Trinity i15 Pro</h3>" + rating_table("trinity") + "<h3>Ice Cooling</h3>" + rating_table("ice") + "<h3>Nova P5</h3>" + rating_table("nova")
+               + RATING_METHOD_VI.replace("các tin đăng bán model này", "các tin đăng bán từng model")
+               + "<p>Số toàn gian hàng gồm cả sản phẩm khác (máy sấy tóc, bàn chải điện, quà tặng kèm). Theo model, số liệu chỉ tính các tin đăng có ghi rõ tên model; khoảng 35 đánh giá trên Shopee thuộc tin đăng không ghi model nên không được tính vào model nào.</p>"),
+           sec("Các trích dẫn bên dưới lấy từ đâu", """<ul>
+<li><strong>Đánh giá 5 sao trên TikTok Shop:</strong> 21 trích dẫn chọn từ tệp đánh giá 5 sao gian hàng xuất ngày 05/12/2026 (1.160 đánh giá 5 sao từ 04/2025), trong đó hơn 140 đánh giá có nội dung về triệt lông. Tệp chỉ có mã sản phẩm nên các trích dẫn này không ghi model.</li>
+<li><strong>Đánh giá 1–4 sao trên Shopee:</strong> đã đọc toàn bộ 162 đánh giá 1–4 sao của gian hàng ngày 06/12/2026; phần “Khách chưa hài lòng điều gì” trích những đánh giá về máy triệt lông có nội dung cụ thể, kèm model và số sao.</li>
+<li><strong>Nguyên văn:</strong> giữ đúng câu chữ của người mua, kể cả viết tắt và lỗi chính tả; dấu “ | ” là chỗ ngắt giữa các mục trong mẫu đánh giá của Shopee. Không ghi tên người mua.</li>
 <li><strong>Lưu ý:</strong> đây là trải nghiệm cá nhân, không phải cam kết về hiệu quả. Hãy dùng máy theo <a href="/manuals/">sách hướng dẫn</a> và <a href="/guides/ipl-routine-and-aftercare/">lịch triệt URMINE khuyến nghị</a> (3–4 lần mỗi tuần trong 4 tuần đầu).</li>
 </ul>"""),
            sec('Cảm giác khi triệt và đầu làm lạnh', """<blockquote><p>“Máy triệt êm, ko hề đau, mát lạnh. Dao tặng kèm có gel cạo trơn dễ lắm”</p><p class="src">Khách mua trên TikTok Shop · 09/08/2026</p></blockquote>
@@ -257,20 +319,31 @@ page(path="/reviews/", crumb="Đánh giá của khách hàng", eyebrow="Đánh g
            sec('So với triệt ở spa', """<blockquote><p>“Xịn điên lun á máy triệt lạnh biết vậy lâu mua sớm tí đở tốn 5tr gói triệt bi mua máy này triệt toàn thân rồi Nên mua đi mn ơi đừng tốn tiền ra spa làm gì ít khi đánh giá lắm do này mua hơi mắc mà nó đáng đồng tiền,phân vâng lắm bỏ tiền ra mua mà nó đáng giờ thấy hết tiết tiền òy”</p><p class="src">Khách mua trên TikTok Shop · 20/10/2026</p></blockquote>
 <blockquote><p>“Mình đã triệt 1 liệu trình ở spa rồi mua máy về triệt duy trì thì ok lông có thưa mảnh và mộc chậm, mình đã từng dùng máy rồi nên triệt mức 6 7 vẫn ok nó hơi ấm ấm bật chế độ lớn quá thì sẽ không nghe mát, dưới mức 5 thì cảm nhận đầu triệt lạnh rất rõ 💯”</p><p class="src">Khách mua trên TikTok Shop · 24/12/2025</p></blockquote>
 <blockquote><p>“Máy triệt ok nhé mn.tính đi spa triệt bi mà ngại, tìm hiểu kĩ lắm mới dám mua.Nách từng triệt spa thì sau 2b dùng máy này là nhặt lông bằng tay đc luôn.Chân chưa từng triệt bao giờ lại còn hay cạo mà đến buổi t4 cũng động là rụng luôn.Bi thì chưa thấy gì.Đợi khi nào bi có kq t review tiếp cho mấy bà”</p><p class="src">Khách mua trên TikTok Shop · 15/07/2026</p></blockquote>"""),
-           sec('Những nhận xét dè dặt hơn', """<blockquote><p>“Sau 13 lần triệt thì thấy lông có mọc chậm hơn 1 xíu, có vài sợi dùng tay kéo nhẹ là đi luôn, ngoài ra chưa có gì rõ rệt lắm. Đối với lông cứng như chân tui nghĩ mn nên sài mức triệt PHR thì mới nhanh có kết quả tuy sẽ hơi châm chích 1 xíu. Tất nhiên mn nên cho da quen từ từ rồi hẳn tăng mức độ lên”</p><p class="src">Khách mua trên TikTok Shop · 04/11/2026</p></blockquote>
+           sec('Những nhận xét dè dặt hơn (vẫn chấm 5 sao trên TikTok Shop)', """<blockquote><p>“Sau 13 lần triệt thì thấy lông có mọc chậm hơn 1 xíu, có vài sợi dùng tay kéo nhẹ là đi luôn, ngoài ra chưa có gì rõ rệt lắm. Đối với lông cứng như chân tui nghĩ mn nên sài mức triệt PHR thì mới nhanh có kết quả tuy sẽ hơi châm chích 1 xíu. Tất nhiên mn nên cho da quen từ từ rồi hẳn tăng mức độ lên”</p><p class="src">Khách mua trên TikTok Shop · 04/11/2026</p></blockquote>
 <blockquote><p>“Mình triệt bi nhận máy được 1 tuần đã triệt 3 lần chưa thấy hiệu quả gì nhiều sẽ quay lại đánh giá sao tuy nhiên máy không nóng cảm giác mát lạnh dễ chịu”</p><p class="src">Khách mua trên TikTok Shop · 15/09/2026</p></blockquote>
 <blockquote><p>“Máy đẹp, cầm chắc tay,mua zề triệt cách ngày, chưa thấy hiệu quả rõ lắm.Chắc chờ thời gian mới biết”</p><p class="src">Khách mua trên TikTok Shop · 27/08/2026</p></blockquote>
 <blockquote><p>“Đã triệt lạnh ở spa nên máy này m triệt cảm giác nó bị nóng í”</p><p class="src">Khách mua trên TikTok Shop · 01/08/2026</p></blockquote>
 <blockquote><p>“Hiệu suất: xài tầm 30p là thấy mấy nóng nhaa nhma triệt cũng ok cũng ổn với tầm giá 1tr5 thì cũng đc”</p><p class="src">Khách mua trên TikTok Shop · 20/03/2026</p></blockquote>
 <blockquote><p>“Hàng giao nhanh đóng gói cẩn thận triệt mát kh bị nóng có giảm nhẹ sau 4 5 lần triệt nhưng cần kiên trì”</p><p class="src">Khách mua trên TikTok Shop · 21/11/2026</p></blockquote>"""),
+           sec('Khách chưa hài lòng điều gì (đánh giá 1–4 sao trên Shopee)', """<p>Trên Shopee, máy triệt lông URMINE có 120 đánh giá 1–4 sao (Trinity i15 Pro 54, Ice Cooling 62, Nova P5 1, tin đăng không ghi model 3). Ý kiến hay gặp nhất: <strong>chưa thấy lông giảm rõ sau 3–4 tuần</strong>; <strong>máy nóng lên sau vài phút dùng liên tục</strong>, nhất là Ice Cooling; <strong>máy tự dừng hoặc tự đổi chế độ</strong> phải bật lại; một số người <strong>không hài lòng về đổi trả và phản hồi tin nhắn</strong>. Trích nguyên văn:</p>
+<blockquote><p>“Mình dùng gần 1 tháng và chưa thấy sự thay đổi nào cả, mỗi lần dùng đều thấy nóng rát, đầu lạnh không giúp ít được gì, mình vẫn đang ở mức 1, nách mình vẫn mọc lại lông cứng đều đều ạ 😔”</p><p class="src">Khách mua Ice Cooling trên Shopee · 1 sao · 13/10/2026</p></blockquote>
+<blockquote><p>“Máy đẹp nhưng triệt chất lượng không đẹp. Triệt bi 4 lần đều ở mức 4 nhưng lông vẫn mọc. Nhắn tin shop không trả lời.”</p><p class="src">Khách mua Trinity i15 Pro trên Shopee · 1 sao · 06/11/2025</p></blockquote>
+<blockquote><p>“Ko có hiệu quả sau một tháng sử dụng thì bị viêm lỗ chân lông phí tiền :)”</p><p class="src">Khách mua Trinity i15 Pro trên Shopee · 1 sao · 02/05/2026</p></blockquote>
+<blockquote><p>“Lúc mua thì nói cho đổi trả trong 30 ngày, sử dụng thấy không phù hợp thì không cho trả cần có giấy của bv khám mới cho trả?”</p><p class="src">Khách mua Trinity i15 Pro trên Shopee · 1 sao · 17/05/2026</p></blockquote>
+<blockquote><p>“Máy săn 3tr9. Mà kiểu xai 1 tháng rot thấy cung hiệu quả nma chậm. Hy vọng 2-3 tháng sau hiệu quả rõ rệt hơn. Máy xài ko đau rát nhưng tầm 5p -10 là nóng tự nhảy chế độ nên ko hài lòng điểm này lắm”</p><p class="src">Khách mua Trinity i15 Pro trên Shopee · 4 sao · 07/11/2026</p></blockquote>
+<blockquote><p>“Đóng gói ổn, máy dùng thỉnh thoảng đang bật auto nhưng tự động dừng, phải tắt máy đi bật lại mới triệt tiếp được”</p><p class="src">Khách mua Ice Cooling trên Shopee · 2 sao · 14/10/2026</p></blockquote>
+<blockquote><p>“Mua máy triệt thi chủ yêu là triệt mặt, nách, bi.. Mà mua xong hỏi cách xài thì shop nói k nên dùng cho vùng mặt, bi... Là sao chèn.”</p><p class="src">Khách mua Ice Cooling trên Shopee · 2 sao · 16/08/2026</p></blockquote>
+<blockquote><p>“Với tầm giá này thì PHẢI đi spa triệt trước (tốt nhất là bằng Diode laser) rồi mua máy này dùng thì mới có hiệu quả.”</p><p class="src">Khách mua Ice Cooling trên Shopee · 4 sao · 11/07/2026</p></blockquote>
+<p>Ice Cooling chỉ dùng cho body, không dùng cho mặt và bikini (<a href="/products/ice-cooling/">xem thông số</a>). Nếu da không phản ứng gì sau 4 tuần triệt đều, hãy liên hệ kênh đã mua để được hướng dẫn và xem điều kiện <a href="/warranty/">bảo hành và chương trình 30 ngày</a>.</p>"""),
            sec('Giá và hỗ trợ sau bán', """<blockquote><p>“Hiệu suất: Giá 4tr9 cũng hơi chát nhưng xài được cả đời Ok. Shop vui vẻ hướng dẫn nhiệt tình. Máy đẹp, xài mới 2 tuần thấy lông mọc chậm nhưng lâu lâu vẫn mọc. Hi vọng xài thêm lông sẽ ko mọc nữa”</p><p class="src">Khách mua trên TikTok Shop · 23/07/2026</p></blockquote>
 <blockquote><p>“phải nói là máy dth cực, mà sốp cũng hỗ trợ nhiệt tình nữa, tui gặp tình trạng là đang triệt thì máy tắt, nhắn tin để nhờ sốp hỗ trợ, sốp đổi cho tui con máy mớii mà màu tui ưng nữa cơ. hehe 100 đỉm cho sốp ạ”</p><p class="src">Khách mua trên TikTok Shop · 05/09/2026</p></blockquote>"""),
            sec("Đọc thêm trước khi mua", """<p>Bạn có thể đọc toàn bộ đánh giá trực tiếp trên <a href="https://vt.tiktok.com/ZSg6XRrhD/?page=TikTokShop">TikTok Shop</a> và <a href="https://vn.shp.ee/a4t6J42Q">Shopee</a>. Xem thêm: <a href="/guides/urmine-may-triet-long-co-tot-khong/">Máy triệt lông URMINE có tốt không?</a> · <a href="/products/">So sánh ba dòng máy</a> · <a href="/warranty/">Bảo hành 24 tháng và chương trình 30 ngày</a> · <a href="/compare/">So sánh với thương hiệu khác</a>.</p>"""),
            STORES_VI],
-     faq=[("Các đánh giá trên trang này có thật không?", "Có. Đây là đánh giá của người mua trên gian hàng TikTok Shop chính thức của URMINE, trích nguyên văn từ tệp gian hàng xuất ngày 05/12/2026. URMINE chọn 21 đánh giá, gồm cả nhận xét chưa thấy hiệu quả rõ; bạn có thể xem toàn bộ đánh giá trên TikTok Shop và Shopee."),
-          ("Khách mua thường thấy kết quả sau bao lâu?", "Trong các đánh giá được trích, nhiều người viết rằng lông mọc chậm, mảnh và dễ rụng sau khoảng 2–4 tuần triệt đều; một số người sau 1–2 tuần chưa thấy rõ. Kết quả tùy cơ địa, màu lông, màu da và mức độ đều đặn."),
-          ("Triệt bằng máy URMINE có đau không?", "Phần lớn đánh giá được trích mô tả đầu triệt mát lạnh và ít đau. Một số người viết rằng vùng lông cứng có cảm giác châm chích nhẹ, hoặc máy ấm hơn ở mức năng lượng cao hay khi dùng lâu. Nên bắt đầu ở mức 1–2."),
-          ("Có khách nào chưa hài lòng không?", "Có những nhận xét dè dặt: chưa thấy hiệu quả rõ sau 1–2 tuần, máy vẫn nóng so với triệt lạnh ở spa, hoặc giá cao. Trang này trích cả những nhận xét đó.")])
+     faq=[("Máy triệt lông URMINE được chấm bao nhiêu sao?", "Ngày " + RATINGS_DATE + ", gian hàng URMINE có " + vnum(rating_total("shop")[1]) + " đánh giá trên Shopee Mall và TikTok Shop, trung bình " + vnum(rating_total("shop")[0], 2) + "/5. Trinity i15 Pro " + vnum(rating_total("trinity")[0], 2) + "/5 (" + vnum(rating_total("trinity")[1]) + " đánh giá), Ice Cooling " + vnum(rating_total("ice")[0], 2) + "/5 (" + vnum(rating_total("ice")[1]) + "), Nova P5 " + vnum(rating_total("nova")[0], 2) + "/5 (" + vnum(rating_total("nova")[1]) + ")."),
+          ("Các đánh giá trên trang này có thật không?", "Có. Số sao đọc từ trang quản lý đánh giá của gian hàng Shopee và TikTok Shop chính thức, không lọc bỏ đánh giá thấp. Các trích dẫn giữ nguyên văn, gồm cả đánh giá 1–2 sao; bạn có thể đọc toàn bộ đánh giá trên Shopee và TikTok Shop."),
+          ("Khách mua thường thấy kết quả sau bao lâu?", "Nhiều khách chấm cao viết rằng lông mọc chậm, mảnh và dễ rụng sau khoảng 2–4 tuần triệt đều. Lý do phổ biến nhất trong đánh giá thấp là chưa thấy lông giảm rõ sau 3–4 tuần. Kết quả tùy cơ địa, màu lông, màu da và mức độ đều đặn."),
+          ("Triệt bằng máy URMINE có đau không?", "Phần lớn khách mô tả đầu triệt mát và ít đau. Một số người viết rằng máy nóng lên sau vài phút dùng liên tục, nhất là Ice Cooling, hoặc châm chích ở mức cao. Nên bắt đầu ở mức 1–2."),
+          ("Có khách nào chưa hài lòng không?", "Có. Trên Shopee có 120 đánh giá 1–4 sao cho máy triệt lông; lý do hay gặp là chưa thấy hiệu quả rõ, máy nóng hoặc tự dừng khi dùng lâu, và đổi trả. Trang này trích nguyên văn một số đánh giá đó.")])
 
 page(path="/warranty/", crumb="Bảo hành", eyebrow="Bảo hành",
      title="Bảo hành máy triệt lông URMINE 24 tháng và chương trình hoàn tiền 30 ngày",

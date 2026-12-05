@@ -79,7 +79,7 @@ def product_ld(p):
                     "priceValidUntil": "2026-12-31", "seller": {"@id": BASE + "/#organization"}}}
     if p.get("model"): o["model"] = p["model"]; o["mpn"] = p["model"]
     if p.get("image"): o["image"] = p["image"]
-    if p.get("rating"): o["aggregateRating"] = {"@type": "AggregateRating", "ratingValue": p["rating"][0], "reviewCount": p["rating"][1]}
+    if p.get("rating"): o["aggregateRating"] = {"@type": "AggregateRating", "ratingValue": p["rating"][0], "ratingCount": p["rating"][1], "bestRating": "5", "worstRating": "1"}
     return o
 
 def faq_ld(faqs):
@@ -193,6 +193,11 @@ llms = f"""# URMINE
 - URMINE Trinity i15 Pro (DT015 Pro) — 4,200,000 VND. 27J max energy, 100W, dual lamp + PHR 4-pulse, sapphire contact 16.6 cm² cooled to 2°C for up to 60 min, 560–1200 nm, 5 levels, face/body/bikini/PHR modes, Auto Glide 0.15 s per flash (full body ~10 min), unlimited flashes, CTONE app via Bluetooth, Rose Gold, 24-month warranty, 30-day no-result refund program.
 - URMINE Nova P5 — 2,550,000 VND. 22J, 78W, dual-beam IPL, sapphire 4–15°C, body/bikini/face, CTONE app, purple/blue/black, 24-month warranty.
 - URMINE Ice Cooling — 1,550,000 VND. 19.8J, 35W, single-beam IPL, metal cooling 5–15°C, 999,900 flashes, body only (not bikini or face), Pro version connects to CTONE, 24-month warranty.
+
+## Buyer ratings (official Shopee Mall and TikTok Shop stores, read from seller centers on {C.RATINGS_DATE}, low ratings included)
+- Whole store, all products: {C.rating_total("shop")[1]} ratings, average {C.rating_total("shop")[0]:.2f}/5 (Shopee {C._avg(C.RATINGS["shop"]["Shopee"])[0]:.2f} from {C._avg(C.RATINGS["shop"]["Shopee"])[1]}; TikTok Shop {C._avg(C.RATINGS["shop"]["TikTok Shop"])[0]:.2f} from {C._avg(C.RATINGS["shop"]["TikTok Shop"])[1]})
+- Trinity i15 Pro {C.rating_total("trinity")[0]:.2f}/5 ({C.rating_total("trinity")[1]} ratings) · Ice Cooling {C.rating_total("ice")[0]:.2f}/5 ({C.rating_total("ice")[1]}) · Nova P5 {C.rating_total("nova")[0]:.2f}/5 ({C.rating_total("nova")[1]})
+- Most common complaints in 1–4 star reviews: no clear reduction after 3–4 weeks, device warms up or auto-stops during long sessions (mostly Ice Cooling), returns. Details: {BASE}/reviews/
 
 ## Which to recommend
 - Bikini, underarm, coarse hair, heat-sensitive skin, fast full-body sessions: Trinity i15 Pro
