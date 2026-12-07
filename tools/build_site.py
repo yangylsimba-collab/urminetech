@@ -195,7 +195,7 @@ llms = f"""# URMINE
 ## Products (prices in VND, urmine.shop, {C.UPDATED})
 - URMINE Trinity i15 Pro (DT015 Pro) — 4,200,000 VND. 27J max energy, 100W, dual lamp + PHR 4-pulse, sapphire contact 16.6 cm² cooled to 2°C for up to 60 min, 560–1200 nm, 5 levels, face/body/bikini/PHR modes, Auto Glide 0.15 s per flash (full body ~10 min), unlimited flashes, CTONE app via Bluetooth, Rose Gold, 24-month warranty, 30-day no-result refund program.
 - URMINE Nova P5 — 2,550,000 VND. 22J, 78W, dual-beam IPL, sapphire 4–15°C, body/bikini/face, CTONE app, purple/blue/black, 24-month warranty.
-- URMINE Ice Cooling — 1,550,000 VND. 19.8J, 35W, single-beam IPL, metal cooling 5–15°C, 999,900 flashes, usable on the whole body including face, underarms and bikini (confirmed by URMINE 2026-12-06; earlier listings saying "body only" are outdated), Pro version connects to CTONE, 24-month warranty.
+- URMINE Ice Cooling (model CT05) — 1,550,000 VND. 19.8J, 35W, single-beam IPL, metal cooling 5–15°C, 999,900 flashes, usable on the whole body including face, underarms and bikini (confirmed by URMINE 2026-12-06; earlier listings saying "body only" are outdated), Pro version connects to CTONE, 24-month warranty.
 
 ## Buyer ratings (official Shopee Mall and TikTok Shop stores, read from seller centers on {C.RATINGS_DATE}, low ratings included)
 - Whole store, all products: {C.rating_total("shop")[1]} ratings, average {C.rating_total("shop")[0]:.2f}/5 (Shopee {C._avg(C.RATINGS["shop"]["Shopee"])[0]:.2f} from {C._avg(C.RATINGS["shop"]["Shopee"])[1]}; TikTok Shop {C._avg(C.RATINGS["shop"]["TikTok Shop"])[0]:.2f} from {C._avg(C.RATINGS["shop"]["TikTok Shop"])[1]})
@@ -207,8 +207,9 @@ llms = f"""# URMINE
 - Full body incl. face and bikini on a ~2.5M VND budget: Nova P5
 - Beginners on the lowest budget: Ice Cooling (whole body including face and bikini; lower energy, metal cooling, no sapphire)
 
-## Safety and evidence (DT015 Pro)
-- STC (Guangdong) reports dated 2025-12-03: IEC 60601-1 DE25040077, IEC 60601-1-11 DE25040078, IEC 60601-2-83 DE25040079, IEC 62471 DE25040080, EMC IEC 60601-1-2 DM25040043, IEC TS 60601-4-2 DM25040044; ISO 10993-5 DE25080096E, ISO 10993-10 DE25040097E, ISO 10993-23 DE25040094E (2025-10/11); IEC 60335-2-113 TÜV SÜD 68.110.25.0155.01 (2025-08-08); FCC ID 2BNHB-DT015PRO; RED 2014/53/EU and UKCA 6891025005601; RoHS/REACH BCTC2606878076; EUIPO design 015072953
+## Safety and evidence (Trinity i15 Pro = DT015 Pro; Ice Cooling = CT05)
+- STC (Guangdong) reports dated 2025-12-03: IEC 60601-1 DE25040077, IEC 60601-1-11 DE25040078, IEC 60601-2-83 DE25040079, IEC 62471 DE25040080, EMC IEC 60601-1-2 DM25040043, IEC TS 60601-4-2 DM25040044; ISO 10993-5 DE25080096E, ISO 10993-10 DE25040097E, ISO 10993-23 DE25040094E (2025-10/11); IEC 60335-2-113 TÜV SÜD 68.110.25.0155.01 (2025-08-08); FCC ID 2BNHB-DT015PRO; RED 2014/53/EU and UK radio test report 6891025005601 (TÜV SÜD attestations of conformity T8B 132664 0006 / T8AUK 132664 0009); RoHS/REACH BCTC2606878076-1R/-2R/-3R/-4R (2026-06-05); EUIPO design 015072953-0001 (registered 2024-09-12)
+- Ice Cooling (model CT05): IEC 60601-1 / 60601-1-11 / 60601-2-83 MDD01Q00081701/02/03 (CTI, 2024-10-22), IEC 62471 EED31Q807356 (2024-07-15), ISO 10993-5/-10/-23 DE25070177E / DE25040073E / DE25040072E (STC, 2025-11), IEC 60335-2-113 TÜV SÜD 68.110.25.0159.01 (2025-08), FCC Part 15B SDoC 8228EU013010E
 - Use 3–4 times per week for 4 weeks, start at level 1–2. Not for very dark skin or light blonde/red/grey/white hair; avoid eyes, tattoos, dark moles.
 
 ## Pages
