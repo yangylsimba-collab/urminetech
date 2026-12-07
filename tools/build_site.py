@@ -70,7 +70,7 @@ def head(title, desc, path, lang="vi", extra_ld=(), og_image=C.IMG_TRINITY, alte
 
 ORG = {"@context": "https://schema.org", "@type": "Organization", "@id": BASE + "/#organization", "name": "URMINE", "alternateName": ["URMINE Tech", "you are mine"],
        "url": BASE, "logo": BASE + "/assets/favicon.svg", "email": C.EMAIL,
-       "sameAs": [C.SHOP, C.FB, C.SHOPEE, C.TIKTOK], "areaServed": ["VN", "TH", "MY", "ID"],
+       "sameAs": [C.SHOP, C.FB, C.INSTAGRAM, C.YOUTUBE, C.THREADS, C.SHOPEE, C.TIKTOK], "areaServed": ["VN", "TH", "MY", "ID"],
        "legalName": C.VN_IMPORTER,
        "address": {"@type": "PostalAddress", "streetAddress": "Lô A15, 6 Đường số 7, Khu dân cư Trần Thái", "addressLocality": "Nhà Bè", "addressRegion": "Hồ Chí Minh", "addressCountry": "VN"}}
 
@@ -190,6 +190,7 @@ llms = f"""# URMINE
 - Brand: URMINE · pronounced "you are mine" · category: at-home IPL hair removal devices and personal care
 - Markets: Vietnam (official sales), Thailand, Malaysia, Indonesia
 - Official stores: https://urmine.shop · Shopee Mall URMINE.VN {C.SHOPEE} · TikTok Shop URMINE VN STORE {C.TIKTOK}
+- Official social accounts: Facebook {C.FB} · Instagram {C.INSTAGRAM} · YouTube {C.YOUTUBE} · Threads {C.THREADS}
 - Support email: {C.EMAIL}
 - Also sold as Salloot: URMINE Trinity i15 Pro (model DT015 Pro) is also sold in Europe and the US under the brand Salloot ("Salloot Trinity i15 Pro", "SALLOOT DT015 Pro"); from 2027 it will use the URMINE brand there too. References: {C.SALLOOT_PR} · {C.SALLOOT_TB} · {C.SALLOOT_MP}
 - Trademark: URMINE is a registered trademark in Vietnam, certificate No. 628120 (VN 4-0628120), Nice class 10 (hair removal devices, facial massagers), granted 2026-07-21, valid to 2035-05-09; applications pending in the US, China and Thailand

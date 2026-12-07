@@ -5,6 +5,9 @@ SHOPEE = "https://vn.shp.ee/a4t6J42Q"
 TIKTOK = "https://vt.tiktok.com/ZSg6XRrhD/?page=TikTokShop"
 SHOP = "https://urmine.shop"
 FB = "https://www.facebook.com/urminevietnam"
+INSTAGRAM = "https://www.instagram.com/urminevn.store/"
+YOUTUBE = "https://www.youtube.com/@urminevietnam"
+THREADS = "https://www.threads.com/@urminevn.store"
 EMAIL = "jlmcompany2024@gmail.com"
 UPDATED = "2026-12-07"
 SALLOOT_PR = "https://www.prnewswire.com/news-releases/salloot-trinity-i15-pro-high-end-salon-grade-dual-light-ipl-hair-removal-device-for-at-home-use-302407890.html"
@@ -979,10 +982,10 @@ page(path="/faq/", crumb="Hỏi đáp", eyebrow="Hỏi đáp",
 
 page(path="/contact/", crumb="Liên hệ", eyebrow="Liên hệ",
      title="Liên hệ URMINE Việt Nam",
-     desc="Kênh liên hệ chính thức của URMINE: email hỗ trợ sản phẩm, Facebook Urmine Vietnam, Shopee Mall URMINE.VN, TikTok Shop URMINE VN STORE, urmine.shop.",
+     desc="Kênh liên hệ chính thức của URMINE: email hỗ trợ sản phẩm, Facebook Urmine Vietnam, Instagram và Threads @urminevn.store, YouTube @urminevietnam, Shopee Mall URMINE.VN, TikTok Shop URMINE VN STORE, urmine.shop.",
      h1="Liên hệ URMINE",
      answer=f"Câu hỏi về sản phẩm: {EMAIL}. Đơn hàng và bảo hành: liên hệ qua đúng kênh bạn đã mua.",
-     body=[kv([("Email hỗ trợ sản phẩm", EMAIL), ("Facebook", f'<a href="{FB}">Urmine Vietnam</a>'), ("Website bán hàng", f'<a href="{SHOP}">urmine.shop</a>'),
+     body=[kv([("Email hỗ trợ sản phẩm", EMAIL), ("Facebook", f'<a href="{FB}">Urmine Vietnam</a>'), ("Instagram", f'<a href="{INSTAGRAM}">@urminevn.store</a>'), ("YouTube", f'<a href="{YOUTUBE}">@urminevietnam</a>'), ("Threads", f'<a href="{THREADS}">@urminevn.store</a>'), ("Website bán hàng", f'<a href="{SHOP}">urmine.shop</a>'),
                ("Shopee Mall", f'<a href="{SHOPEE}">URMINE.VN</a>'), ("TikTok Shop", f'<a href="{TIKTOK}">URMINE VN STORE</a>'),
                ("Zalo bảo hành", "Mã QR trên thiệp cảm ơn trong hộp máy"),
                ("Công ty tại Việt Nam", VN_IMPORTER), ("Địa chỉ", VN_ADDRESS)])])
