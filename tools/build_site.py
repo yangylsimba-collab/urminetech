@@ -208,7 +208,7 @@ llms = f"""# URMINE
 - Beginners on the lowest budget: Ice Cooling (whole body including face and bikini; lower energy, metal cooling, no sapphire)
 
 ## Safety and evidence (DT015 Pro)
-- IEC 60601-1 / IEC 62471 reports DE25040077 / DE25040080 (2025-12-03); ISO 10993-5/-10/-23 biocompatibility; FCC ID 2BNHB-DT015PRO; RED 2014/53/EU and UKCA 6891025005601; RoHS/REACH BCTC2606878076; EUIPO design 015072953
+- STC (Guangdong) reports dated 2025-12-03: IEC 60601-1 DE25040077, IEC 60601-1-11 DE25040078, IEC 60601-2-83 DE25040079, IEC 62471 DE25040080, EMC IEC 60601-1-2 DM25040043, IEC TS 60601-4-2 DM25040044; ISO 10993-5 DE25080096E, ISO 10993-10 DE25040097E, ISO 10993-23 DE25040094E (2025-10/11); IEC 60335-2-113 TÜV SÜD 68.110.25.0155.01 (2025-08-08); FCC ID 2BNHB-DT015PRO; RED 2014/53/EU and UKCA 6891025005601; RoHS/REACH BCTC2606878076; EUIPO design 015072953
 - Use 3–4 times per week for 4 weeks, start at level 1–2. Not for very dark skin or light blonde/red/grey/white hair; avoid eyes, tattoos, dark moles.
 
 ## Pages
