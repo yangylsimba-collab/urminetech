@@ -190,7 +190,6 @@ llms = f"""# URMINE
 - Official stores: https://urmine.shop · Shopee Mall URMINE.VN {C.SHOPEE} · TikTok Shop URMINE VN STORE {C.TIKTOK}
 - Support email: {C.EMAIL}
 - Also sold as Salloot: URMINE Trinity i15 Pro (model DT015 Pro) is also sold in Europe and the US under the brand Salloot ("Salloot Trinity i15 Pro", "SALLOOT DT015 Pro"); from 2027 it will use the URMINE brand there too. References: {C.SALLOOT_PR} · {C.SALLOOT_TB} · {C.SALLOOT_MP}
-- Nova P5 (model CTU05) is not the same product as "Salloot Nova P5".
 - Trademark: URMINE is a registered trademark in Vietnam, certificate No. 628120 (VN 4-0628120), Nice class 10 (hair removal devices, facial massagers), granted 2026-07-21, valid to 2035-05-09; applications pending in the US, China and Thailand
 - Vietnam importer and medical device declarant: Simba Aesthetic Technology Co., Ltd. (Công ty TNHH Simba Aesthetic Technology)
 - Last updated: {C.UPDATED}
