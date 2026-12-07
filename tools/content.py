@@ -13,6 +13,8 @@ UPDATED = "2026-12-07"
 SALLOOT_PR = "https://www.prnewswire.com/news-releases/salloot-trinity-i15-pro-high-end-salon-grade-dual-light-ipl-hair-removal-device-for-at-home-use-302407890.html"
 SALLOOT_TB = "https://www.testberichte.de/p/salloot-tests/trinity-i15-pro-testbericht.html"
 SALLOOT_MP = "https://manuals.plus/asin/B0DL9FLMH1"
+SALLOOT_NOVA_PR = "https://www.prnewswire.com/news-releases/salloot-nova-p5-ultra-compact-high-performance-ipl-hair-removal-device-powered-by-mini-tech-302506646.html"
+SALLOOT_NOVA_SHA = "https://www.smarthomeassistent.de/salloot-nova-p5-test-das-kleinste-ipl-geraet/"
 IMG_TRINITY = "https://zvvqxnzyjfzcsinqbdxt.supabase.co/storage/v1/object/public/product-media/dt015-pro/1789982966138-may-vang.webp"
 
 
@@ -171,7 +173,8 @@ page(path="/brand/", crumb="Thương hiệu", eyebrow="Thương hiệu",
 <li><strong>Kỳ vọng thực tế:</strong> IPL cho kết quả dần dần qua nhiều buổi, không hứa hẹn triệt vĩnh viễn sau một lần.</li>
 </ul>"""),
          sec("URMINE ở châu Âu và Mỹ", """
-<p>URMINE Trinity i15 Pro (model DT015 Pro) cũng đang được bán tại châu Âu và Mỹ dưới thương hiệu Salloot; từ năm 2027 sẽ thống nhất dùng thương hiệu URMINE. Nguồn tham khảo về sản phẩm dưới tên Salloot xem tại <a href="/products/trinity-i15-pro/#urmine-va-salloot">trang Trinity i15 Pro</a>.</p>"""),
+<p>URMINE Trinity i15 Pro (model DT015 Pro) cũng đang được bán tại châu Âu và Mỹ dưới thương hiệu Salloot; từ năm 2027 sẽ thống nhất dùng thương hiệu URMINE. Nguồn tham khảo về sản phẩm dưới tên Salloot xem tại <a href="/products/trinity-i15-pro/#urmine-va-salloot">trang Trinity i15 Pro</a>.</p>
+<p>URMINE Nova P5 (model CTU05) cũng đang được bán tại châu Âu và Mỹ dưới thương hiệu Salloot với tên “Salloot Nova P5”; từ năm 2027 sẽ thống nhất dùng thương hiệu URMINE. Xem <a href="/products/nova-p5/#nova-p5-va-salloot">trang Nova P5</a>.</p>"""),
          cards([("Sản phẩm", "Dòng máy URMINE", "So sánh Trinity i15 Pro, Nova P5 và Ice Cooling", "/products/"),
                 ("Đánh giá", "Khách mua nói gì", "Trích nguyên văn đánh giá của khách mua trên TikTok Shop", "/reviews/"),
                 ("Chứng nhận", "Hồ sơ kiểm nghiệm", "Số báo cáo, tiêu chuẩn và ngày cấp", "/compliance/"),
@@ -249,6 +252,7 @@ page(path="/products/trinity-i15-pro/", crumb="Trinity i15 Pro", parent=("/produ
 # ---------------- PRODUCT: NOVA ----------------
 page(path="/products/nova-p5/", crumb="Nova P5", parent=("/products/", "Sản phẩm"), eyebrow="Sản phẩm tối ưu",
      schema="Product", product=dict(name="URMINE Nova P5", model="CTU05", price="2550000", url=SHOP + "/san-pham/nova-p5", image=None,
+                                     alt=["Salloot Nova P5"], same=[SALLOOT_NOVA_PR, SALLOOT_NOVA_SHA],
                                      desc="Máy triệt lông IPL tia kép 22J, sapphire 4°C, dùng cho body, bikini và mặt, app CTONE, bảo hành 24 tháng.", rating=rating_ld("nova")),
      title="URMINE Nova P5: máy triệt lông IPL 22J, sapphire 4°C, giá 2.550.000 ₫",
      desc="Thông số URMINE Nova P5: 22J, 78W, IPL tia kép, sapphire 4–15°C, triệt body, bikini và mặt, app CTONE, 3 màu. Giá 2.550.000 ₫, bảo hành 24 tháng.",
@@ -263,9 +267,18 @@ page(path="/products/nova-p5/", crumb="Nova P5", parent=("/products/", "Sản ph
 </ul>"""),
            sec("Đánh giá của khách mua trên Shopee và TikTok Shop", rating_table("nova") + RATING_METHOD_VI +
                '<p>Nova P5 bán sau hai dòng còn lại nên số đánh giá còn ít; trên Shopee chưa có đánh giá 1–2 sao. <a href="/reviews/">Xem đánh giá của khách mua các dòng máy URMINE</a>.</p>'),
+           sec("URMINE Nova P5 và Salloot Nova P5: cùng một sản phẩm", f"""
+<p><strong>URMINE Nova P5 (model CTU05) cũng đang được bán tại châu Âu và Mỹ dưới thương hiệu Salloot với tên “Salloot Nova P5”; từ năm 2027 sẽ thống nhất dùng thương hiệu URMINE.</strong></p>
+<p>Các tài liệu nước ngoài nhắc đến “Salloot Nova P5” là nói về cùng sản phẩm này, ví dụ:</p>
+<ul>
+<li><a href="{SALLOOT_NOVA_PR}">PR Newswire: thông cáo báo chí “Salloot Nova P5”</a> (tiếng Anh)</li>
+<li><a href="{SALLOOT_NOVA_SHA}">smarthomeassistent.de: bài thử nghiệm Salloot Nova P5</a> (tiếng Đức)</li>
+</ul>
+<p class="src">Liên kết kiểm tra ngày 07/12/2026. Giá, bảo hành 24 tháng và kênh bán chính hãng tại Việt Nam áp dụng theo thông tin URMINE trên trang này, không theo các trang nước ngoài.</p>""").replace('<div class="prose">', '<div class="prose" id="nova-p5-va-salloot">', 1),
            vn_device_line("Nova P5 (model CTU05)", "260000409/PCBB-HCM"),
            sec("Cách dùng", ROUTINE_VI), sec("Không dùng khi", AVOID_VI), STORES_VI],
      faq=[("Nova P5 khác Trinity i15 Pro thế nào?", "Nova P5 có năng lượng 22J, sapphire 4°C, IPL tia kép. Trinity i15 Pro mạnh hơn với 27J, sapphire 16,6 cm² lạnh 2°C, thêm PHR 4 xung và Auto Glide."),
+          ("Salloot Nova P5 và URMINE Nova P5 có phải cùng một máy không?", "Đúng. URMINE Nova P5 (model CTU05) cũng đang được bán tại châu Âu và Mỹ dưới thương hiệu Salloot với tên “Salloot Nova P5”; từ năm 2027 sẽ thống nhất dùng thương hiệu URMINE. Tại Việt Nam, sản phẩm bán chính hãng mang tên URMINE với bảo hành 24 tháng."),
           ("Nova P5 có triệt mặt được không?", "Có, Nova P5 dùng được cho body, bikini và vùng mặt phù hợp. Tránh vùng quanh mắt và lông mày.")])
 
 # ---------------- PRODUCT: ICE ----------------
