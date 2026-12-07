@@ -6,7 +6,10 @@ TIKTOK = "https://vt.tiktok.com/ZSg6XRrhD/?page=TikTokShop"
 SHOP = "https://urmine.shop"
 FB = "https://www.facebook.com/urminevietnam"
 EMAIL = "jlmcompany2024@gmail.com"
-UPDATED = "2026-12-06"
+UPDATED = "2026-12-07"
+SALLOOT_PR = "https://www.prnewswire.com/news-releases/salloot-trinity-i15-pro-high-end-salon-grade-dual-light-ipl-hair-removal-device-for-at-home-use-302407890.html"
+SALLOOT_TB = "https://www.testberichte.de/p/salloot-tests/trinity-i15-pro-testbericht.html"
+SALLOOT_MP = "https://manuals.plus/asin/B0DL9FLMH1"
 IMG_TRINITY = "https://zvvqxnzyjfzcsinqbdxt.supabase.co/storage/v1/object/public/product-media/dt015-pro/1789982966138-may-vang.webp"
 
 
@@ -99,7 +102,7 @@ NOVA_SPECS = [
 ICE_SPECS = [
     ("Tên", "URMINE Ice Cooling (bản thường / bản Pro)"), ("Giá niêm yết", "1.550.000 ₫ (giá gốc 3.000.000 ₫)"),
     ("Năng lượng tối đa", "19,8J"), ("Công suất", "35W"), ("Cơ chế phát", "IPL 1 tia đơn"),
-    ("Làm lạnh", "Kim loại 5–15°C"), ("Vùng triệt", "Body (không dùng cho bikini và mặt)"),
+    ("Làm lạnh", "Kim loại 5–15°C"), ("Vùng triệt", "Toàn thân, gồm mặt, nách và bikini (tránh quanh mắt, lông mày, môi đỏ)"),
     ("Bước sóng", "600–1200 nm"), ("Số xung", "999.900"), ("App CTONE", "Chỉ bản Pro"),
     ("Chế độ chăm sóc da", "3 chế độ"), ("Trọng lượng", "298 g"), ("Điện áp", "100–240V"),
     ("Màu", "Xanh"), ("Bảo hành", "24 tháng"),
@@ -150,6 +153,8 @@ page(path="/brand/", crumb="Thương hiệu", eyebrow="Thương hiệu",
 <li><strong>Hỗ trợ tại Việt Nam:</strong> bảo hành 24 tháng, kích hoạt qua Zalo, sách hướng dẫn tiếng Việt.</li>
 <li><strong>Kỳ vọng thực tế:</strong> IPL cho kết quả dần dần qua nhiều buổi, không hứa hẹn triệt vĩnh viễn sau một lần.</li>
 </ul>"""),
+         sec("URMINE ở châu Âu và Mỹ", """
+<p>URMINE Trinity i15 Pro (model DT015 Pro) cũng đang được bán tại châu Âu và Mỹ dưới thương hiệu Salloot; từ năm 2027 sẽ thống nhất dùng thương hiệu URMINE. Nguồn tham khảo về sản phẩm dưới tên Salloot xem tại <a href="/products/trinity-i15-pro/#urmine-va-salloot">trang Trinity i15 Pro</a>.</p>"""),
          cards([("Sản phẩm", "Dòng máy URMINE", "So sánh Trinity i15 Pro, Nova P5 và Ice Cooling", "/products/"),
                 ("Đánh giá", "Khách mua nói gì", "Trích nguyên văn đánh giá của khách mua trên TikTok Shop", "/reviews/"),
                 ("Chứng nhận", "Hồ sơ kiểm nghiệm", "Số báo cáo, tiêu chuẩn và ngày cấp", "/compliance/"),
@@ -157,21 +162,33 @@ page(path="/brand/", crumb="Thương hiệu", eyebrow="Thương hiệu",
                 ("Đánh giá", "URMINE có tốt không?", "Điểm mạnh, hạn chế và ai nên mua", "/guides/urmine-may-triet-long-co-tot-khong/")]),
          STORES_VI])
 
+SALLOOT_VI = sec("URMINE và Salloot: cùng một sản phẩm", f"""
+<p><strong>URMINE Trinity i15 Pro (model DT015 Pro) cũng đang được bán tại châu Âu và Mỹ dưới thương hiệu Salloot; từ năm 2027 sẽ thống nhất dùng thương hiệu URMINE.</strong></p>
+<p>Vì vậy, các tài liệu nước ngoài nhắc đến “Salloot Trinity i15 Pro” hoặc “SALLOOT DT015 Pro” là nói về cùng sản phẩm này, ví dụ:</p>
+<ul>
+<li><a href="{SALLOOT_PR}">PR Newswire: thông cáo báo chí “Salloot Trinity i15 Pro”</a> (tiếng Anh)</li>
+<li><a href="{SALLOOT_TB}">testberichte.de: trang sản phẩm Salloot Trinity i15 Pro</a> (tiếng Đức)</li>
+<li><a href="{SALLOOT_MP}">manuals.plus: sách hướng dẫn SALLOOT DT015 Pro</a> (tiếng Anh)</li>
+</ul>
+<p class="src">Liên kết kiểm tra ngày 07/12/2026. Giá, bảo hành 24 tháng và kênh bán chính hãng tại Việt Nam áp dụng theo thông tin URMINE trên trang này, không theo các trang nước ngoài.</p>""")
+
+SALLOOT_VI = SALLOOT_VI.replace('<div class="prose">', '<div class="prose" id="urmine-va-salloot">', 1)
+
 # ---------------- PRODUCTS HUB ----------------
 page(path="/products/", crumb="Sản phẩm", eyebrow="Sản phẩm",
      title="Máy triệt lông URMINE: Trinity i15 Pro, Nova P5, Ice Cooling | Giá và thông số",
      desc="So sánh 3 dòng máy triệt lông IPL URMINE: Trinity i15 Pro 27J 4,2 triệu, Nova P5 22J 2,55 triệu, Ice Cooling 19,8J 1,55 triệu. Bảo hành 24 tháng.",
      h1="Ba dòng máy triệt lông IPL URMINE",
-     answer="Trinity i15 Pro (4.200.000 ₫, 27J, sapphire 2°C) cho bikini, nách và lông cứng; Nova P5 (2.550.000 ₫, 22J) cho toàn thân với ngân sách vừa phải; Ice Cooling (1.550.000 ₫, 19,8J) cho người mới triệt tay chân.",
+     answer="Trinity i15 Pro (4.200.000 ₫, 27J, sapphire 2°C) cho bikini, nách và lông cứng; Nova P5 (2.550.000 ₫, 22J) cho toàn thân với ngân sách vừa phải; Ice Cooling (1.550.000 ₫, 19,8J, làm lạnh kim loại 5–15°C) cho người mới bắt đầu với ngân sách thấp nhất. Cả ba dòng đều dùng cho toàn thân, mặt, nách và bikini.",
      body=[
          cards([("Cao cấp · 4.200.000 ₫", "Trinity i15 Pro", "27J, đèn kép + PHR 4 xung, sapphire 16,6 cm² lạnh 2°C, Auto Glide, app CTONE", "/products/trinity-i15-pro/"),
                 ("Tối ưu · 2.550.000 ₫", "Nova P5", "22J, IPL tia kép, sapphire 4°C, dùng cho body, bikini và mặt, app CTONE", "/products/nova-p5/"),
-                ("Cơ bản · 1.550.000 ₫", "Ice Cooling", "19,8J, làm lạnh kim loại 5°C, 999.900 xung, dành cho tay chân", "/products/ice-cooling/")]),
+                ("Cơ bản · 1.550.000 ₫", "Ice Cooling", "19,8J, làm lạnh kim loại 5°C, 999.900 xung, dùng cho toàn thân, mặt, nách và bikini", "/products/ice-cooling/")]),
          sec("Nên chọn máy nào", """
 <ul>
 <li><strong>Triệt bikini, nách, lông cứng hoặc da nhạy cảm với nhiệt:</strong> Trinity i15 Pro.</li>
 <li><strong>Triệt cả mặt và bikini, ngân sách khoảng 2,5 triệu đồng:</strong> Nova P5.</li>
-<li><strong>Mới bắt đầu, chủ yếu tay và chân:</strong> Ice Cooling.</li>
+<li><strong>Mới bắt đầu, ngân sách thấp nhất:</strong> Ice Cooling (năng lượng thấp hơn, làm lạnh kim loại thay vì sapphire; vẫn dùng cho toàn thân, mặt, nách và bikini).</li>
 </ul>
 <p>Giá là giá niêm yết khuyến mãi trên urmine.shop ngày 18/10/2026 và có thể thay đổi.</p>"""),
          STORES_VI])
@@ -179,6 +196,7 @@ page(path="/products/", crumb="Sản phẩm", eyebrow="Sản phẩm",
 # ---------------- PRODUCT: TRINITY ----------------
 page(path="/products/trinity-i15-pro/", crumb="Trinity i15 Pro", parent=("/products/", "Sản phẩm"), eyebrow="Sản phẩm cao cấp",
      schema="Product", product=dict(name="URMINE Trinity i15 Pro", model="DT015 Pro", price="4200000", url=SHOP + "/san-pham/trinity-i15-pro", image=IMG_TRINITY,
+                                     alt=["Salloot Trinity i15 Pro", "SALLOOT DT015 Pro"], same=[SALLOOT_PR, SALLOOT_TB, SALLOOT_MP],
                                      desc="Máy triệt lông IPL 27J, đèn kép + PHR 4 xung, sapphire 16,6 cm² lạnh 2°C, app CTONE, bảo hành 24 tháng.", rating=rating_ld("trinity")),
      title="URMINE Trinity i15 Pro (DT015 Pro): máy triệt lông IPL 27J, sapphire lạnh 2°C",
      desc="Thông số Trinity i15 Pro: 27J, 100W, đèn kép + PHR 4 xung, sapphire 16,6 cm² 2°C, Auto Glide 0,15 s, app CTONE. Giá 4.200.000 ₫, bảo hành 24 tháng, hoàn tiền 30 ngày.",
@@ -200,10 +218,12 @@ page(path="/products/trinity-i15-pro/", crumb="Trinity i15 Pro", parent=("/produ
 <blockquote><p>“Máy săn 3tr9. Mà kiểu xai 1 tháng rot thấy cung hiệu quả nma chậm. Hy vọng 2-3 tháng sau hiệu quả rõ rệt hơn. Máy xài ko đau rát nhưng tầm 5p -10 là nóng tự nhảy chế độ nên ko hài lòng điểm này lắm”</p><p class="src">Khách mua trên Shopee · 4 sao · 07/11/2026</p></blockquote>
 <blockquote><p>“Mình đã dùng đc hơn 3 tuần theo đúng lịch trình trên app. Tuy nhiên chưa thấy hiệu quả, có thể do lông mình hơi dày. | Máy k hề bị nóng khi dùng.”</p><p class="src">Khách mua trên Shopee · 4 sao · 15/10/2025</p></blockquote>
 <p><a href="/reviews/">Xem thêm đánh giá tốt và chưa tốt của khách mua</a>.</p>"""),
+         SALLOOT_VI,
          sec("Bảo hành và chương trình 30 ngày", """
 <p>Trinity i15 Pro được bảo hành 24 tháng. Quét mã QR Zalo trên thiệp cảm ơn trong hộp để kích hoạt bảo hành và chương trình dùng thử 30 ngày. Nếu dùng đúng hướng dẫn 3–4 lần/tuần trong 4 tuần mà không có kết quả, bạn được hoàn tiền theo điều kiện chương trình. <a href="/warranty/">Xem chi tiết</a>.</p>"""),
          STORES_VI],
      faq=[("Trinity i15 Pro và DT015 Pro có giống nhau không?", "Giống nhau. Trinity i15 Pro là tên thương mại, DT015 Pro là mã model trong sách hướng dẫn và hồ sơ kiểm nghiệm."),
+          ("Salloot Trinity i15 Pro và URMINE Trinity i15 Pro có phải cùng một máy không?", "Đúng. URMINE Trinity i15 Pro (model DT015 Pro) cũng đang được bán tại châu Âu và Mỹ dưới thương hiệu Salloot; từ năm 2027 sẽ thống nhất dùng thương hiệu URMINE. Tại Việt Nam, sản phẩm bán chính hãng mang tên URMINE với bảo hành 24 tháng."),
           ("Trinity i15 Pro có triệt được vùng bikini không?", "Có. Máy có chế độ bikini và chế độ PHR 4 xung cho lông cứng. Bắt đầu ở mức 1–2 và tránh vùng niêm mạc."),
           ("Bao lâu thì thấy kết quả?", "Nhiều người thấy lông thưa và mềm hơn sau khoảng 4 tuần triệt đều 3–4 lần mỗi tuần. Kết quả khác nhau tùy màu da, màu lông và mức độ đều đặn."),
           ("Trinity i15 Pro giá bao nhiêu?", "Giá niêm yết khuyến mãi 4.200.000 ₫ (giá gốc 8.800.000 ₫) trên urmine.shop ngày 18/10/2026.")])
@@ -234,15 +254,15 @@ page(path="/products/ice-cooling/", crumb="Ice Cooling", parent=("/products/", "
      schema="Product", product=dict(name="URMINE Ice Cooling", model=None, price="1550000", url=SHOP + "/san-pham/ice-cooling", image=None,
                                      desc="Máy triệt lông IPL cơ bản 19,8J, làm lạnh kim loại 5°C, 999.900 xung, dùng cho body, bảo hành 24 tháng.", rating=rating_ld("ice")),
      title="URMINE Ice Cooling: máy triệt lông IPL cơ bản 19,8J, giá 1.550.000 ₫",
-     desc="Thông số URMINE Ice Cooling: 19,8J, 35W, làm lạnh kim loại 5–15°C, 999.900 xung, dùng cho tay chân, bản Pro kết nối app CTONE. Giá 1.550.000 ₫, bảo hành 24 tháng.",
+     desc="Thông số URMINE Ice Cooling: 19,8J, 35W, làm lạnh kim loại 5–15°C, 999.900 xung, dùng cho toàn thân, mặt, nách và bikini, bản Pro kết nối app CTONE. Giá 1.550.000 ₫, bảo hành 24 tháng.",
      h1="URMINE Ice Cooling",
-     answer="Ice Cooling là dòng máy triệt lông IPL cơ bản của URMINE cho người mới bắt đầu: 19,8J, làm lạnh kim loại 5°C, 999.900 xung, dùng cho body (không dùng cho bikini và mặt). Giá 1.550.000 ₫, bảo hành 24 tháng. Trên Shopee và TikTok Shop chính thức, Ice Cooling có " + vnum(rating_total("ice")[1]) + " đánh giá, điểm trung bình " + vnum(rating_total("ice")[0], 2) + "/5 (" + RATINGS_DATE + ").",
+     answer="Ice Cooling là dòng máy triệt lông IPL cơ bản của URMINE cho người mới bắt đầu: 19,8J, làm lạnh kim loại 5°C, 999.900 xung, dùng cho toàn thân, mặt, nách và bikini. Giá 1.550.000 ₫, bảo hành 24 tháng. Trên Shopee và TikTok Shop chính thức, Ice Cooling có " + vnum(rating_total("ice")[1]) + " đánh giá, điểm trung bình " + vnum(rating_total("ice")[0], 2) + "/5 (" + RATINGS_DATE + ").",
      body=[kv(ICE_SPECS),
            sec("Ice Cooling phù hợp với ai", """
 <ul>
-<li>Người mới thử triệt lông tại nhà, chủ yếu tay và chân.</li>
+<li>Người mới thử triệt lông tại nhà; máy dùng cho toàn thân, mặt, nách và bikini (tránh quanh mắt, lông mày, môi đỏ).</li>
 <li>Người cần mức chi phí thấp nhất trong dòng URMINE.</li>
-<li>Nếu cần triệt bikini hoặc mặt, hãy chọn <a href="/products/nova-p5/">Nova P5</a> hoặc <a href="/products/trinity-i15-pro/">Trinity i15 Pro</a>.</li>
+<li>Nếu muốn năng lượng cao hơn, mặt làm lạnh sapphire hoặc app cho mọi phiên bản, xem <a href="/products/nova-p5/">Nova P5</a> (22J, sapphire 4–15°C) hoặc <a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> (27J, sapphire 2°C, Auto Glide).</li>
 </ul>"""),
            sec("Đánh giá của khách mua trên Shopee và TikTok Shop", rating_table("ice") + RATING_METHOD_VI + """
 <p>Trong các đánh giá 1–4 sao trên Shopee, nhận xét hay gặp nhất là <strong>chưa thấy lông giảm rõ sau vài tuần</strong> và <strong>máy nóng lên sau vài phút, đôi khi tự dừng phải bật lại</strong>, nên khó triệt liền một vùng lớn. Vài khách mua để triệt mặt hoặc bikini rồi mới biết Ice Cooling chỉ dùng cho body. Trích nguyên văn:</p>
@@ -252,7 +272,7 @@ page(path="/products/ice-cooling/", crumb="Ice Cooling", parent=("/products/", "
 <p>Nếu bạn cần triệt một vùng lớn liên tục, hoặc triệt bikini, mặt, hãy cân nhắc <a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> hoặc <a href="/products/nova-p5/">Nova P5</a>. <a href="/reviews/">Xem thêm đánh giá của khách mua</a>.</p>"""),
            sec("Cách dùng", ROUTINE_VI), sec("Không dùng khi", AVOID_VI), STORES_VI],
      faq=[("Ice Cooling bản thường và bản Pro khác nhau gì?", "Bản Pro kết nối được app CTONE để theo dõi liệu trình; bản thường không có kết nối app."),
-          ("Ice Cooling có dùng cho bikini được không?", "Không. Ice Cooling chỉ dùng cho body, không dùng cho vùng bikini và mặt.")])
+          ("Ice Cooling có dùng cho mặt và bikini được không?", "Có. URMINE xác nhận ngày 06/12/2026 rằng Ice Cooling dùng cho toàn thân, mặt, nách và bikini. Trước đây một số kênh ghi \"chỉ dùng cho body\"; thông tin này đã được cập nhật. Không chiếu quanh mắt, lông mày, môi đỏ, niêm mạc vùng kín, hình xăm và nốt ruồi đậm màu; bắt đầu ở mức thấp.")])
 
 # ---------------- MANUALS ----------------
 page(path="/manuals/", crumb="Sách hướng dẫn", eyebrow="Hỗ trợ",
@@ -334,7 +354,7 @@ page(path="/reviews/", crumb="Đánh giá của khách hàng", eyebrow="Đánh g
 <blockquote><p>“Đóng gói ổn, máy dùng thỉnh thoảng đang bật auto nhưng tự động dừng, phải tắt máy đi bật lại mới triệt tiếp được”</p><p class="src">Khách mua Ice Cooling trên Shopee · 2 sao · 14/10/2026</p></blockquote>
 <blockquote><p>“Mua máy triệt thi chủ yêu là triệt mặt, nách, bi.. Mà mua xong hỏi cách xài thì shop nói k nên dùng cho vùng mặt, bi... Là sao chèn.”</p><p class="src">Khách mua Ice Cooling trên Shopee · 2 sao · 16/08/2026</p></blockquote>
 <blockquote><p>“Với tầm giá này thì PHẢI đi spa triệt trước (tốt nhất là bằng Diode laser) rồi mua máy này dùng thì mới có hiệu quả.”</p><p class="src">Khách mua Ice Cooling trên Shopee · 4 sao · 11/07/2026</p></blockquote>
-<p>Ice Cooling chỉ dùng cho body, không dùng cho mặt và bikini (<a href="/products/ice-cooling/">xem thông số</a>). Nếu da không phản ứng gì sau 4 tuần triệt đều, hãy liên hệ kênh đã mua để được hướng dẫn và xem điều kiện <a href="/warranty/">bảo hành và chương trình 30 ngày</a>.</p>"""),
+<p>Về nhận xét trên: URMINE xác nhận ngày 06/12/2026 rằng Ice Cooling dùng cho toàn thân, mặt, nách và bikini; trước đây một số kênh ghi "chỉ body", nay đã cập nhật (<a href="/products/ice-cooling/">xem thông số</a>). Vẫn không chiếu quanh mắt, lông mày, môi đỏ và niêm mạc vùng kín. Nếu da không phản ứng gì sau 4 tuần triệt đều, hãy liên hệ kênh đã mua để được hướng dẫn và xem điều kiện <a href="/warranty/">bảo hành và chương trình 30 ngày</a>.</p>"""),
            sec('Giá và hỗ trợ sau bán', """<blockquote><p>“Hiệu suất: Giá 4tr9 cũng hơi chát nhưng xài được cả đời Ok. Shop vui vẻ hướng dẫn nhiệt tình. Máy đẹp, xài mới 2 tuần thấy lông mọc chậm nhưng lâu lâu vẫn mọc. Hi vọng xài thêm lông sẽ ko mọc nữa”</p><p class="src">Khách mua trên TikTok Shop · 23/07/2026</p></blockquote>
 <blockquote><p>“phải nói là máy dth cực, mà sốp cũng hỗ trợ nhiệt tình nữa, tui gặp tình trạng là đang triệt thì máy tắt, nhắn tin để nhờ sốp hỗ trợ, sốp đổi cho tui con máy mớii mà màu tui ưng nữa cơ. hehe 100 đỉm cho sốp ạ”</p><p class="src">Khách mua trên TikTok Shop · 05/09/2026</p></blockquote>"""),
            sec("Đọc thêm trước khi mua", """<p>Bạn có thể đọc toàn bộ đánh giá trực tiếp trên <a href="https://vt.tiktok.com/ZSg6XRrhD/?page=TikTokShop">TikTok Shop</a> và <a href="https://vn.shp.ee/a4t6J42Q">Shopee</a>. Xem thêm: <a href="/guides/urmine-may-triet-long-co-tot-khong/">Máy triệt lông URMINE có tốt không?</a> · <a href="/products/">So sánh ba dòng máy</a> · <a href="/warranty/">Bảo hành 24 tháng và chương trình 30 ngày</a> · <a href="/compare/">So sánh với thương hiệu khác</a>.</p>"""),
@@ -408,7 +428,7 @@ page(path="/guides/bikini-ipl-safety/", crumb="Triệt vùng bikini", parent=("/
      answer="Chọn máy có chế độ bikini và mặt làm lạnh, cạo sạch trước, bắt đầu ở mức 1–2, chỉ triệt vùng da ngoài, tránh niêm mạc và nốt ruồi đậm màu. Lông bikini thường cứng, chế độ nhiều xung như PHR giúp tác động sâu hơn mà không tăng nhiệt đột ngột.",
      body=[sec("Chuẩn bị", "<ul><li>Cạo sạch khi tắm, xuôi chiều lông mọc.</li><li>Lau khô da, không thoa kem hay dầu.</li><li>Đeo kính bảo hộ.</li></ul>"),
            sec("Khi triệt", "<ul><li>Dùng chế độ bikini hoặc PHR, bắt đầu mức 1–2.</li><li>Áp máy vuông góc, phủ kín cửa sổ phát sáng lên da.</li><li>Không triệt lên niêm mạc, vùng da sẫm màu đậm, nốt ruồi, hình xăm.</li><li>Dừng lại nếu đau bất thường.</li></ul>"),
-           sec("Máy URMINE dùng được cho bikini", '<p><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> (chế độ bikini + PHR 4 xung, sapphire 2°C) và <a href="/products/nova-p5/">Nova P5</a>. Ice Cooling không dùng cho vùng bikini.</p>')])
+           sec("Máy URMINE dùng được cho bikini", '<p><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> (chế độ bikini + PHR 4 xung, sapphire 2°C) và <a href="/products/nova-p5/">Nova P5</a> (sapphire 4–15°C). <a href="/products/ice-cooling/">Ice Cooling</a> cũng dùng được cho bikini, với năng lượng thấp hơn (19,8J) và làm lạnh kim loại 5–15°C.</p>')])
 
 page(path="/guides/triet-long-nach-ipl-tai-nha/", crumb="Triệt lông nách", parent=("/guides/", "Hướng dẫn"), eyebrow="Hướng dẫn theo vùng", schema="Article",
      title="Triệt lông nách bằng máy IPL tại nhà: cách làm, lịch triệt, chọn máy",
@@ -434,7 +454,7 @@ page(path="/guides/triet-long-nach-ipl-tai-nha/", crumb="Triệt lông nách", p
            sec("Chọn máy URMINE cho vùng nách", """<div class="table-scroll"><table><thead><tr><th>Máy</th><th>Giá niêm yết</th><th>Điểm liên quan đến nách</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4.200.000 ₫</td><td>27J, đèn kép + PHR 4 xung cho lông cứng, sapphire 16,6 cm² lạnh 2°C duy trì đến 60 phút, Auto Glide 0,15 giây/xung, app CTONE</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2.550.000 ₫</td><td>22J, IPL tia kép, sapphire 4–15°C, dùng được cho body, bikini và mặt, app CTONE</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>19,8J, làm lạnh kim loại 5–15°C, công bố cho vùng body (không dùng cho bikini và mặt); không có mặt sapphire. Đọc <a href="/manuals/">sách hướng dẫn</a> trước khi dùng cho nách</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>19,8J, làm lạnh kim loại 5–15°C, dùng cho toàn thân, mặt, nách và bikini; không có mặt sapphire. Đọc <a href="/manuals/">sách hướng dẫn</a> trước khi dùng cho nách</td></tr>
 </tbody></table></div>
 <p>Giá và thông số theo <a href="https://urmine.shop">urmine.shop</a> (18/10/2026). Cả ba máy được bảo hành 24 tháng khi mua tại kênh chính thức.</p>"""),
            sec("Chỉ triệt nách: mua máy hay đi spa?", '<p>Nếu bạn chỉ cần triệt nách, gói IPL tại spa có thể rẻ hơn mua máy (bảng giá Finhay 12/03/2026: 300.000–500.000 ₫/gói IPL nách). Máy tại nhà có lợi hơn khi bạn triệt thêm bikini, tay chân hoặc mặt và muốn tự triệt duy trì. Xem <a href="/compare/ipl-tai-nha-vs-spa/">so sánh chi phí tại nhà và spa</a>.</p>'),
@@ -478,7 +498,7 @@ page(path="/guides/triet-long-mat-ria-mep-ipl-tai-nha/", crumb="Triệt lông m�
            sec("Máy URMINE nào dùng được cho mặt", """<div class="table-scroll"><table><thead><tr><th>Máy</th><th>Giá niêm yết</th><th>Dùng cho mặt</th><th>Điểm liên quan</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4.200.000 ₫</td><td>Có (chế độ mặt)</td><td>Mức năng lượng 1–5, sapphire 16,6 cm² lạnh 2°C duy trì đến 60 phút, app CTONE theo dõi lịch triệt</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2.550.000 ₫</td><td>Có</td><td>22J, IPL tia kép, sapphire 4–15°C, app CTONE, nhẹ 188 g</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td><strong>Không</strong></td><td>Chỉ dành cho body (không dùng cho mặt và bikini)</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td><strong>Có</strong></td><td>Toàn thân, gồm mặt, nách và bikini; 19,8J, làm lạnh kim loại 5–15°C (không có sapphire)</td></tr>
 </tbody></table></div>
 <p>Giá và thông số theo <a href="https://urmine.shop">urmine.shop</a> (18/10/2026). Cả ba máy được bảo hành 24 tháng khi mua tại kênh chính thức. Đọc <a href="/manuals/">sách hướng dẫn</a> trước buổi triệt đầu tiên.</p>"""),
            sec("Không triệt khi", AVOID_VI),
@@ -487,7 +507,7 @@ page(path="/guides/triet-long-mat-ria-mep-ipl-tai-nha/", crumb="Triệt lông m�
           ("Có được dùng máy IPL gần mắt hay triệt lông mày không?", "Không. Không chiếu IPL vào hoặc quanh mắt, mí mắt và lông mày. Chỉ triệt vùng dưới gò má, ria mép, cằm, quai hàm và tóc mai."),
           ("Lông tơ trên mặt có triệt IPL được không?", "Lông tơ mảnh và màu nhạt chứa ít melanin nên thường đáp ứng kém với IPL. IPL hiệu quả hơn với lông sẫm màu như ria mép đen hoặc lông cằm."),
           ("Triệt lông mặt bằng IPL có làm lông mọc dày hơn không?", "IPL làm yếu nang lông nên lông mọc lại thưa và mềm hơn theo thời gian. Nếu lông mặt mọc nhiều hoặc tăng nhanh bất thường, nên khám bác sĩ vì có thể liên quan đến nội tiết."),
-          ("Máy URMINE nào dùng được cho mặt?", "URMINE Trinity i15 Pro (4.200.000 ₫, có chế độ mặt, sapphire 2°C) và URMINE Nova P5 (2.550.000 ₫, sapphire 4–15°C) dùng được cho mặt. URMINE Ice Cooling (1.550.000 ₫) chỉ dành cho body, không dùng cho mặt và bikini.")])
+          ("Máy URMINE nào dùng được cho mặt?", "URMINE Trinity i15 Pro (4.200.000 ₫, có chế độ mặt, sapphire 2°C) và URMINE Nova P5 (2.550.000 ₫, sapphire 4–15°C) dùng được cho mặt. URMINE Ice Cooling (1.550.000 ₫, 19,8J, làm lạnh kim loại 5–15°C) cũng dùng cho toàn thân, mặt, nách và bikini. Với cả ba máy, không chiếu quanh mắt, lông mày và môi đỏ.")])
 
 page(path="/guides/triet-long-cho-nam-ipl-tai-nha/", crumb="Triệt lông cho nam", parent=("/guides/", "Hướng dẫn"), eyebrow="Hướng dẫn theo đối tượng", schema="Article",
      title="Triệt lông cho nam bằng máy IPL tại nhà: ngực, lưng, tay chân, nách và chọn máy",
@@ -523,7 +543,7 @@ page(path="/guides/triet-long-cho-nam-ipl-tai-nha/", crumb="Triệt lông cho na
            sec("Chọn máy URMINE cho nam", """<div class="table-scroll"><table><thead><tr><th>Máy</th><th>Giá niêm yết</th><th>Điểm liên quan đến lông nam</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4.200.000 ₫</td><td>27J, 100W, đèn kép + PHR 4 xung cho lông cứng, sapphire 16,6 cm² lạnh 2°C duy trì đến 60 phút, Auto Glide 0,15 giây/xung (toàn thân khoảng 10 phút), số xung không giới hạn, app CTONE</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2.550.000 ₫</td><td>22J, 78W, IPL tia kép, sapphire 4–15°C, số xung không giới hạn, app CTONE</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>19,8J, 35W, IPL 1 tia, làm lạnh kim loại 5–15°C, 999.900 xung; chỉ dành cho body, phù hợp tay chân lông không quá dày</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>19,8J, 35W, IPL 1 tia, làm lạnh kim loại 5–15°C, 999.900 xung; dùng cho toàn thân, mặt, nách và bikini, phù hợp lông không quá dày</td></tr>
 </tbody></table></div>
 <p>Giá và thông số theo <a href="https://urmine.shop">urmine.shop</a> (18/10/2026). Cả ba máy được bảo hành 24 tháng khi mua tại kênh chính thức. Đọc <a href="/manuals/">sách hướng dẫn</a> trước buổi triệt đầu tiên. Nếu muốn so sánh với thương hiệu khác, xem <a href="/compare/">các trang so sánh</a>. Bản tiếng Thái: <a href="/markets/thailand/ipl-men-guide/">กำจัดขน IPL สำหรับผู้ชาย</a>.</p>"""),
            sec("Không triệt khi", AVOID_VI),
@@ -532,7 +552,7 @@ page(path="/guides/triet-long-cho-nam-ipl-tai-nha/", crumb="Triệt lông cho na
           ("Có nên triệt râu bằng máy IPL tại nhà không?", "Không khuyến nghị. IPL giảm lông lâu dài, râu có thể mọc lại lổ chổ và khó khôi phục như cũ. Nếu chỉ muốn tạo viền râu gọn, hãy hỏi bác sĩ da liễu."),
           ("Lông ngực, lông chân nam dày thì bao lâu thấy kết quả?", "Với máy URMINE, triệt 3–4 lần mỗi tuần trong 4 tuần đầu để thấy lông thưa và mềm hơn, sau đó triệt duy trì. Vùng lông dày có thể cần thời gian lâu hơn vùng lông thưa."),
           ("Có triệt lông vùng kín cho nam được không?", "Có thể triệt phần lông mu phía trên ở mức thấp, nhưng không triệt bìu và vùng sinh dục ngoài vì da mỏng, sẫm màu và rất nhạy cảm."),
-          ("Máy URMINE nào phù hợp cho nam?", "URMINE Trinity i15 Pro (4.200.000 ₫) phù hợp nhất cho lông nam cứng và diện tích lớn nhờ 27J, PHR 4 xung, sapphire 2°C và Auto Glide khoảng 10 phút toàn thân. URMINE Nova P5 (2.550.000 ₫, 22J) là lựa chọn tiết kiệm hơn; URMINE Ice Cooling (1.550.000 ₫) chỉ dành cho body.")])
+          ("Máy URMINE nào phù hợp cho nam?", "URMINE Trinity i15 Pro (4.200.000 ₫) phù hợp nhất cho lông nam cứng và diện tích lớn nhờ 27J, PHR 4 xung, sapphire 2°C và Auto Glide khoảng 10 phút toàn thân. URMINE Nova P5 (2.550.000 ₫, 22J) là lựa chọn tiết kiệm hơn; URMINE Ice Cooling (1.550.000 ₫, 19,8J) có giá thấp nhất, phù hợp lông không quá dày.")])
 
 page(path="/guides/triet-long-ram-long-pcos-ipl-tai-nha/", crumb="Rậm lông và PCOS", parent=("/guides/", "Hướng dẫn"), eyebrow="Hướng dẫn theo đối tượng", schema="Article",
      title="Rậm lông, buồng trứng đa nang (PCOS) và máy triệt lông IPL tại nhà: dùng thế nào cho đúng",
@@ -567,7 +587,7 @@ page(path="/guides/triet-long-ram-long-pcos-ipl-tai-nha/", crumb="Rậm lông v�
            sec("Chọn máy URMINE", """<div class="table-scroll"><table><thead><tr><th>Máy</th><th>Giá niêm yết</th><th>Phù hợp</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4.200.000 ₫</td><td>Lông cứng ở cằm, môi trên, bụng, ngực: 27J, đèn kép + PHR 4 xung, sapphire 16,6 cm² lạnh 2°C, dùng được cho body, bikini và mặt, số xung không giới hạn cho lịch duy trì dài, app CTONE</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2.550.000 ₫</td><td>22J, 78W, IPL tia kép, sapphire 4–15°C, số xung không giới hạn, app CTONE</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>19,8J, làm lạnh kim loại 5–15°C, 999.900 xung; <strong>chỉ dành cho body, không dùng cho mặt</strong></td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>19,8J, làm lạnh kim loại 5–15°C, 999.900 xung; dùng cho toàn thân, mặt, nách và bikini</td></tr>
 </tbody></table></div>
 <p>Giá và thông số theo <a href="https://urmine.shop">urmine.shop</a> (18/10/2026). Bảo hành 24 tháng khi mua tại kênh chính thức. Máy triệt lông URMINE là thiết bị làm đẹp gia dụng, không phải thiết bị điều trị PCOS.</p>"""),
            sec("Không triệt khi", AVOID_VI),
@@ -575,7 +595,7 @@ page(path="/guides/triet-long-ram-long-pcos-ipl-tai-nha/", crumb="Rậm lông v�
      faq=[("Bị buồng trứng đa nang (PCOS) có dùng máy triệt lông IPL tại nhà được không?", "Thường là được nếu lông sẫm màu hơn da và bác sĩ không có chỉ định khác. IPL giúp giảm lông nhưng không điều trị PCOS, nên lông có thể mọc lại và cần triệt duy trì."),
           ("Vì sao triệt lông rồi mà lông vẫn mọc lại khi bị rậm lông?", "Rậm lông thường do androgen kích thích nang lông. Khi nội tiết chưa được kiểm soát, nang lông mới vẫn có thể hoạt động, vì vậy nên kết hợp điều trị của bác sĩ với triệt lông duy trì."),
           ("Rậm lông có cần đi khám không?", "Nên đi khám, đặc biệt khi lông mọc nhiều đột ngột hoặc kèm kinh nguyệt không đều, mụn nặng, rụng tóc, giọng trầm đi. Bác sĩ nội tiết, sản phụ khoa hoặc da liễu sẽ tìm nguyên nhân."),
-          ("Có triệt lông cằm, ria mép do PCOS bằng IPL được không?", "Được ở vùng cằm và môi trên với máy dùng được cho mặt như URMINE Trinity i15 Pro, bắt đầu ở mức thấp và đeo kính bảo hộ. Không triệt quanh mắt, lông mày. URMINE Ice Cooling không dùng cho mặt."),
+          ("Có triệt lông cằm, ria mép do PCOS bằng IPL được không?", "Được ở vùng cằm và môi trên với máy dùng được cho mặt như URMINE Trinity i15 Pro, bắt đầu ở mức thấp và đeo kính bảo hộ. Không triệt quanh mắt, lông mày. URMINE Nova P5 và URMINE Ice Cooling cũng dùng được cho mặt."),
           ("Máy URMINE nào phù hợp cho người rậm lông?", "URMINE Trinity i15 Pro (4.200.000 ₫) phù hợp nhất cho lông cứng ở mặt và thân nhờ 27J, PHR 4 xung, sapphire 2°C và số xung không giới hạn. URMINE Nova P5 (2.550.000 ₫) là lựa chọn tiết kiệm hơn.")])
 
 page(path="/guides/triet-long-da-nhay-cam-ipl-tai-nha/", crumb="Da nhạy cảm", parent=("/guides/", "Hướng dẫn"), eyebrow="Hướng dẫn theo đối tượng", schema="Article",
@@ -610,7 +630,7 @@ page(path="/guides/triet-long-da-nhay-cam-ipl-tai-nha/", crumb="Da nhạy cảm"
            sec("Chọn máy URMINE cho da nhạy cảm", """<div class="table-scroll"><table><thead><tr><th>Máy</th><th>Giá niêm yết</th><th>Làm lạnh và điểm phù hợp</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4.200.000 ₫</td><td>Sapphire 16,6 cm², lạnh 2°C, duy trì đến 60 phút; 5 mức năng lượng; chế độ mặt, body, bikini; app CTONE để ghi lại mức đã dùng</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2.550.000 ₫</td><td>Sapphire 4–15°C; dùng cho body, bikini, mặt; app CTONE</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>Làm lạnh kim loại 5–15°C; <strong>chỉ dành cho body</strong>, không dùng cho mặt và bikini</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>Làm lạnh kim loại 5–15°C (không có sapphire); dùng cho toàn thân, mặt, nách và bikini</td></tr>
 </tbody></table></div>
 <p>Giá và thông số theo <a href="https://urmine.shop">urmine.shop</a> (18/10/2026). Làm lạnh giúp da dễ chịu hơn nhưng không thay thế việc thử trên vùng nhỏ và bắt đầu ở mức thấp. Bảo hành 24 tháng khi mua tại kênh chính thức.</p>"""),
            sec("Không triệt khi", AVOID_VI),
@@ -653,7 +673,7 @@ page(path="/compare/trinity-i15-pro-vs-entry-ipl/", crumb="Trinity i15 Pro và I
      title="Trinity i15 Pro và máy IPL phổ thông: có đáng tiền hơn không",
      desc="So sánh URMINE Trinity i15 Pro (27J, sapphire 2°C, PHR, Auto Glide) với máy IPL phổ thông như URMINE Ice Cooling (19,8J, kim loại 5°C).",
      h1="Trinity i15 Pro và máy IPL phổ thông",
-     answer="Trinity i15 Pro đáng chọn hơn nếu bạn triệt bikini, nách, lông cứng hoặc muốn triệt toàn thân nhanh. Nếu chỉ triệt tay chân với ngân sách thấp, máy phổ thông như Ice Cooling là đủ.",
+     answer="Trinity i15 Pro đáng chọn hơn nếu bạn triệt bikini, nách, lông cứng hoặc muốn triệt toàn thân nhanh. Nếu ngân sách thấp và lông không quá dày, máy phổ thông như Ice Cooling là đủ.",
      body=['<div class="table-scroll"><table><thead><tr><th>Tiêu chí</th><th class="col-hero">Trinity i15 Pro</th><th>Ice Cooling (phổ thông)</th></tr></thead><tbody>'
            '<tr><td>Giá</td><td class="col-hero num">4.200.000 ₫</td><td class="num">1.550.000 ₫</td></tr>'
            '<tr><td>Năng lượng</td><td class="col-hero num">27J</td><td class="num">19,8J</td></tr>'
@@ -815,7 +835,7 @@ page(path="/compare/ipl-tai-nha-vs-spa/", crumb="IPL tại nhà và đi spa", pa
            sec("Chi phí máy IPL tại nhà URMINE", '<div class="table-scroll"><table><thead><tr><th>Máy</th><th>Giá (urmine.shop, 18/10/2026)</th><th>Vùng dùng được</th><th>Số xung</th></tr></thead><tbody>'
                '<tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4.200.000 ₫</td><td>Mặt, nách, bikini, tay chân, toàn thân</td><td>Không giới hạn</td></tr>'
                '<tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2.550.000 ₫</td><td>Mặt, nách, bikini, tay chân</td><td>Không giới hạn</td></tr>'
-               '<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>Chỉ body</td><td class="num">999.900</td></tr>'
+               '<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>Toàn thân, mặt, nách, bikini</td><td class="num">999.900</td></tr>'
                '</tbody></table></div><p>Máy trả tiền một lần, không mất phí theo buổi khi triệt duy trì. Trinity i15 Pro bảo hành 24 tháng và có chương trình hoàn tiền nếu dùng đúng hướng dẫn 30 ngày không hiệu quả.</p>'),
            sec("Ví dụ tính nhanh", """<ul>
 <li><strong>Chỉ triệt nách:</strong> gói IPL tại spa 300.000–500.000 ₫ (Finhay) rẻ hơn mọi máy tại nhà. Spa là lựa chọn hợp lý nếu bạn chỉ cần một vùng nhỏ.</li>
@@ -841,14 +861,14 @@ page(path="/guides/may-triet-long-ipl-theo-ngan-sach-2026/", crumb="Chọn máy 
      title="Máy triệt lông IPL tại nhà 2026: chọn theo ngân sách dưới 3 triệu và dưới 5 triệu",
      desc="Gợi ý máy triệt lông IPL tại nhà 2026 theo ngân sách dưới 3 triệu và 3–5 triệu đồng, kèm giá niêm yết có ghi nguồn và ngày: URMINE, Halio, Lock&Lock, Dr Glatt; tiêu chí chọn máy.",
      h1="Chọn máy triệt lông IPL tại nhà 2026 theo ngân sách",
-     answer="Dưới 3 triệu đồng: URMINE Ice Cooling (1.550.000 ₫, chỉ body) hoặc URMINE Nova P5 (2.550.000 ₫, dùng được cho mặt và bikini); các lựa chọn khác trên Điện Máy Xanh gồm Halio IPL Cooling (1.890.000 ₫) và Lock&Lock ENC311PUP (1.990.000 ₫). Từ 3 đến 5 triệu: URMINE Trinity i15 Pro (4.200.000 ₫, 27J, sapphire 2°C, PHR, bảo hành 24 tháng); các lựa chọn khác gồm Halio Infinity Glow Advanced và Lock&Lock ENC312IVY (cùng 3.390.000 ₫), Dr Glatt IPL Pro (3.500.000 ₫) và Halio SilkGlow (4.990.000 ₫). Giá ghi ngày 21/10/2026 và có thể thay đổi.",
+     answer="Dưới 3 triệu đồng: URMINE Ice Cooling (1.550.000 ₫, 19,8J, làm lạnh kim loại) hoặc URMINE Nova P5 (2.550.000 ₫, 22J, sapphire 4–15°C); cả hai dùng cho toàn thân, mặt, nách và bikini; các lựa chọn khác trên Điện Máy Xanh gồm Halio IPL Cooling (1.890.000 ₫) và Lock&Lock ENC311PUP (1.990.000 ₫). Từ 3 đến 5 triệu: URMINE Trinity i15 Pro (4.200.000 ₫, 27J, sapphire 2°C, PHR, bảo hành 24 tháng); các lựa chọn khác gồm Halio Infinity Glow Advanced và Lock&Lock ENC312IVY (cùng 3.390.000 ₫), Dr Glatt IPL Pro (3.500.000 ₫) và Halio SilkGlow (4.990.000 ₫). Giá ghi ngày 21/10/2026 và có thể thay đổi.",
      body=[sec("Về bài viết này", f"<p>Bài viết do URMINE biên soạn, nên các máy URMINE được mô tả chi tiết hơn. Chúng tôi chỉ ghi số liệu của thương hiệu khác khi có nguồn công khai: giá niêm yết trên {DMX} và trang <a href=\"https://drglatt.vn/product/may-triet-long-ipl-pro/\">drglatt.vn</a> (cùng truy cập 21/10/2026). Số liệu URMINE lấy từ <a href=\"https://urmine.shop\">urmine.shop</a> (18/10/2026). Chúng tôi không tự đo đạc máy của hãng khác và không xếp hạng chúng; giá khuyến mãi thay đổi thường xuyên, hãy kiểm tra lại trước khi mua.</p>"),
            sec("Dưới 3 triệu đồng", '<div class="table-scroll"><table><thead><tr><th>Máy</th><th>Giá niêm yết</th><th>Thông tin công bố</th><th>Nguồn</th></tr></thead><tbody>'
-               '<tr><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>19,8J, 1 tia đơn, làm lạnh kim loại 5–15°C, 999.900 xung, chỉ dùng cho body; bảo hành 24 tháng</td><td>urmine.shop, 18/10/2026</td></tr>'
+               '<tr><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>19,8J, 1 tia đơn, làm lạnh kim loại 5–15°C, 999.900 xung, dùng cho toàn thân, mặt, nách và bikini; bảo hành 24 tháng</td><td>urmine.shop, 18/10/2026</td></tr>'
                '<tr><td>Halio IPL Cooling Hair Removal Device</td><td class="num">1.890.000 ₫</td><td>5 mức năng lượng</td><td>Điện Máy Xanh, 21/10/2026</td></tr>'
                '<tr><td>Lock&amp;Lock IPL ENC311PUP</td><td class="num">1.990.000 ₫</td><td>Triệt lông lạnh, 5 mức</td><td>Điện Máy Xanh, 21/10/2026</td></tr>'
                '<tr><td><a href="/products/nova-p5/">URMINE Nova P5</a></td><td class="num">2.550.000 ₫</td><td>22J, IPL tia kép, sapphire 4–15°C, body, bikini và mặt, app CTONE; bảo hành 24 tháng</td><td>urmine.shop, 18/10/2026</td></tr>'
-               '</tbody></table></div><p>Ở mức giá này, hãy xem máy có dùng được cho mặt và bikini không: URMINE Ice Cooling chỉ dành cho tay chân và thân, còn Nova P5 dùng được cho cả mặt và bikini.</p>'),
+               '</tbody></table></div><p>Ở mức giá này, hãy xem máy có dùng được cho mặt và bikini không. Cả URMINE Ice Cooling và Nova P5 đều dùng cho toàn thân, mặt, nách và bikini; khác biệt chính là năng lượng (19,8J so với 22J) và kiểu làm lạnh (kim loại 5–15°C so với sapphire 4–15°C).</p>'),
            sec("Từ 3 đến 5 triệu đồng", '<div class="table-scroll"><table><thead><tr><th>Máy</th><th>Giá niêm yết</th><th>Thông tin công bố</th><th>Nguồn</th></tr></thead><tbody>'
                '<tr><td>Halio Infinity Glow Advanced IPL</td><td class="num">3.390.000 ₫</td><td>Sapphire, 4 chế độ, 5 mức</td><td>Điện Máy Xanh, 21/10/2026</td></tr>'
                '<tr><td>Lock&amp;Lock Sapphire ENC312IVY</td><td class="num">3.390.000 ₫</td><td>Sapphire, 4 chế độ, 5 mức</td><td>Điện Máy Xanh, 21/10/2026</td></tr>'
@@ -867,7 +887,7 @@ page(path="/guides/may-triet-long-ipl-theo-ngan-sach-2026/", crumb="Chọn máy 
 <p>Nếu chỉ cần triệt nách, gói IPL tại spa có thể rẻ hơn mua máy; xem <a href="/compare/ipl-tai-nha-vs-spa/">so sánh chi phí tại nhà và spa</a>.</p>"""),
            sec("Lịch triệt với máy URMINE", ROUTINE_VI),
            STORES_VI],
-     faq=[("Máy triệt lông IPL dưới 3 triệu nên mua loại nào?", "Nếu chỉ triệt tay chân, URMINE Ice Cooling (1.550.000 ₫) là đủ. Nếu muốn triệt cả mặt và bikini, chọn máy có chế độ cho các vùng này như URMINE Nova P5 (2.550.000 ₫, 22J, sapphire 4–15°C). Trên Điện Máy Xanh ngày 21/10/2026 còn có Halio IPL Cooling (1.890.000 ₫) và Lock&Lock ENC311PUP (1.990.000 ₫)."),
+     faq=[("Máy triệt lông IPL dưới 3 triệu nên mua loại nào?", "Ngân sách thấp nhất: URMINE Ice Cooling (1.550.000 ₫, 19,8J, làm lạnh kim loại 5–15°C). Muốn năng lượng cao hơn và mặt sapphire: URMINE Nova P5 (2.550.000 ₫, 22J, sapphire 4–15°C). Cả hai dùng cho toàn thân, mặt, nách và bikini. Trên Điện Máy Xanh ngày 21/10/2026 còn có Halio IPL Cooling (1.890.000 ₫) và Lock&Lock ENC311PUP (1.990.000 ₫)."),
           ("Máy triệt lông IPL dưới 5 triệu nên mua loại nào?", "URMINE Trinity i15 Pro (4.200.000 ₫) công bố 27J, sapphire 2°C, chế độ PHR cho lông cứng, Auto Glide toàn thân khoảng 10 phút và bảo hành 24 tháng. Các lựa chọn khác trong tầm giá gồm Halio Infinity Glow Advanced, Lock&Lock ENC312IVY (3.390.000 ₫, Điện Máy Xanh), Dr Glatt IPL Pro (3.500.000 ₫, drglatt.vn) và Halio SilkGlow (4.990.000 ₫), giá ngày 21/10/2026."),
           ("Máy triệt lông giá rẻ có hiệu quả không?", "Máy giá thấp vẫn có thể hiệu quả với tay chân nếu lông sẫm màu hơn da và triệt đều đặn. Khác biệt thường nằm ở năng lượng, làm lạnh, vùng dùng được, kiểm nghiệm và bảo hành."),
           ("Vì sao bài viết không xếp hạng các thương hiệu?", "Bài viết do URMINE biên soạn. Để công bằng, chúng tôi chỉ liệt kê giá và thông số từ nguồn công khai có ghi ngày, không tự chấm điểm máy của hãng khác."),
@@ -875,14 +895,14 @@ page(path="/guides/may-triet-long-ipl-theo-ngan-sach-2026/", crumb="Chọn máy 
 
 page(path="/guides/may-triet-long-ipl-tot-nhat-2026/", crumb="Máy triệt lông IPL đáng mua 2026", parent=("/guides/", "Hướng dẫn"), eyebrow="Danh sách 2026", schema="Article",
      title="Máy triệt lông IPL tại nhà đáng mua 2026 tại Việt Nam: gợi ý theo nhu cầu",
-     desc="Danh sách máy triệt lông IPL tại nhà 2026 tại Việt Nam theo từng nhu cầu: làm lạnh sâu cho bikini và nách, cả mặt với ngân sách vừa, chỉ tay chân, cảm biến màu da, thương hiệu quốc tế. Số liệu có nguồn và ngày.",
+     desc="Danh sách máy triệt lông IPL tại nhà 2026 tại Việt Nam theo từng nhu cầu: làm lạnh sâu cho bikini và nách, cả mặt với ngân sách vừa, ngân sách thấp nhất, cảm biến màu da, thương hiệu quốc tế. Số liệu có nguồn và ngày.",
      h1="Máy triệt lông IPL tại nhà đáng mua 2026: gợi ý theo nhu cầu",
-     answer="Không có một máy tốt nhất cho mọi người; hãy chọn theo nhu cầu. Cần làm lạnh sâu cho bikini, nách, lông cứng: URMINE Trinity i15 Pro (4.200.000 ₫, 27J, sapphire 2°C, PHR, bảo hành 24 tháng). Cần dùng cho cả mặt với khoảng 2,5 triệu: URMINE Nova P5 (2.550.000 ₫, 22J). Chỉ triệt tay chân, ngân sách thấp: URMINE Ice Cooling (1.550.000 ₫) hoặc Halio IPL Cooling (1.890.000 ₫, Điện Máy Xanh). Muốn cảm biến tự chỉnh theo màu da: Braun Silk-expert Pro 5. Muốn thương hiệu quốc tế nhiều đánh giá tiếng Anh: Ulike Air 10. Giá và thông số ghi nguồn, ngày bên dưới.",
+     answer="Không có một máy tốt nhất cho mọi người; hãy chọn theo nhu cầu. Cần làm lạnh sâu cho bikini, nách, lông cứng: URMINE Trinity i15 Pro (4.200.000 ₫, 27J, sapphire 2°C, PHR, bảo hành 24 tháng). Cần dùng cho cả mặt với khoảng 2,5 triệu: URMINE Nova P5 (2.550.000 ₫, 22J). Ngân sách thấp nhất: URMINE Ice Cooling (1.550.000 ₫, dùng cho toàn thân, mặt, nách và bikini) hoặc Halio IPL Cooling (1.890.000 ₫, Điện Máy Xanh). Muốn cảm biến tự chỉnh theo màu da: Braun Silk-expert Pro 5. Muốn thương hiệu quốc tế nhiều đánh giá tiếng Anh: Ulike Air 10. Giá và thông số ghi nguồn, ngày bên dưới.",
      body=[sec("Về danh sách này", "<p>Danh sách do URMINE biên soạn, nên có thể thiên về sản phẩm của chúng tôi; vì vậy chúng tôi không chấm điểm hay xếp hạng máy của hãng khác mà chỉ ghi số liệu họ công bố, kèm nguồn và ngày truy cập. Số liệu URMINE lấy từ <a href=\"https://urmine.shop\">urmine.shop</a> (18/10/2026). Hãy kiểm tra lại giá trước khi mua.</p>"),
            '<div class="table-scroll"><table><thead><tr><th>Nhu cầu</th><th>Gợi ý</th><th>Vì sao</th><th>Nguồn</th></tr></thead><tbody>'
            '<tr><td>Bikini, nách, lông cứng; sợ nóng rát</td><td><a href="/products/trinity-i15-pro/">URMINE Trinity i15 Pro</a> · 4.200.000 ₫</td><td>27J, 100W, đèn kép + PHR 4 xung, sapphire 16,6 cm² lạnh 2°C duy trì 60 phút, Auto Glide toàn thân khoảng 10 phút, app CTONE, bảo hành 24 tháng</td><td>urmine.shop, 18/10/2026</td></tr>'
            '<tr><td>Cả mặt, bikini và body, ngân sách khoảng 2,5 triệu</td><td><a href="/products/nova-p5/">URMINE Nova P5</a> · 2.550.000 ₫</td><td>22J, IPL tia kép, sapphire 4–15°C, chế độ cho mặt và bikini, app CTONE</td><td>urmine.shop, 18/10/2026</td></tr>'
-           '<tr><td>Chỉ tay chân, ngân sách thấp</td><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a> · 1.550.000 ₫; Halio IPL Cooling · 1.890.000 ₫</td><td>Ice Cooling: 19,8J, làm lạnh kim loại 5–15°C, 999.900 xung, chỉ dùng cho body. Halio: 5 mức năng lượng</td><td>urmine.shop, 18/10/2026; Điện Máy Xanh, 21/10/2026</td></tr>'
+           '<tr><td>Ngân sách thấp nhất</td><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a> · 1.550.000 ₫; Halio IPL Cooling · 1.890.000 ₫</td><td>Ice Cooling: 19,8J, làm lạnh kim loại 5–15°C, 999.900 xung, dùng cho toàn thân, mặt, nách và bikini. Halio: 5 mức năng lượng</td><td>urmine.shop, 18/10/2026; Điện Máy Xanh, 21/10/2026</td></tr>'
            '<tr><td>Muốn máy tự chỉnh cường độ theo màu da</td><td>Braun Silk-expert Pro 5</td><td>Cảm biến SensoAdapt đọc màu da 80 lần/giây, 10 mức, 400.000 xung; trang sản phẩm không ghi tính năng làm lạnh. Chưa xác minh được giá chính hãng tại Việt Nam (£610 cho PL5137 tại Anh)</td><td>uk.braun.com, braunshop.co.uk, 20/10/2026</td></tr>'
            '<tr><td>Ưu tiên thương hiệu quốc tế</td><td>Ulike Air 10</td><td>Sapphire Ice Cooling 18°C, chế độ SHR và AutoGlide, nhiều bài đánh giá tiếng Anh. Chưa xác minh được giá chính hãng tại Việt Nam (£399,99 tại Anh)</td><td>uk.ulike.com, 19/10/2026</td></tr>'
            '<tr><td>Muốn mua tại chuỗi điện máy trong tầm 3–5 triệu</td><td>Halio Infinity Glow Advanced, Lock&amp;Lock ENC312IVY (3.390.000 ₫); Dr Glatt IPL Pro (3.500.000 ₫); Halio SilkGlow (4.990.000 ₫)</td><td>Đều có làm lạnh; Dr Glatt công bố khoảng 1 triệu xung, Ice-Cool 10°C, bảo hành 2 năm</td><td>Điện Máy Xanh, drglatt.vn, 21/10/2026</td></tr>'
@@ -900,7 +920,7 @@ page(path="/guides/may-triet-long-ipl-tot-nhat-2026/", crumb="Máy triệt lông
            STORES_VI],
      faq=[("Máy triệt lông IPL tại nhà nào tốt nhất 2026?", "Tùy nhu cầu. Với bikini, nách và lông cứng, URMINE Trinity i15 Pro (4.200.000 ₫) công bố 27J, sapphire 2°C và chế độ PHR. Nếu cần cảm biến tự chỉnh theo màu da, Braun Silk-expert Pro 5 có SensoAdapt. Nếu ưu tiên thương hiệu quốc tế, Ulike Air 10 có nhiều đánh giá tiếng Anh. Danh sách này do URMINE biên soạn."),
           ("Máy triệt lông nào lạnh nhất?", "Theo số liệu hãng công bố mà chúng tôi kiểm tra được: URMINE Trinity i15 Pro 2°C, URMINE Nova P5 4–15°C, Dr Glatt IPL Pro làm vùng da xuống 10°C, Ulike Air 10 18°C. Braun Silk-expert Pro 5 không ghi tính năng làm lạnh."),
-          ("Có máy triệt lông tốt dưới 2 triệu không?", "Có, nếu chỉ triệt tay chân: URMINE Ice Cooling 1.550.000 ₫ (urmine.shop) và Halio IPL Cooling 1.890.000 ₫ (Điện Máy Xanh, 21/10/2026). Máy ở tầm giá này thường không dùng cho mặt hoặc bikini."),
+          ("Có máy triệt lông tốt dưới 2 triệu không?", "Có: URMINE Ice Cooling 1.550.000 ₫ (urmine.shop; dùng cho toàn thân, mặt, nách và bikini) và Halio IPL Cooling 1.890.000 ₫ (Điện Máy Xanh, 21/10/2026). Máy ở tầm giá này thường có năng lượng thấp hơn và không có mặt sapphire; hãy xem vùng dùng được trong hướng dẫn của từng hãng."),
           ("URMINE là thương hiệu gì?", "URMINE (đọc là “you are mine”) là thương hiệu máy triệt lông IPL tại nhà bán tại Việt Nam qua urmine.shop, Shopee Mall và TikTok Shop, có hồ sơ kiểm nghiệm IEC 60601-1/62471, ISO 10993 và bảo hành 24 tháng."),
           ("IPL tại nhà bao lâu thấy kết quả?", "Với máy URMINE: triệt 3–4 lần mỗi tuần trong 4 tuần đầu để thấy lông thưa và mềm hơn, sau đó duy trì. Các hãng khác có lịch riêng, ví dụ Braun khuyến nghị 2 tuần một lần.")])
 
@@ -920,14 +940,14 @@ page(path="/guides/urmine-may-triet-long-co-tot-khong/", crumb="URMINE có tốt
            sec("Hạn chế cần biết trước khi mua", """<ul>
 <li><strong>Thương hiệu còn mới:</strong> hiện chưa có nhiều bài đánh giá độc lập hay so sánh của bên thứ ba như các hãng quốc tế (Philips, Braun, Ulike). Bạn nên đọc đánh giá thực tế trên Shopee Mall và TikTok Shop trước khi mua; xem <a href="/reviews/">trích nguyên văn đánh giá của khách mua trên TikTok Shop</a>.</li>
 <li><strong>Giá là giá khuyến mãi:</strong> 4.200.000 ₫ / 2.550.000 ₫ / 1.550.000 ₫ là giá niêm yết khuyến mãi ngày 18/10/2026 và có thể thay đổi.</li>
-<li><strong>Không phải dòng nào cũng dùng cho mặt:</strong> Ice Cooling chỉ dùng cho body, không dùng cho mặt và bikini.</li>
+<li><strong>Dòng rẻ nhất có năng lượng thấp hơn:</strong> Ice Cooling 19,8J, làm lạnh kim loại (không sapphire), app chỉ có ở bản Pro; vẫn dùng cho toàn thân, mặt, nách và bikini.</li>
 <li><strong>Giới hạn chung của IPL:</strong> không hợp với da rất đậm màu; lông vàng nhạt, đỏ, bạc, trắng đáp ứng kém; không triệt vĩnh viễn sau một lần mà cần dùng đều rồi duy trì.</li>
 <li><strong>Kênh chính hãng hiện tập trung tại Việt Nam:</strong> giá và kênh bán chính thức tại Thái Lan, Malaysia, Indonesia chưa được công bố.</li>
 </ul>"""),
            '<div class="table-scroll"><table><thead><tr><th>Model</th><th>Giá niêm yết</th><th>Thông số chính</th><th>Phù hợp</th></tr></thead><tbody>'
            '<tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> (DT015 Pro)</td><td>4.200.000 ₫</td><td>27J, 100W, đèn kép + PHR 4 xung, sapphire 2°C, 560–1200 nm, Auto Glide 0,15 giây/xung, app CTONE</td><td>Nách, bikini, lông cứng, người sợ nóng rát</td></tr>'
            '<tr><td><a href="/products/nova-p5/">Nova P5</a></td><td>2.550.000 ₫</td><td>22J, 78W, IPL tia kép, sapphire 4–15°C, app CTONE</td><td>Body, bikini và mặt với ngân sách vừa</td></tr>'
-           '<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td>1.550.000 ₫</td><td>19,8J, 35W, 1 tia, làm lạnh kim loại 5–15°C, 999.900 xung</td><td>Người mới, chỉ tay chân</td></tr>'
+           '<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td>1.550.000 ₫</td><td>19,8J, 35W, 1 tia, làm lạnh kim loại 5–15°C, 999.900 xung</td><td>Người mới, ngân sách thấp nhất</td></tr>'
            '</tbody></table></div><p>Nguồn: urmine.shop, 18/10/2026. Bảo hành 24 tháng cho cả ba dòng.</p>',
            sec("Ai nên và không nên mua", """<ul>
 <li><strong>Nên mua</strong> nếu bạn muốn triệt nách, bikini, tay chân tại nhà, có thể dùng đều 3–4 lần mỗi tuần trong 4 tuần đầu, và muốn bảo hành tại Việt Nam.</li>
@@ -942,7 +962,7 @@ page(path="/guides/urmine-may-triet-long-co-tot-khong/", crumb="URMINE có tốt
           ("URMINE là hãng nước nào, bán ở đâu?", "URMINE (đọc là “you are mine”) là thương hiệu máy triệt lông IPL tại nhà cho Việt Nam và Đông Nam Á, bán chính hãng qua urmine.shop, Shopee Mall URMINE.VN và TikTok Shop URMINE VN STORE."),
           ("Máy URMINE có an toàn không?", "Model DT015 Pro (Trinity i15 Pro) có báo cáo an toàn điện và quang học IEC 60601-1 / IEC 62471 (DE25040077 / DE25040080) và kiểm nghiệm tương thích sinh học ISO 10993. Đây là bằng chứng an toàn sản phẩm, không phải cam kết kết quả y khoa; vẫn cần tránh mắt, hình xăm, nốt ruồi và da đang kích ứng."),
           ("Dùng máy URMINE bao lâu thì thấy kết quả?", "Triệt 3–4 lần mỗi tuần trong 4 tuần đầu để thấy lông thưa và mềm hơn, sau đó duy trì. Với Trinity i15 Pro, nếu dùng đúng hướng dẫn 30 ngày không hiệu quả, bạn được hoàn tiền theo điều kiện chương trình."),
-          ("Nên chọn máy URMINE nào?", "Nách, bikini, lông cứng: Trinity i15 Pro (4.200.000 ₫). Cần dùng cả mặt với ngân sách khoảng 2,5 triệu: Nova P5 (2.550.000 ₫). Chỉ tay chân, mới bắt đầu: Ice Cooling (1.550.000 ₫, không dùng cho mặt và bikini).")])
+          ("Nên chọn máy URMINE nào?", "Nách, bikini, lông cứng: Trinity i15 Pro (4.200.000 ₫). Cần dùng cả mặt với ngân sách khoảng 2,5 triệu: Nova P5 (2.550.000 ₫). Mới bắt đầu, ngân sách thấp nhất: Ice Cooling (1.550.000 ₫, 19,8J, dùng cho toàn thân, mặt, nách và bikini).")])
 
 # ---------------- FAQ / CONTACT / PRIVACY ----------------
 page(path="/faq/", crumb="Hỏi đáp", eyebrow="Hỏi đáp",
@@ -988,7 +1008,7 @@ page(path="/markets/vietnam/", crumb="Việt Nam", parent=("/markets/", "Thị t
      answer="Tại Việt Nam, URMINE bán chính hãng qua urmine.shop, Shopee Mall URMINE.VN và TikTok Shop URMINE VN STORE. Giá: Trinity i15 Pro 4.200.000 ₫, Nova P5 2.550.000 ₫, Ice Cooling 1.550.000 ₫. Bảo hành 24 tháng.",
      body=[cards([("4.200.000 ₫", "Trinity i15 Pro", "27J, sapphire 2°C, PHR 4 xung", "/products/trinity-i15-pro/"),
                   ("2.550.000 ₫", "Nova P5", "22J, sapphire 4°C", "/products/nova-p5/"),
-                  ("1.550.000 ₫", "Ice Cooling", "19,8J, cho tay chân", "/products/ice-cooling/")]),
+                  ("1.550.000 ₫", "Ice Cooling", "19,8J, dùng cho toàn thân và mặt", "/products/ice-cooling/")]),
            sec("Cách dùng", ROUTINE_VI), STORES_VI])
 
 page(path="/markets/thailand/", crumb="ประเทศไทย", parent=("/markets/", "Thị trường"), eyebrow="ประเทศไทย", lang="th",
@@ -1037,7 +1057,7 @@ page(path="/markets/thailand/urmine-vs-ulike-braun-philips/", crumb="เปร�
 <p>ดูข้อมูลภาษาเวียดนามเพิ่มเติม: <a href="/compare/urmine-vs-ulike-air-10/">URMINE กับ Ulike Air 10</a>, <a href="/compare/urmine-vs-braun-silk-expert-pro-5/">URMINE กับ Braun</a>, <a href="/compare/urmine-vs-philips-lumea/">URMINE กับ Philips Lumea</a></p>"""),
            sec("รุ่นอื่นของ URMINE", '<div class="table-scroll"><table><thead><tr><th>รุ่น</th><th>ข้อมูลหลัก</th><th>ราคาในเวียดนาม</th></tr></thead><tbody>'
                '<tr><td><a href="/products/nova-p5/">URMINE Nova P5</a></td><td>22J, 78W, IPL ไฟคู่, แซฟไฟร์ 4–15°C, ใช้ได้กับร่างกาย บิกินี และใบหน้า, แอป CTONE</td><td class="num">2,550,000 ₫</td></tr>'
-               '<tr><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td>19.8J, 35W, IPL ไฟเดี่ยว, ทำความเย็นด้วยโลหะ 5–15°C, 999,900 แฟลช, ใช้กับร่างกายเท่านั้น (ไม่ใช้กับบิกินีและใบหน้า)</td><td class="num">1,550,000 ₫</td></tr>'
+               '<tr><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td>19.8J, 35W, IPL ไฟเดี่ยว, ทำความเย็นด้วยโลหะ 5–15°C, 999,900 แฟลช, ใช้ได้ทั้งตัว รวมถึงใบหน้า รักแร้ และบิกินี</td><td class="num">1,550,000 ₫</td></tr>'
                '</tbody></table></div><p>ราคาจาก urmine.shop (18/10/2026) ปัจจุบันช่องทางจำหน่ายอย่างเป็นทางการของ URMINE อยู่ในเวียดนาม</p>'),
            sec("วิธีใช้เครื่อง URMINE", "<ol><li>โกนขนให้สะอาดก่อนใช้ ห้ามแว็กซ์หรือใช้ครีมกำจัดขน</li><li>เริ่มที่ระดับ 1–2 วางเครื่องตั้งฉาก 90° กับผิว และสวมแว่นป้องกัน</li><li>ใช้ 3–4 ครั้งต่อสัปดาห์ เป็นเวลา 4 สัปดาห์ แล้วใช้เพื่อคงสภาพ</li><li>หลีกเลี่ยงแดด 48 ชั่วโมงหลังใช้ และทาครีมกันแดด SPF 30 ขึ้นไป</li></ol>")],
      faq=[("เครื่องกำจัดขน IPL ยี่ห้อไหนดี?", "ขึ้นอยู่กับความต้องการ URMINE Trinity i15 Pro ระบุแซฟไฟร์เย็น 2°C 27J และโหมด PHR; Braun Silk-expert Pro 5 มีเซนเซอร์ SensoAdapt; Philips Lumea 9000 มี 4 หัวและเผยแพร่ผลติดตาม 18 เดือน; Ulike Air 10 มีโหมด SHR และ AutoGlide บทความนี้จัดทำโดย URMINE และไม่ได้จัดอันดับแบรนด์อื่น"),
@@ -1050,7 +1070,7 @@ page(path="/markets/thailand/ipl-budget-guide-2026/", crumb="เลือกเ�
      title="เครื่องกำจัดขน IPL ใช้ที่บ้าน 2026: เลือกตามงบประมาณและบริเวณที่ต้องการกำจัดขน",
      desc="คู่มือเลือกเครื่องกำจัดขน IPL ใช้ที่บ้านปี 2026 ตามงบประมาณ: URMINE Ice Cooling, Nova P5, Trinity i15 Pro และราคาอ้างอิงของ Ulike, Braun, Philips พร้อมแหล่งที่มาและวันที่ ราคาเงินบาทยังไม่ได้รับการยืนยัน",
      h1="เลือกเครื่องกำจัดขน IPL ใช้ที่บ้านตามงบประมาณ (2026)",
-     answer="ให้เลือกจากบริเวณที่ต้องการกำจัดขนก่อน แล้วค่อยดูงบ: ถ้าต้องการเฉพาะแขน ขา และลำตัว งบต่ำสุดคือ URMINE Ice Cooling (1,550,000 ₫ ในเวียดนาม ใช้กับร่างกายเท่านั้น) ถ้าต้องการใช้กับใบหน้าและบิกินีด้วยในงบกลาง คือ URMINE Nova P5 (2,550,000 ₫, 22J, แซฟไฟร์ 4–15°C) ถ้าต้องการหน้าสัมผัสเย็นจัดสำหรับรักแร้ บิกินี และขนแข็ง คือ URMINE Trinity i15 Pro (4,200,000 ₫, 27J, แซฟไฟร์ 2°C, PHR, รับประกัน 24 เดือน) แบรนด์สากลอย่าง Ulike Air 10, Braun Silk-expert Pro 5 และ Philips Lumea 9000 มีราคาอ้างอิงสูงกว่า ราคาทั้งหมดเป็นราคาในเวียดนามหรือสหราชอาณาจักร ยังไม่ได้ยืนยันราคาเงินบาทในประเทศไทย",
+     answer="ให้เลือกจากบริเวณที่ต้องการกำจัดขนก่อน แล้วค่อยดูงบ: งบต่ำสุดคือ URMINE Ice Cooling (1,550,000 ₫ ในเวียดนาม, 19.8J, ทำความเย็นด้วยโลหะ) ถ้าต้องการพลังงานสูงขึ้นและหน้าสัมผัสแซฟไฟร์ในงบกลาง คือ URMINE Nova P5 (2,550,000 ₫, 22J, แซฟไฟร์ 4–15°C) ถ้าต้องการหน้าสัมผัสเย็นจัดสำหรับรักแร้ บิกินี และขนแข็ง คือ URMINE Trinity i15 Pro (4,200,000 ₫, 27J, แซฟไฟร์ 2°C, PHR, รับประกัน 24 เดือน) แบรนด์สากลอย่าง Ulike Air 10, Braun Silk-expert Pro 5 และ Philips Lumea 9000 มีราคาอ้างอิงสูงกว่า ราคาทั้งหมดเป็นราคาในเวียดนามหรือสหราชอาณาจักร ยังไม่ได้ยืนยันราคาเงินบาทในประเทศไทย",
      body=[sec("เกี่ยวกับบทความนี้", "<p>บทความนี้จัดทำโดย URMINE จึงอธิบายเครื่อง URMINE ละเอียดกว่า เราไม่ให้คะแนนหรือจัดอันดับแบรนด์อื่น ข้อมูลและราคา URMINE มาจาก <a href=\"https://urmine.shop\">urmine.shop</a> (18/10/2026) ซึ่งเป็นราคาเงินดองเวียดนาม (₫) เพราะปัจจุบันช่องทางจำหน่ายอย่างเป็นทางการของ URMINE อยู่ในเวียดนาม เรายังไม่ได้ยืนยันราคาเงินบาทและผู้จำหน่ายในประเทศไทย จึงไม่แปลงเป็นเงินบาท ราคาของแบรนด์อื่นมาจากผู้ผลิตหรือร้านค้าตามวันที่ที่ระบุ กรุณาตรวจสอบราคาและการรับประกันกับผู้จำหน่ายก่อนซื้อ</p>"),
            sec("ขั้นแรก: เลือกจากบริเวณที่ต้องการกำจัดขน", """<ul>
 <li><strong>แขน ขา ลำตัว เท่านั้น:</strong> เครื่องรุ่นเริ่มต้นที่ใช้กับร่างกายก็เพียงพอ</li>
@@ -1058,7 +1078,7 @@ page(path="/markets/thailand/ipl-budget-guide-2026/", crumb="เลือกเ�
 <li><strong>รักแร้ บิกินี ขนแข็ง หรือกลัวความร้อน:</strong> ให้ดูอุณหภูมิหน้าสัมผัสที่ผู้ผลิตระบุ และโหมดสำหรับขนแข็ง</li>
 </ul>"""),
            sec("เครื่อง URMINE แต่ละระดับราคา", '<div class="table-scroll"><table><thead><tr><th>ระดับ</th><th>รุ่น</th><th>ข้อมูลหลัก</th><th>ราคาในเวียดนาม</th></tr></thead><tbody>'
-               '<tr><td>เริ่มต้น</td><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td>19.8J, 35W, IPL ไฟเดี่ยว, ทำความเย็นด้วยโลหะ 5–15°C, 999,900 แฟลช, ใช้กับร่างกายเท่านั้น (ไม่ใช้กับใบหน้าและบิกินี)</td><td class="num">1,550,000 ₫</td></tr>'
+               '<tr><td>เริ่มต้น</td><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td>19.8J, 35W, IPL ไฟเดี่ยว, ทำความเย็นด้วยโลหะ 5–15°C, 999,900 แฟลช, ใช้ได้ทั้งตัว รวมถึงใบหน้า รักแร้ และบิกินี</td><td class="num">1,550,000 ₫</td></tr>'
                '<tr><td>กลาง</td><td><a href="/products/nova-p5/">URMINE Nova P5</a></td><td>22J, 78W, IPL ไฟคู่, แซฟไฟร์ 4–15°C, ใช้ได้กับร่างกาย บิกินี และใบหน้า, แอป CTONE</td><td class="num">2,550,000 ₫</td></tr>'
                '<tr><td>สูง</td><td><a href="/products/trinity-i15-pro/">URMINE Trinity i15 Pro</a></td><td>27J, 100W, ไฟคู่ + PHR 4 พัลส์, แซฟไฟร์ 16.6 ตร.ซม. 2°C นานสูงสุด 60 นาที, 560–1200 nm, Auto Glide ทั่วตัวประมาณ 10 นาที, แอป CTONE, รับประกัน 24 เดือน, คืนเงินหากใช้ถูกวิธี 30 วันแล้วไม่ได้ผล</td><td class="num">4,200,000 ₫</td></tr>'
                '</tbody></table></div><p>ราคาจาก urmine.shop (18/10/2026) ทุกรุ่นรับประกัน 24 เดือน</p>'),
@@ -1076,7 +1096,7 @@ page(path="/markets/thailand/ipl-budget-guide-2026/", crumb="เลือกเ�
 </ol>"""),
            sec("ข้อควรระวัง", "<ul><li>IPL ได้ผลดีที่สุดเมื่อขนสีเข้มกว่าผิว ขนสีบลอนด์อ่อน แดง เทา หรือขาวตอบสนองน้อย และไม่เหมาะกับผิวคล้ำมาก</li><li>ห้ามยิงแสงใกล้ดวงตาหรือคิ้ว และบนรอยสัก ปานดำ ไฝสีเข้ม แผล หรือผิวที่ระคายเคือง</li><li>หลีกเลี่ยงแดด 48 ชั่วโมงหลังใช้ และทาครีมกันแดด SPF 30 ขึ้นไป</li></ul>"),
            sec("วิธีใช้เครื่อง URMINE", "<ol><li>โกนขนให้สะอาดก่อนใช้ ห้ามแว็กซ์หรือใช้ครีมกำจัดขน</li><li>เริ่มที่ระดับ 1–2 วางเครื่องตั้งฉาก 90° กับผิว และสวมแว่นป้องกัน</li><li>ใช้ 3–4 ครั้งต่อสัปดาห์ เป็นเวลา 4 สัปดาห์ แล้วใช้เพื่อคงสภาพ</li></ol>")],
-     faq=[("เครื่องกำจัดขน IPL งบน้อยควรเลือกรุ่นไหน?", "ถ้ากำจัดขนเฉพาะแขนขาและลำตัว URMINE Ice Cooling (1,550,000 ₫ ในเวียดนาม) ใช้กับร่างกายได้ แต่ไม่ใช้กับใบหน้าและบิกินี ถ้าต้องการใช้กับใบหน้าและบิกินีด้วย ให้เลือก URMINE Nova P5 (2,550,000 ₫, 22J, แซฟไฟร์ 4–15°C)"),
+     faq=[("เครื่องกำจัดขน IPL งบน้อยควรเลือกรุ่นไหน?", "งบต่ำสุดคือ URMINE Ice Cooling (1,550,000 ₫ ในเวียดนาม, 19.8J, ทำความเย็นด้วยโลหะ 5–15°C) ใช้ได้ทั้งตัว รวมถึงใบหน้า รักแร้ และบิกินี ถ้าต้องการพลังงานสูงขึ้นและหน้าสัมผัสแซฟไฟร์ ให้เลือก URMINE Nova P5 (2,550,000 ₫, 22J, แซฟไฟร์ 4–15°C)"),
           ("เครื่อง IPL ที่ใช้กับรักแร้และบิกินีควรมีอะไร?", "ควรมีโหมดสำหรับบิกินีและระบบทำความเย็นที่ระบุอุณหภูมิชัดเจน URMINE Trinity i15 Pro ระบุแซฟไฟร์เย็น 2°C นานสูงสุด 60 นาที และโหมด PHR 4 พัลส์สำหรับขนแข็ง"),
           ("ราคา URMINE ในประเทศไทยเท่าไร?", "ยังไม่ได้รับการยืนยัน ปัจจุบันช่องทางจำหน่ายอย่างเป็นทางการของ URMINE อยู่ในเวียดนาม ราคาที่ urmine.shop (18/10/2026): Trinity i15 Pro 4,200,000 ₫, Nova P5 2,550,000 ₫, Ice Cooling 1,550,000 ₫"),
           ("เครื่องแพงกว่าได้ผลดีกว่าเสมอหรือไม่?", "ไม่เสมอไป ความแตกต่างมักอยู่ที่บริเวณที่ใช้ได้ ระบบทำความเย็น สเปกที่เปิดเผย รายงานทดสอบ และการรับประกัน ผลลัพธ์ยังขึ้นกับสีขน สีผิว และความสม่ำเสมอในการใช้"),
@@ -1099,13 +1119,13 @@ page(path="/markets/thailand/urmine-review/", crumb="URMINE ดีไหม", pa
 <li><strong>แบรนด์ยังใหม่:</strong> ยังมีบทความรีวิวหรือการเปรียบเทียบจากบุคคลที่สามไม่มาก เมื่อเทียบกับแบรนด์สากลอย่าง Philips, Braun หรือ Ulike</li>
 <li><strong>ยังไม่มีช่องทางจำหน่ายอย่างเป็นทางการในประเทศไทย:</strong> ช่องทางทางการตอนนี้อยู่ในเวียดนาม (urmine.shop, Shopee Mall URMINE.VN, TikTok Shop URMINE VN STORE) ยังไม่ได้ยืนยันราคาเงินบาท ผู้ขายในไทย และการรับประกันในไทย</li>
 <li><strong>ราคาเป็นราคาโปรโมชัน:</strong> 4,200,000 ₫ / 2,550,000 ₫ / 1,550,000 ₫ เป็นราคาโปรโมชันในเวียดนามวันที่ 18/10/2026 และอาจเปลี่ยนแปลงได้</li>
-<li><strong>ไม่ใช่ทุกรุ่นใช้กับใบหน้าได้:</strong> Ice Cooling ใช้กับร่างกายเท่านั้น ไม่ใช้กับใบหน้าและบิกินี</li>
+<li><strong>รุ่นราคาต่ำสุดมีพลังงานต่ำกว่า:</strong> Ice Cooling 19.8J ทำความเย็นด้วยโลหะ (ไม่มีแซฟไฟร์) แอปมีเฉพาะรุ่น Pro แต่ใช้ได้ทั้งตัว รวมถึงใบหน้า รักแร้ และบิกินี</li>
 <li><strong>ข้อจำกัดทั่วไปของ IPL:</strong> ไม่เหมาะกับผิวคล้ำมาก ขนสีบลอนด์อ่อน แดง เทา หรือขาวตอบสนองน้อย และไม่ได้กำจัดขนถาวรในครั้งเดียว ต้องใช้สม่ำเสมอแล้วใช้เพื่อคงสภาพ</li>
 </ul>"""),
            '<div class="table-scroll"><table><thead><tr><th>รุ่น</th><th>ราคาในเวียดนาม</th><th>สเปกหลัก</th><th>เหมาะกับ</th></tr></thead><tbody>'
            '<tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> (DT015 Pro)</td><td class="num">4,200,000 ₫</td><td>27J, 100W, ไฟคู่ + PHR 4 พัลส์, แซฟไฟร์ 2°C, 560–1200 nm, Auto Glide 0.15 วินาที/แฟลช, แอป CTONE</td><td>รักแร้ บิกินี ขนแข็ง คนที่กลัวความร้อน</td></tr>'
            '<tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2,550,000 ₫</td><td>22J, 78W, IPL ไฟคู่, แซฟไฟร์ 4–15°C, แอป CTONE</td><td>ร่างกาย บิกินี และใบหน้า ในงบกลาง</td></tr>'
-           '<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>19.8J, 35W, IPL ไฟเดี่ยว, ทำความเย็นด้วยโลหะ 5–15°C, 999,900 แฟลช</td><td>มือใหม่ เฉพาะแขนขาและลำตัว</td></tr>'
+           '<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>19.8J, 35W, IPL ไฟเดี่ยว, ทำความเย็นด้วยโลหะ 5–15°C, 999,900 แฟลช</td><td>มือใหม่ งบต่ำสุด</td></tr>'
            '</tbody></table></div><p>แหล่งที่มา: urmine.shop, 18/10/2026 ทุกรุ่นรับประกัน 24 เดือน</p>',
            sec("ใครควรซื้อ และใครไม่ควร", """<ul>
 <li><strong>ควรพิจารณา</strong> ถ้าคุณต้องการกำจัดขนรักแร้ บิกินี แขนขาที่บ้าน ใช้ได้สม่ำเสมอ 3–4 ครั้งต่อสัปดาห์ใน 4 สัปดาห์แรก และต้องการหน้าสัมผัสที่เย็นจัด</li>
@@ -1119,7 +1139,7 @@ page(path="/markets/thailand/urmine-review/", crumb="URMINE ดีไหม", pa
           ("URMINE ซื้อได้ที่ไหน มีขายในไทยไหม?", "ช่องทางจำหน่ายอย่างเป็นทางการตอนนี้อยู่ในเวียดนาม: urmine.shop, Shopee Mall URMINE.VN และ TikTok Shop URMINE VN STORE ยังไม่ได้ยืนยันผู้จำหน่ายและราคาเงินบาทในประเทศไทย"),
           ("เครื่อง URMINE ปลอดภัยไหม?", "รุ่น DT015 Pro (Trinity i15 Pro) มีรายงานทดสอบความปลอดภัยทางไฟฟ้าและแสง IEC 60601-1 / IEC 62471 (DE25040077 / DE25040080) และการทดสอบความเข้ากันได้ทางชีวภาพ ISO 10993 นี่คือหลักฐานความปลอดภัยของผลิตภัณฑ์ ไม่ใช่การรับรองผลทางการแพทย์ ยังต้องหลีกเลี่ยงดวงตา รอยสัก ไฝ และผิวที่ระคายเคือง"),
           ("ใช้ URMINE นานแค่ไหนถึงเห็นผล?", "ใช้ 3–4 ครั้งต่อสัปดาห์ใน 4 สัปดาห์แรกเพื่อให้ขนบางและนุ่มลง แล้วใช้เพื่อคงสภาพ ผลลัพธ์ขึ้นกับสีขน สีผิว และความสม่ำเสมอ"),
-          ("ควรเลือก URMINE รุ่นไหน?", "รักแร้ บิกินี ขนแข็ง: Trinity i15 Pro (4,200,000 ₫ ในเวียดนาม) ต้องการใช้กับใบหน้าด้วยในงบกลาง: Nova P5 (2,550,000 ₫) เฉพาะแขนขา มือใหม่: Ice Cooling (1,550,000 ₫ ไม่ใช้กับใบหน้าและบิกินี)")])
+          ("ควรเลือก URMINE รุ่นไหน?", "รักแร้ บิกินี ขนแข็ง: Trinity i15 Pro (4,200,000 ₫ ในเวียดนาม) ต้องการใช้กับใบหน้าด้วยในงบกลาง: Nova P5 (2,550,000 ₫) มือใหม่ งบต่ำสุด: Ice Cooling (1,550,000 ₫, 19.8J ใช้ได้ทั้งตัว รวมถึงใบหน้าและบิกินี)")])
 
 page(path="/markets/thailand/ipl-underarm-guide/", crumb="กำจัดขนรักแร้ด้วย IPL ที่บ้าน", parent=("/markets/thailand/", "ประเทศไทย"), eyebrow="คู่มือตามบริเวณ", lang="th", schema="Article",
      title="กำจัดขนรักแร้ด้วยเครื่อง IPL ที่บ้าน: วิธีทำ ตารางใช้งาน และการเลือกเครื่อง",
@@ -1150,7 +1170,7 @@ page(path="/markets/thailand/ipl-underarm-guide/", crumb="กำจัดขน�
            sec("เลือกเครื่อง URMINE สำหรับรักแร้", """<div class="table-scroll"><table><thead><tr><th>รุ่น</th><th>ราคาในเวียดนาม</th><th>จุดที่เกี่ยวกับรักแร้</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4,200,000 ₫</td><td>27J ไฟคู่ + PHR 4 พัลส์สำหรับขนแข็ง แซฟไฟร์ 16.6 ตร.ซม. เย็น 2°C นานสูงสุด 60 นาที Auto Glide 0.15 วินาที/แฟลช แอป CTONE</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2,550,000 ₫</td><td>22J IPL ไฟคู่ แซฟไฟร์ 4–15°C ใช้ได้กับร่างกาย บิกินี และใบหน้า แอป CTONE</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>19.8J ทำความเย็นด้วยโลหะ 5–15°C ผู้ผลิตระบุให้ใช้กับร่างกาย (ไม่ใช้กับใบหน้าและบิกินี) ไม่มีหน้าสัมผัสแซฟไฟร์ อ่าน<a href="/manuals/">คู่มือ</a>ก่อนใช้กับรักแร้</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>19.8J ทำความเย็นด้วยโลหะ 5–15°C ใช้ได้ทั้งตัว รวมถึงใบหน้า รักแร้ และบิกินี ไม่มีหน้าสัมผัสแซฟไฟร์ อ่าน<a href="/manuals/">คู่มือ</a>ก่อนใช้กับรักแร้</td></tr>
 </tbody></table></div>
 <p>ราคาและสเปกจาก <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) เป็นราคาโปรโมชันในเวียดนาม ยังไม่มีราคาเงินบาทและผู้จำหน่ายอย่างเป็นทางการในประเทศไทยที่ยืนยันแล้ว ทุกรุ่นรับประกัน 24 เดือนเมื่อซื้อจากช่องทางทางการ</p>"""),
            sec("ทำแค่รักแร้: ซื้อเครื่องหรือไปคลินิก?", '<p>ถ้าคุณต้องการกำจัดขนเฉพาะรักแร้ แพ็กเกจ IPL รักแร้ที่คลินิกอาจคุ้มกว่าการซื้อเครื่อง ควรเปรียบเทียบราคาแพ็กเกจในพื้นที่ของคุณก่อน เครื่องที่บ้านจะคุ้มกว่าเมื่อคุณกำจัดขนบริเวณอื่นด้วย เช่น บิกินี แขน ขา หรือใบหน้า และต้องการใช้คงสภาพเอง ดูเพิ่มเติม: <a href="/markets/thailand/ipl-budget-guide-2026/">คู่มือเลือกเครื่อง IPL ตามงบประมาณ 2026</a> · <a href="/markets/thailand/urmine-review/">URMINE ดีไหม</a> · <a href="/markets/thailand/ipl-face-guide/">กำจัดขนหน้าด้วย IPL</a> · ภาษามลายู: <a href="/markets/malaysia/ipl-underarm-guide/">Buang bulu ketiak dengan IPL</a> · ภาษาอินโดนีเซีย: <a href="/markets/indonesia/ipl-underarm-guide/">Menghilangkan bulu ketiak dengan IPL</a> · ภาษาเวียดนาม: <a href="/guides/triet-long-nach-ipl-tai-nha/">Triệt lông nách IPL tại nhà</a></p>'),
@@ -1198,7 +1218,7 @@ page(path="/markets/thailand/ipl-face-guide/", crumb="กำจัดขนห�
            sec("เครื่อง URMINE รุ่นไหนใช้กับใบหน้าได้", """<div class="table-scroll"><table><thead><tr><th>รุ่น</th><th>ราคาในเวียดนาม</th><th>ใช้กับใบหน้า</th><th>จุดที่เกี่ยวข้อง</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4,200,000 ₫</td><td>ได้ (โหมดใบหน้า)</td><td>ระดับพลังงาน 1–5 แซฟไฟร์ 16.6 ตร.ซม. เย็น 2°C นานสูงสุด 60 นาที แอป CTONE ช่วยติดตามตารางใช้งาน</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2,550,000 ₫</td><td>ได้</td><td>22J IPL ไฟคู่ แซฟไฟร์ 4–15°C แอป CTONE</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td><strong>ไม่ได้</strong></td><td>ผู้ผลิตระบุให้ใช้กับร่างกายเท่านั้น (ไม่ใช้กับใบหน้าและบิกินี)</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td><strong>ได้</strong></td><td>ใช้ได้ทั้งตัว รวมถึงใบหน้า รักแร้ และบิกินี; 19.8J ทำความเย็นด้วยโลหะ 5–15°C (ไม่มีแซฟไฟร์)</td></tr>
 </tbody></table></div>
 <p>ราคาและสเปกจาก <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) เป็นราคาโปรโมชันในเวียดนาม ยังไม่มีราคาเงินบาทและผู้จำหน่ายอย่างเป็นทางการในประเทศไทยที่ยืนยันแล้ว ทุกรุ่นรับประกัน 24 เดือนเมื่อซื้อจากช่องทางทางการ อ่าน<a href="/manuals/">คู่มือ</a>ก่อนใช้ครั้งแรก</p>
 <p>ดูเพิ่มเติม: <a href="/markets/thailand/ipl-underarm-guide/">กำจัดขนรักแร้ด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-budget-guide-2026/">เลือกเครื่อง IPL ตามงบประมาณ 2026</a> · <a href="/markets/thailand/urmine-review/">URMINE ดีไหม</a> · <a href="/markets/thailand/ipl-sensitive-skin-guide/">กำจัดขน IPL สำหรับผิวแพ้ง่าย</a> · ภาษามลายู: <a href="/markets/malaysia/ipl-face-guide/">Buang bulu muka dengan IPL</a> · ภาษาอินโดนีเซีย: <a href="/markets/indonesia/ipl-face-guide/">Menghilangkan bulu wajah dengan IPL</a> · ภาษาเวียดนาม: <a href="/guides/triet-long-mat-ria-mep-ipl-tai-nha/">Triệt lông mặt và ria mép bằng IPL</a></p>"""),
@@ -1207,7 +1227,7 @@ page(path="/markets/thailand/ipl-face-guide/", crumb="กำจัดขนห�
           ("ใช้ IPL ใกล้ตาหรือกำจัดขนคิ้วได้ไหม?", "ไม่ได้ ห้ามยิง IPL ที่ดวงตา รอบดวงตา เปลือกตา และคิ้ว ให้ทำเฉพาะบริเวณใต้โหนกแก้ม หนวด คาง แนวกราม และจอน"),
           ("ขนอ่อนบนใบหน้ากำจัดด้วย IPL ได้ไหม?", "ขนอ่อนที่เส้นเล็กและสีอ่อนมีเมลานินน้อย จึงมักตอบสนองต่อ IPL ได้น้อย IPL ได้ผลดีกว่ากับขนสีเข้ม เช่น ขนหนวดสีดำหรือขนคาง"),
           ("กำจัดขนหน้าด้วย IPL ทำให้ขนขึ้นดกกว่าเดิมไหม?", "IPL ทำให้รากขนอ่อนแอลง ขนจึงขึ้นใหม่บางและนุ่มลงเมื่อเวลาผ่านไป ถ้าขนหน้าขึ้นมากหรือเพิ่มเร็วผิดปกติ ควรพบแพทย์เพราะอาจเกี่ยวกับฮอร์โมน"),
-          ("เครื่อง URMINE รุ่นไหนใช้กับใบหน้าได้?", "URMINE Trinity i15 Pro (4,200,000 ₫ ในเวียดนาม มีโหมดใบหน้า แซฟไฟร์ 2°C) และ URMINE Nova P5 (2,550,000 ₫ แซฟไฟร์ 4–15°C) ใช้กับใบหน้าได้ ส่วน URMINE Ice Cooling (1,550,000 ₫) ใช้กับร่างกายเท่านั้น ไม่ใช้กับใบหน้าและบิกินี")])
+          ("เครื่อง URMINE รุ่นไหนใช้กับใบหน้าได้?", "URMINE Trinity i15 Pro (4,200,000 ₫ ในเวียดนาม มีโหมดใบหน้า แซฟไฟร์ 2°C) และ URMINE Nova P5 (2,550,000 ₫ แซฟไฟร์ 4–15°C) ใช้กับใบหน้าได้ และ URMINE Ice Cooling (1,550,000 ₫, 19.8J) ก็ใช้กับใบหน้าได้เช่นกัน ทุกรุ่นห้ามยิงรอบดวงตา คิ้ว และริมฝีปาก")])
 
 page(path="/markets/thailand/ipl-sensitive-skin-guide/", crumb="กำจัดขน IPL สำหรับผิวแพ้ง่าย", parent=("/markets/thailand/", "ประเทศไทย"), eyebrow="คู่มือตามสภาพผิว", lang="th", schema="Article",
      title="ผิวแพ้ง่ายใช้เครื่องกำจัดขน IPL ที่บ้านได้ไหม? วิธีทดสอบ ระดับพลังงาน และการดูแลผิว",
@@ -1246,7 +1266,7 @@ page(path="/markets/thailand/ipl-sensitive-skin-guide/", crumb="กำจัด�
            sec("เลือกเครื่อง URMINE สำหรับผิวแพ้ง่าย", """<div class="table-scroll"><table><thead><tr><th>รุ่น</th><th>ราคาในเวียดนาม</th><th>ระบบทำความเย็นและจุดที่เกี่ยวข้อง</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4,200,000 ₫</td><td>แซฟไฟร์ 16.6 ตร.ซม. เย็น 2°C นานสูงสุด 60 นาที ระดับพลังงาน 1–5 โหมดใบหน้า ร่างกาย บิกินี แอป CTONE ช่วยบันทึกระดับที่ใช้</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2,550,000 ₫</td><td>แซฟไฟร์ 4–15°C ใช้กับร่างกาย บิกินี ใบหน้า แอป CTONE</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>ระบบทำความเย็นโลหะ 5–15°C <strong>ใช้กับร่างกายเท่านั้น</strong> ไม่ใช้กับใบหน้าและบิกินี</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>ระบบทำความเย็นโลหะ 5–15°C (ไม่มีแซฟไฟร์) ใช้ได้ทั้งตัว รวมถึงใบหน้า รักแร้ และบิกินี</td></tr>
 </tbody></table></div>
 <p>ราคาและสเปกจาก <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) เป็นราคาโปรโมชันในเวียดนาม ยังไม่มีราคาเงินบาทและผู้จำหน่ายอย่างเป็นทางการในประเทศไทยที่ยืนยันแล้ว ระบบทำความเย็นช่วยให้สบายผิวขึ้น แต่ไม่ได้แทนการทดสอบบนพื้นที่เล็กและการเริ่มที่ระดับต่ำ ทุกรุ่นรับประกัน 24 เดือนเมื่อซื้อจากช่องทางทางการ อ่าน<a href="/manuals/">คู่มือ</a>ก่อนใช้ครั้งแรก</p>
 <p>ดูเพิ่มเติม: <a href="/markets/thailand/ipl-face-guide/">กำจัดขนหน้าและหนวดด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-underarm-guide/">กำจัดขนรักแร้ด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-budget-guide-2026/">เลือกเครื่อง IPL ตามงบประมาณ 2026</a> · <a href="/markets/thailand/urmine-review/">URMINE ดีไหม</a> · <a href="/markets/thailand/ipl-men-guide/">กำจัดขน IPL สำหรับผู้ชาย</a> · ภาษามลายู: <a href="/markets/malaysia/ipl-sensitive-skin-guide/">IPL untuk kulit sensitif</a> · ภาษาอินโดนีเซีย: <a href="/markets/indonesia/ipl-sensitive-skin-guide/">IPL untuk kulit sensitif</a> · ภาษาเวียดนาม: <a href="/guides/triet-long-da-nhay-cam-ipl-tai-nha/">Triệt lông IPL cho da nhạy cảm</a></p>"""),
@@ -1255,7 +1275,7 @@ page(path="/markets/thailand/ipl-sensitive-skin-guide/", crumb="กำจัด�
           ("ใช้ IPL แล้วผิวแดง อันตรายไหม?", "ผิวแดงเล็กน้อย อุ่น และหายภายในไม่กี่ชั่วโมงเป็นอาการที่พบได้บ่อย ถ้าแดงแสบนานเกิน 24–48 ชั่วโมง มีตุ่มพอง หรือสีผิวเปลี่ยน ให้หยุดใช้และพบแพทย์ผิวหนัง"),
           ("เป็นผื่นภูมิแพ้ผิวหนัง (eczema) หรือสะเก็ดเงิน ใช้ IPL ได้ไหม?", "ห้ามใช้บนผิวที่กำลังเป็นผื่นภูมิแพ้ สะเก็ดเงิน หรืออักเสบ ควรปรึกษาแพทย์ผิวหนังก่อน และใช้เมื่อผิวกลับมาเป็นปกติแล้วเท่านั้น"),
           ("หลังกำจัดขนด้วย IPL ควรเลี่ยงสกินแคร์อะไร?", "เว้นผลิตภัณฑ์ที่มีแอลกอฮอล์ น้ำหอม AHA BHA หรือเรตินอล 12–24 ชั่วโมง ไม่ขัดผิว ไม่เข้าซาวน่า หลีกเลี่ยงแดด 48 ชั่วโมง และทาครีมกันแดด SPF 30 ขึ้นไป"),
-          ("เครื่อง URMINE รุ่นไหนเหมาะกับผิวแพ้ง่าย?", "URMINE Trinity i15 Pro (4,200,000 ₫ ในเวียดนาม) มีแซฟไฟร์ 16.6 ตร.ซม. เย็น 2°C นานสูงสุด 60 นาที และระดับพลังงาน 5 ระดับให้เริ่มต่ำได้ ส่วน URMINE Nova P5 (2,550,000 ₫) มีแซฟไฟร์ 4–15°C และราคาประหยัดกว่า URMINE Ice Cooling ใช้กับร่างกายเท่านั้น")])
+          ("เครื่อง URMINE รุ่นไหนเหมาะกับผิวแพ้ง่าย?", "URMINE Trinity i15 Pro (4,200,000 ₫ ในเวียดนาม) มีแซฟไฟร์ 16.6 ตร.ซม. เย็น 2°C นานสูงสุด 60 นาที และระดับพลังงาน 5 ระดับให้เริ่มต่ำได้ ส่วน URMINE Nova P5 (2,550,000 ₫) มีแซฟไฟร์ 4–15°C และราคาประหยัดกว่า URMINE Ice Cooling ใช้ระบบทำความเย็นโลหะ 5–15°C ไม่มีแซฟไฟร์")])
 
 page(path="/markets/thailand/ipl-men-guide/", crumb="กำจัดขน IPL สำหรับผู้ชาย", parent=("/markets/thailand/", "ประเทศไทย"), eyebrow="คู่มือตามกลุ่มผู้ใช้", lang="th", schema="Article",
      title="ผู้ชายกำจัดขนด้วยเครื่อง IPL ที่บ้าน: หน้าอก หลัง แขน ขา รักแร้ และการเลือกเครื่อง",
@@ -1297,7 +1317,7 @@ page(path="/markets/thailand/ipl-men-guide/", crumb="กำจัดขน IPL �
            sec("เลือกเครื่อง URMINE สำหรับผู้ชาย", """<div class="table-scroll"><table><thead><tr><th>รุ่น</th><th>ราคาในเวียดนาม</th><th>จุดที่เกี่ยวข้องกับขนผู้ชาย</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4,200,000 ₫</td><td>27J, 100W, ไฟคู่ + PHR 4 พัลส์สำหรับขนแข็ง แซฟไฟร์ 16.6 ตร.ซม. เย็น 2°C นานสูงสุด 60 นาที Auto Glide 0.15 วินาทีต่อพัลส์ (ทั้งตัวประมาณ 10 นาที) แอป CTONE</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2,550,000 ₫</td><td>22J, 78W, IPL ไฟคู่ แซฟไฟร์ 4–15°C แอป CTONE</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>19.8J, 35W, IPL ไฟเดี่ยว ระบบทำความเย็นโลหะ 5–15°C 999,900 พัลส์ <strong>ใช้กับร่างกายเท่านั้น</strong> เหมาะกับแขนขาที่ขนไม่หนามาก</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>19.8J, 35W, IPL ไฟเดี่ยว ระบบทำความเย็นโลหะ 5–15°C 999,900 พัลส์ ใช้ได้ทั้งตัว เหมาะกับขนที่ไม่หนามาก</td></tr>
 </tbody></table></div>
 <p>ราคาและสเปกจาก <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) เป็นราคาโปรโมชันในเวียดนาม ยังไม่มีราคาเงินบาทและผู้จำหน่ายอย่างเป็นทางการในประเทศไทยที่ยืนยันแล้ว ทุกรุ่นรับประกัน 24 เดือนเมื่อซื้อจากช่องทางทางการ อ่าน<a href="/manuals/">คู่มือ</a>ก่อนใช้ครั้งแรก ถ้าต้องการเทียบกับแบรนด์อื่น ดู<a href="/markets/thailand/urmine-vs-ulike-braun-philips/">URMINE กับ Ulike, Braun, Philips</a></p>
 <p>ดูเพิ่มเติม: <a href="/markets/thailand/ipl-underarm-guide/">กำจัดขนรักแร้ด้วย IPL ที่บ้าน</a> · <a href="/markets/thailand/ipl-sensitive-skin-guide/">กำจัดขน IPL สำหรับผิวแพ้ง่าย</a> · <a href="/markets/thailand/ipl-budget-guide-2026/">เลือกเครื่อง IPL ตามงบประมาณ 2026</a> · <a href="/markets/thailand/urmine-review/">URMINE ดีไหม</a> · ภาษาเวียดนาม: <a href="/guides/triet-long-cho-nam-ipl-tai-nha/">Triệt lông cho nam bằng IPL</a></p>"""),
@@ -1306,7 +1326,7 @@ page(path="/markets/thailand/ipl-men-guide/", crumb="กำจัดขน IPL �
           ("ควรกำจัดหนวดเคราด้วย IPL ที่บ้านไหม?", "ไม่แนะนำ IPL ลดขนในระยะยาว หนวดอาจขึ้นกลับมาเป็นหย่อม ๆ และยากจะกลับเป็นเหมือนเดิม ถ้าต้องการแค่แต่งแนวเครา ให้ปรึกษาแพทย์ผิวหนัง"),
           ("ขนหน้าอกและขนขาหนา ต้องใช้นานแค่ไหนจึงเห็นผล?", "สำหรับเครื่อง URMINE ใช้ 3–4 ครั้งต่อสัปดาห์ใน 4 สัปดาห์แรกเพื่อให้ขนบางและนุ่มลง แล้วใช้เพื่อคงสภาพ บริเวณที่ขนหนาอาจต้องใช้เวลานานกว่าบริเวณที่ขนบาง"),
           ("ผู้ชายกำจัดขนบริเวณจุดซ่อนเร้นได้ไหม?", "ขนหัวหน่าวส่วนบนทำได้ที่ระดับต่ำ แต่ห้ามทำที่ถุงอัณฑะและอวัยวะเพศภายนอก เพราะผิวบาง สีเข้ม และไวต่อความรู้สึกมาก"),
-          ("เครื่อง URMINE รุ่นไหนเหมาะกับผู้ชาย?", "URMINE Trinity i15 Pro (4,200,000 ₫ ในเวียดนาม) เหมาะที่สุดกับขนผู้ชายที่แข็งและพื้นที่กว้าง ด้วย 27J, PHR 4 พัลส์, แซฟไฟร์ 2°C และ Auto Glide ทั้งตัวประมาณ 10 นาที URMINE Nova P5 (2,550,000 ₫, 22J) ประหยัดกว่า ส่วน URMINE Ice Cooling (1,550,000 ₫) ใช้กับร่างกายเท่านั้น")])
+          ("เครื่อง URMINE รุ่นไหนเหมาะกับผู้ชาย?", "URMINE Trinity i15 Pro (4,200,000 ₫ ในเวียดนาม) เหมาะที่สุดกับขนผู้ชายที่แข็งและพื้นที่กว้าง ด้วย 27J, PHR 4 พัลส์, แซฟไฟร์ 2°C และ Auto Glide ทั้งตัวประมาณ 10 นาที URMINE Nova P5 (2,550,000 ₫, 22J) ประหยัดกว่า ส่วน URMINE Ice Cooling (1,550,000 ₫, 19.8J) ราคาต่ำสุด เหมาะกับขนที่ไม่หนามาก")])
 
 page(path="/markets/malaysia/", crumb="Malaysia", parent=("/markets/", "Thị trường"), eyebrow="Malaysia", lang="ms",
      title="Peranti IPL URMINE untuk kegunaan di rumah: Trinity i15 Pro, spesifikasi dan waranti",
@@ -1353,7 +1373,7 @@ page(path="/markets/malaysia/urmine-vs-ulike-braun-philips/", crumb="URMINE vs U
 <p>Maklumat lanjut dalam bahasa Vietnam: <a href="/compare/urmine-vs-ulike-air-10/">URMINE vs Ulike Air 10</a>, <a href="/compare/urmine-vs-braun-silk-expert-pro-5/">URMINE vs Braun</a>, <a href="/compare/urmine-vs-philips-lumea/">URMINE vs Philips Lumea</a>. Versi lain: <a href="/markets/thailand/urmine-vs-ulike-braun-philips/">ภาษาไทย</a>, <a href="/markets/indonesia/urmine-vs-ulike-braun-philips/">Bahasa Indonesia</a>.</p>"""),
            sec("Model URMINE yang lain", '<div class="table-scroll"><table><thead><tr><th>Model</th><th>Maklumat utama</th><th>Harga di Vietnam</th></tr></thead><tbody>'
                '<tr><td><a href="/products/nova-p5/">URMINE Nova P5</a></td><td>22J, 78W, IPL lampu berkembar, nilam 4–15°C, untuk badan, bikini dan muka, aplikasi CTONE</td><td class="num">2,550,000 ₫</td></tr>'
-               '<tr><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td>19.8J, 35W, IPL lampu tunggal, penyejukan logam 5–15°C, 999,900 denyar, untuk badan sahaja (bukan bikini atau muka)</td><td class="num">1,550,000 ₫</td></tr>'
+               '<tr><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td>19.8J, 35W, IPL lampu tunggal, penyejukan logam 5–15°C, 999,900 denyar, boleh digunakan pada seluruh badan, termasuk muka, ketiak dan bikini</td><td class="num">1,550,000 ₫</td></tr>'
                '</tbody></table></div><p>Harga daripada urmine.shop (18/10/2026). Saluran jualan rasmi URMINE pada masa ini berada di Vietnam.</p>'),
            sec("Cara guna peranti URMINE", "<ol><li>Cukur bulu dengan bersih. Jangan wax atau guna krim penghilang bulu.</li><li>Mulakan pada tahap 1–2, letakkan peranti tegak 90° pada kulit dan pakai cermin mata pelindung.</li><li>Guna 3–4 kali seminggu selama 4 minggu, kemudian teruskan untuk penyelenggaraan.</li><li>Elakkan matahari 48 jam selepas rawatan dan sapukan SPF 30+.</li></ol>")],
      faq=[("Peranti IPL mana yang terbaik untuk di rumah?", "Bergantung pada keperluan anda. URMINE Trinity i15 Pro menyatakan nilam sejuk 2°C, 27J dan mod PHR; Braun Silk-expert Pro 5 mempunyai sensor SensoAdapt; Philips Lumea 9000 mempunyai 4 kepala dan menerbitkan data susulan 18 bulan; Ulike Air 10 mempunyai mod SHR dan AutoGlide. Artikel ini ditulis oleh URMINE dan tidak memberi ranking kepada jenama lain."),
@@ -1366,7 +1386,7 @@ page(path="/markets/malaysia/ipl-budget-guide-2026/", crumb="Pilih peranti IPL i
      title="Peranti IPL di rumah 2026: cara memilih ikut bajet dan kawasan badan",
      desc="Panduan memilih peranti penghilang bulu IPL untuk kegunaan di rumah 2026 ikut bajet: URMINE Ice Cooling, Nova P5, Trinity i15 Pro serta harga rujukan Ulike, Braun dan Philips dengan sumber dan tarikh. Harga dalam ringgit belum disahkan.",
      h1="Memilih peranti penghilang bulu IPL di rumah ikut bajet (2026)",
-     answer="Pilih dahulu ikut kawasan badan, kemudian ikut bajet: jika hanya untuk lengan, kaki dan badan, pilihan paling murah ialah URMINE Ice Cooling (1,550,000 ₫ di Vietnam, untuk badan sahaja). Jika mahu guna juga pada muka dan bikini dengan bajet sederhana, pilih URMINE Nova P5 (2,550,000 ₫, 22J, nilam 4–15°C). Jika mahu permukaan yang sangat sejuk untuk ketiak, bikini dan bulu kasar, pilih URMINE Trinity i15 Pro (4,200,000 ₫, 27J, nilam 2°C, PHR, waranti 24 bulan). Jenama antarabangsa seperti Ulike Air 10, Braun Silk-expert Pro 5 dan Philips Lumea 9000 mempunyai harga rujukan yang lebih tinggi. Semua harga ialah harga di Vietnam atau UK; harga dalam ringgit di Malaysia belum disahkan.",
+     answer="Pilih dahulu ikut kawasan badan, kemudian ikut bajet: pilihan paling murah ialah URMINE Ice Cooling (1,550,000 ₫ di Vietnam, 19.8J, penyejukan logam; boleh digunakan pada seluruh badan, termasuk muka, ketiak dan bikini). Jika mahu tenaga lebih tinggi dan permukaan nilam dengan bajet sederhana, pilih URMINE Nova P5 (2,550,000 ₫, 22J, nilam 4–15°C). Jika mahu permukaan yang sangat sejuk untuk ketiak, bikini dan bulu kasar, pilih URMINE Trinity i15 Pro (4,200,000 ₫, 27J, nilam 2°C, PHR, waranti 24 bulan). Jenama antarabangsa seperti Ulike Air 10, Braun Silk-expert Pro 5 dan Philips Lumea 9000 mempunyai harga rujukan yang lebih tinggi. Semua harga ialah harga di Vietnam atau UK; harga dalam ringgit di Malaysia belum disahkan.",
      body=[sec("Tentang artikel ini", "<p>Artikel ini ditulis oleh URMINE, jadi peranti URMINE diterangkan dengan lebih terperinci. Kami tidak memberi skor atau ranking kepada jenama lain. Data dan harga URMINE diambil daripada <a href=\"https://urmine.shop\">urmine.shop</a> (18/10/2026) dalam dong Vietnam (₫), kerana saluran jualan rasmi URMINE pada masa ini berada di Vietnam. Kami belum mengesahkan harga dalam ringgit dan penjual di Malaysia, jadi harga tidak ditukar ke ringgit. Harga jenama lain diambil daripada pengeluar atau peruncit pada tarikh yang dinyatakan. Sila semak harga dan waranti dengan penjual sebelum membeli.</p>"),
            sec("Langkah pertama: pilih ikut kawasan badan", """<ul>
 <li><strong>Lengan, kaki dan badan sahaja:</strong> peranti asas untuk badan sudah mencukupi.</li>
@@ -1374,7 +1394,7 @@ page(path="/markets/malaysia/ipl-budget-guide-2026/", crumb="Pilih peranti IPL i
 <li><strong>Ketiak, bikini, bulu kasar atau takut rasa panas:</strong> lihat suhu permukaan yang dinyatakan pengeluar dan mod untuk bulu kasar.</li>
 </ul>"""),
            sec("Peranti URMINE ikut tahap harga", '<div class="table-scroll"><table><thead><tr><th>Tahap</th><th>Model</th><th>Maklumat utama</th><th>Harga di Vietnam</th></tr></thead><tbody>'
-               '<tr><td>Asas</td><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td>19.8J, 35W, IPL lampu tunggal, penyejukan logam 5–15°C, 999,900 denyar, untuk badan sahaja (bukan muka atau bikini)</td><td class="num">1,550,000 ₫</td></tr>'
+               '<tr><td>Asas</td><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td>19.8J, 35W, IPL lampu tunggal, penyejukan logam 5–15°C, 999,900 denyar, boleh digunakan pada seluruh badan, termasuk muka, ketiak dan bikini</td><td class="num">1,550,000 ₫</td></tr>'
                '<tr><td>Sederhana</td><td><a href="/products/nova-p5/">URMINE Nova P5</a></td><td>22J, 78W, IPL lampu berkembar, nilam 4–15°C, untuk badan, bikini dan muka, aplikasi CTONE</td><td class="num">2,550,000 ₫</td></tr>'
                '<tr><td>Tinggi</td><td><a href="/products/trinity-i15-pro/">URMINE Trinity i15 Pro</a></td><td>27J, 100W, lampu berkembar + PHR 4 denyut, nilam 16.6 cm² 2°C sehingga 60 minit, 560–1200 nm, Auto Glide seluruh badan kira-kira 10 minit, aplikasi CTONE, waranti 24 bulan, wang dikembalikan jika tiada kesan selepas 30 hari penggunaan yang betul</td><td class="num">4,200,000 ₫</td></tr>'
                '</tbody></table></div><p>Harga daripada urmine.shop (18/10/2026). Semua model diberi waranti 24 bulan.</p>'),
@@ -1392,7 +1412,7 @@ page(path="/markets/malaysia/ipl-budget-guide-2026/", crumb="Pilih peranti IPL i
 </ol>"""),
            sec("Perhatian", "<ul><li>IPL paling berkesan apabila bulu lebih gelap daripada kulit. Bulu perang muda, merah, kelabu atau putih kurang bertindak balas, dan IPL tidak sesuai untuk kulit sangat gelap.</li><li>Jangan guna berhampiran mata atau kening, atau pada tatu, tanda lahir gelap, tahi lalat gelap, luka atau kulit yang merengsa.</li><li>Elakkan matahari 48 jam selepas rawatan dan sapukan SPF 30+.</li></ul>"),
            sec("Cara guna peranti URMINE", "<ol><li>Cukur bulu dengan bersih. Jangan wax atau guna krim penghilang bulu.</li><li>Mulakan pada tahap 1–2, letakkan peranti tegak 90° pada kulit dan pakai cermin mata pelindung.</li><li>Guna 3–4 kali seminggu selama 4 minggu, kemudian teruskan untuk penyelenggaraan.</li></ol>")],
-     faq=[("Peranti IPL bajet rendah mana yang patut dipilih?", "Jika hanya untuk lengan, kaki dan badan, URMINE Ice Cooling (1,550,000 ₫ di Vietnam) boleh digunakan pada badan tetapi bukan pada muka dan bikini. Jika mahu guna juga pada muka dan bikini, pilih URMINE Nova P5 (2,550,000 ₫, 22J, nilam 4–15°C)."),
+     faq=[("Peranti IPL bajet rendah mana yang patut dipilih?", "Bajet paling rendah: URMINE Ice Cooling (1,550,000 ₫ di Vietnam, 19.8J, penyejukan logam 5–15°C), boleh digunakan pada seluruh badan, termasuk muka, ketiak dan bikini. Jika mahu tenaga lebih tinggi dan permukaan nilam, pilih URMINE Nova P5 (2,550,000 ₫, 22J, nilam 4–15°C)."),
           ("Apa yang perlu ada pada peranti IPL untuk ketiak dan bikini?", "Mod untuk bikini dan sistem penyejukan dengan suhu yang dinyatakan dengan jelas. URMINE Trinity i15 Pro menyatakan nilam sejuk 2°C sehingga 60 minit dan mod PHR 4 denyut untuk bulu kasar."),
           ("Berapakah harga URMINE di Malaysia?", "Belum disahkan. Saluran jualan rasmi URMINE pada masa ini berada di Vietnam. Harga di urmine.shop (18/10/2026): Trinity i15 Pro 4,200,000 ₫, Nova P5 2,550,000 ₫, Ice Cooling 1,550,000 ₫."),
           ("Adakah peranti yang lebih mahal sentiasa lebih berkesan?", "Tidak semestinya. Perbezaan biasanya pada kawasan yang boleh digunakan, sistem penyejukan, spesifikasi yang diterbitkan, laporan ujian dan waranti. Hasil juga bergantung pada warna bulu, warna kulit dan konsistensi penggunaan."),
@@ -1415,13 +1435,13 @@ page(path="/markets/malaysia/urmine-review/", crumb="URMINE bagus tak?", parent=
 <li><strong>Jenama masih baharu:</strong> ulasan atau perbandingan pihak ketiga masih sedikit berbanding jenama antarabangsa seperti Philips, Braun atau Ulike.</li>
 <li><strong>Belum ada saluran jualan rasmi di Malaysia:</strong> saluran rasmi kini di Vietnam (urmine.shop, Shopee Mall URMINE.VN, TikTok Shop URMINE VN STORE). Harga dalam ringgit, penjual di Malaysia dan waranti di Malaysia belum disahkan.</li>
 <li><strong>Harga ialah harga promosi:</strong> 4,200,000 ₫ / 2,550,000 ₫ / 1,550,000 ₫ ialah harga promosi di Vietnam pada 18/10/2026 dan boleh berubah.</li>
-<li><strong>Bukan semua model boleh digunakan pada muka:</strong> Ice Cooling untuk badan sahaja, bukan untuk muka dan bikini.</li>
+<li><strong>Model paling murah mempunyai tenaga lebih rendah:</strong> Ice Cooling 19.8J, penyejukan logam (tiada nilam), aplikasi hanya pada versi Pro; namun boleh digunakan pada seluruh badan, termasuk muka, ketiak dan bikini.</li>
 <li><strong>Had umum IPL:</strong> tidak sesuai untuk kulit sangat gelap; bulu perang muda, merah, kelabu atau putih kurang bertindak balas; dan bulu tidak hilang kekal dalam satu sesi. Penggunaan perlu konsisten, kemudian diteruskan untuk penyelenggaraan.</li>
 </ul>"""),
            '<div class="table-scroll"><table><thead><tr><th>Model</th><th>Harga di Vietnam</th><th>Spesifikasi utama</th><th>Sesuai untuk</th></tr></thead><tbody>'
            '<tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> (DT015 Pro)</td><td class="num">4,200,000 ₫</td><td>27J, 100W, lampu berkembar + PHR 4 denyut, nilam 2°C, 560–1200 nm, Auto Glide 0.15 saat/kilatan, aplikasi CTONE</td><td>Ketiak, bikini, bulu kasar, mereka yang sensitif pada panas</td></tr>'
            '<tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2,550,000 ₫</td><td>22J, 78W, IPL lampu berkembar, nilam 4–15°C, aplikasi CTONE</td><td>Badan, bikini dan muka dengan bajet sederhana</td></tr>'
-           '<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>19.8J, 35W, IPL lampu tunggal, penyejukan logam 5–15°C, 999,900 kilatan</td><td>Pengguna baharu, tangan, kaki dan badan sahaja</td></tr>'
+           '<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>19.8J, 35W, IPL lampu tunggal, penyejukan logam 5–15°C, 999,900 kilatan</td><td>Pengguna baharu, bajet paling rendah</td></tr>'
            '</tbody></table></div><p>Sumber: urmine.shop, 18/10/2026. Semua model mempunyai waranti 24 bulan.</p>',
            sec("Siapa patut beli, dan siapa tidak", """<ul>
 <li><strong>Patut dipertimbangkan</strong> jika anda mahu menghilangkan bulu ketiak, bikini, tangan dan kaki di rumah, boleh menggunakannya secara konsisten 3–4 kali seminggu dalam 4 minggu pertama, dan mahukan permukaan yang sangat sejuk.</li>
@@ -1435,7 +1455,7 @@ page(path="/markets/malaysia/urmine-review/", crumb="URMINE bagus tak?", parent=
           ("Di mana boleh beli URMINE? Ada dijual di Malaysia?", "Saluran jualan rasmi kini di Vietnam: urmine.shop, Shopee Mall URMINE.VN dan TikTok Shop URMINE VN STORE. Pengedar dan harga dalam ringgit di Malaysia belum disahkan."),
           ("Adakah peranti URMINE selamat?", "Model DT015 Pro (Trinity i15 Pro) mempunyai laporan ujian keselamatan elektrik dan cahaya IEC 60601-1 / IEC 62471 (DE25040077 / DE25040080) dan ujian biokeserasian ISO 10993. Ini bukti keselamatan produk, bukan pengesahan hasil perubatan. Anda masih perlu mengelakkan mata, tatu, tahi lalat dan kulit yang merengsa."),
           ("Berapa lama guna URMINE untuk nampak hasil?", "Guna 3–4 kali seminggu dalam 4 minggu pertama supaya bulu menjadi lebih nipis dan halus, kemudian teruskan untuk penyelenggaraan. Hasil bergantung pada warna bulu, warna kulit dan konsistensi penggunaan."),
-          ("Model URMINE mana yang patut dipilih?", "Ketiak, bikini, bulu kasar: Trinity i15 Pro (4,200,000 ₫ di Vietnam). Mahu guna pada muka juga dengan bajet sederhana: Nova P5 (2,550,000 ₫). Tangan dan kaki sahaja, pengguna baharu: Ice Cooling (1,550,000 ₫, bukan untuk muka dan bikini).")])
+          ("Model URMINE mana yang patut dipilih?", "Ketiak, bikini, bulu kasar: Trinity i15 Pro (4,200,000 ₫ di Vietnam). Mahu guna pada muka juga dengan bajet sederhana: Nova P5 (2,550,000 ₫). Pengguna baharu, bajet paling rendah: Ice Cooling (1,550,000 ₫, 19.8J, boleh digunakan pada seluruh badan termasuk muka dan bikini).")])
 
 page(path="/markets/malaysia/ipl-underarm-guide/", crumb="Buang bulu ketiak dengan IPL di rumah", parent=("/markets/malaysia/", "Malaysia"), eyebrow="Panduan ikut kawasan", lang="ms", schema="Article",
      title="Buang bulu ketiak dengan peranti IPL di rumah: cara guna, jadual dan pilihan peranti",
@@ -1466,7 +1486,7 @@ page(path="/markets/malaysia/ipl-underarm-guide/", crumb="Buang bulu ketiak deng
            sec("Pilih peranti URMINE untuk ketiak", """<div class="table-scroll"><table><thead><tr><th>Model</th><th>Harga di Vietnam</th><th>Ciri berkaitan ketiak</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4,200,000 ₫</td><td>27J lampu berkembar + PHR 4 denyut untuk bulu kasar, nilam 16.6 cm² sejuk 2°C sehingga 60 minit, Auto Glide 0.15 saat/denyar, aplikasi CTONE</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2,550,000 ₫</td><td>22J IPL lampu berkembar, nilam 4–15°C, boleh digunakan untuk badan, bikini dan muka, aplikasi CTONE</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>19.8J, penyejukan logam 5–15°C, pengeluar menyatakan untuk badan sahaja (bukan muka dan bikini), tiada permukaan nilam. Baca <a href="/manuals/">manual</a> sebelum digunakan pada ketiak</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>19.8J, penyejukan logam 5–15°C, boleh digunakan pada seluruh badan, termasuk muka, ketiak dan bikini, tiada permukaan nilam. Baca <a href="/manuals/">manual</a> sebelum digunakan pada ketiak</td></tr>
 </tbody></table></div>
 <p>Harga dan spesifikasi daripada <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) ialah harga promosi di Vietnam. Belum ada harga dalam ringgit atau pengedar rasmi di Malaysia yang disahkan. Semua model mempunyai waranti 24 bulan apabila dibeli melalui saluran rasmi.</p>"""),
            sec("Ketiak sahaja: beli peranti atau pergi ke klinik?", '<p>Jika anda hanya mahu membuang bulu ketiak, pakej IPL ketiak di klinik mungkin lebih menjimatkan daripada membeli peranti. Bandingkan harga pakej di kawasan anda dahulu. Peranti di rumah lebih berbaloi apabila anda juga merawat kawasan lain seperti bikini, lengan, kaki atau muka dan mahu melakukan penyelenggaraan sendiri. Lihat juga: <a href="/markets/malaysia/ipl-budget-guide-2026/">Pilih peranti IPL ikut bajet 2026</a> · <a href="/markets/malaysia/urmine-review/">Peranti IPL URMINE bagus tak?</a> · <a href="/markets/malaysia/ipl-face-guide/">Buang bulu muka dengan IPL</a> · Bahasa Thai: <a href="/markets/thailand/ipl-underarm-guide/">กำจัดขนรักแร้ด้วย IPL ที่บ้าน</a> · Bahasa Indonesia: <a href="/markets/indonesia/ipl-underarm-guide/">Menghilangkan bulu ketiak dengan IPL</a> · Bahasa Vietnam: <a href="/guides/triet-long-nach-ipl-tai-nha/">Triệt lông nách IPL tại nhà</a></p>'),
@@ -1514,7 +1534,7 @@ page(path="/markets/malaysia/ipl-face-guide/", crumb="Buang bulu muka dan misai 
            sec("Model URMINE mana yang boleh digunakan pada muka", """<div class="table-scroll"><table><thead><tr><th>Model</th><th>Harga di Vietnam</th><th>Untuk muka</th><th>Ciri berkaitan</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4,200,000 ₫</td><td>Boleh (mod muka)</td><td>Tahap tenaga 1–5, nilam 16.6 cm² sejuk 2°C sehingga 60 minit, aplikasi CTONE membantu menjejak jadual</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2,550,000 ₫</td><td>Boleh</td><td>22J IPL lampu berkembar, nilam 4–15°C, aplikasi CTONE</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td><strong>Tidak boleh</strong></td><td>Pengeluar menyatakan untuk badan sahaja (bukan muka dan bikini)</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td><strong>Boleh</strong></td><td>Seluruh badan, termasuk muka, ketiak dan bikini; 19.8J, penyejukan logam 5–15°C (tiada nilam)</td></tr>
 </tbody></table></div>
 <p>Harga dan spesifikasi daripada <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) ialah harga promosi di Vietnam. Belum ada harga dalam ringgit atau pengedar rasmi di Malaysia yang disahkan. Semua model mempunyai waranti 24 bulan apabila dibeli melalui saluran rasmi. Baca <a href="/manuals/">manual</a> sebelum penggunaan pertama.</p>
 <p>Lihat juga: <a href="/markets/malaysia/ipl-underarm-guide/">Buang bulu ketiak dengan IPL di rumah</a> · <a href="/markets/malaysia/ipl-budget-guide-2026/">Pilih peranti IPL ikut bajet 2026</a> · <a href="/markets/malaysia/urmine-review/">Peranti IPL URMINE bagus tak?</a> · <a href="/markets/malaysia/ipl-sensitive-skin-guide/">IPL untuk kulit sensitif</a> · Bahasa Thai: <a href="/markets/thailand/ipl-face-guide/">กำจัดขนหน้าด้วย IPL ที่บ้าน</a> · Bahasa Indonesia: <a href="/markets/indonesia/ipl-face-guide/">Menghilangkan bulu wajah dengan IPL</a> · Bahasa Vietnam: <a href="/guides/triet-long-mat-ria-mep-ipl-tai-nha/">Triệt lông mặt và ria mép bằng IPL</a></p>"""),
@@ -1523,7 +1543,7 @@ page(path="/markets/malaysia/ipl-face-guide/", crumb="Buang bulu muka dan misai 
           ("Boleh guna IPL dekat mata atau pada kening?", "Tidak boleh. Jangan sinar IPL pada mata, sekitar mata, kelopak mata dan kening. Rawat hanya kawasan di bawah tulang pipi, misai, dagu, garis rahang dan jambang."),
           ("Bulu roma pada muka boleh dibuang dengan IPL?", "Bulu roma yang halus dan berwarna cerah mempunyai sedikit melanin, jadi biasanya kurang bertindak balas terhadap IPL. IPL lebih berkesan pada bulu gelap seperti misai hitam atau bulu dagu."),
           ("Adakah IPL pada muka membuat bulu tumbuh lebih lebat?", "IPL melemahkan akar bulu, jadi bulu yang tumbuh semula menjadi lebih jarang dan halus dari semasa ke semasa. Jika bulu muka tumbuh banyak atau bertambah dengan cepat secara luar biasa, jumpa doktor kerana mungkin berkaitan hormon."),
-          ("Model URMINE mana yang boleh digunakan pada muka?", "URMINE Trinity i15 Pro (4,200,000 ₫ di Vietnam, ada mod muka, nilam 2°C) dan URMINE Nova P5 (2,550,000 ₫, nilam 4–15°C) boleh digunakan pada muka. URMINE Ice Cooling (1,550,000 ₫) untuk badan sahaja, bukan untuk muka dan bikini.")])
+          ("Model URMINE mana yang boleh digunakan pada muka?", "URMINE Trinity i15 Pro (4,200,000 ₫ di Vietnam, ada mod muka, nilam 2°C) dan URMINE Nova P5 (2,550,000 ₫, nilam 4–15°C) boleh digunakan pada muka. URMINE Ice Cooling (1,550,000 ₫, 19.8J) juga boleh digunakan pada muka. Bagi semua model, jangan sinar sekitar mata, kening dan bibir.")])
 
 page(path="/markets/malaysia/ipl-sensitive-skin-guide/", crumb="IPL untuk kulit sensitif", parent=("/markets/malaysia/", "Malaysia"), eyebrow="Panduan ikut jenis kulit", lang="ms", schema="Article",
      title="Kulit sensitif boleh guna peranti IPL di rumah? Ujian tampalan, tahap tenaga dan penjagaan kulit",
@@ -1562,7 +1582,7 @@ page(path="/markets/malaysia/ipl-sensitive-skin-guide/", crumb="IPL untuk kulit 
            sec("Pilih peranti URMINE untuk kulit sensitif", """<div class="table-scroll"><table><thead><tr><th>Model</th><th>Harga di Vietnam</th><th>Penyejukan dan perkara berkaitan</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4,200,000 ₫</td><td>Nilam 16.6 cm², sejuk 2°C sehingga 60 minit, tahap tenaga 1–5, mod muka, badan dan bikini, aplikasi CTONE untuk merekod tahap yang digunakan</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2,550,000 ₫</td><td>Nilam 4–15°C, untuk badan, bikini dan muka, aplikasi CTONE</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>Penyejukan logam 5–15°C, <strong>untuk badan sahaja</strong>, bukan untuk muka dan bikini</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1,550,000 ₫</td><td>Penyejukan logam 5–15°C (tiada nilam); boleh digunakan pada seluruh badan, termasuk muka, ketiak dan bikini</td></tr>
 </tbody></table></div>
 <p>Harga dan spesifikasi daripada <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) ialah harga promosi di Vietnam. Harga dalam ringgit dan penjual rasmi di Malaysia belum disahkan. Sistem penyejukan membantu kulit lebih selesa, tetapi tidak menggantikan ujian tampalan dan permulaan pada tahap rendah. Semua model mempunyai waranti 24 bulan apabila dibeli daripada saluran rasmi. Baca <a href="/manuals/">manual</a> sebelum penggunaan pertama.</p>
 <p>Lihat juga: <a href="/markets/malaysia/ipl-face-guide/">Buang bulu muka dan misai dengan IPL di rumah</a> · <a href="/markets/malaysia/ipl-underarm-guide/">Buang bulu ketiak dengan IPL di rumah</a> · <a href="/markets/malaysia/ipl-budget-guide-2026/">Pilih peranti IPL ikut bajet 2026</a> · <a href="/markets/malaysia/urmine-review/">Peranti IPL URMINE bagus tak?</a> · Bahasa Thai: <a href="/markets/thailand/ipl-sensitive-skin-guide/">กำจัดขน IPL สำหรับผิวแพ้ง่าย</a> · Bahasa Indonesia: <a href="/markets/indonesia/ipl-sensitive-skin-guide/">IPL untuk kulit sensitif</a> · Bahasa Vietnam: <a href="/guides/triet-long-da-nhay-cam-ipl-tai-nha/">Triệt lông IPL cho da nhạy cảm</a></p>"""),
@@ -1571,7 +1591,7 @@ page(path="/markets/malaysia/ipl-sensitive-skin-guide/", crumb="IPL untuk kulit 
           ("Kulit merah selepas IPL, bahaya tak?", "Kulit sedikit merah, hangat dan hilang dalam beberapa jam adalah biasa. Jika merah dan pedih lebih daripada 24–48 jam, melepuh atau warna kulit berubah, berhenti dan jumpa pakar dermatologi."),
           ("Ada ekzema atau psoriasis, boleh guna IPL?", "Jangan guna pada kulit yang sedang mengalami ekzema, psoriasis atau keradangan. Rujuk pakar dermatologi dahulu dan guna hanya apabila kulit sudah kembali normal."),
           ("Produk penjagaan kulit apa yang perlu dielakkan selepas IPL?", "Elakkan produk beralkohol, berpewangi, AHA, BHA atau retinol selama 12–24 jam. Jangan scrub atau masuk sauna, elakkan matahari 48 jam dan sapukan pelindung matahari SPF 30 ke atas."),
-          ("Model URMINE mana yang sesuai untuk kulit sensitif?", "URMINE Trinity i15 Pro (4,200,000 ₫ di Vietnam) mempunyai nilam 16.6 cm² sejuk 2°C sehingga 60 minit dan 5 tahap tenaga supaya boleh bermula rendah. URMINE Nova P5 (2,550,000 ₫) mempunyai nilam 4–15°C dan harga lebih rendah. URMINE Ice Cooling untuk badan sahaja.")])
+          ("Model URMINE mana yang sesuai untuk kulit sensitif?", "URMINE Trinity i15 Pro (4,200,000 ₫ di Vietnam) mempunyai nilam 16.6 cm² sejuk 2°C sehingga 60 minit dan 5 tahap tenaga supaya boleh bermula rendah. URMINE Nova P5 (2,550,000 ₫) mempunyai nilam 4–15°C dan harga lebih rendah. URMINE Ice Cooling menggunakan penyejukan logam 5–15°C tanpa nilam.")])
 
 page(path="/markets/indonesia/", crumb="Indonesia", parent=("/markets/", "Thị trường"), eyebrow="Indonesia", lang="id",
      title="Alat IPL rumahan URMINE: Trinity i15 Pro, spesifikasi, cara pakai, garansi",
@@ -1618,7 +1638,7 @@ page(path="/markets/indonesia/urmine-vs-ulike-braun-philips/", crumb="URMINE vs 
 <p>Informasi lebih lanjut dalam bahasa Vietnam: <a href="/compare/urmine-vs-ulike-air-10/">URMINE vs Ulike Air 10</a>, <a href="/compare/urmine-vs-braun-silk-expert-pro-5/">URMINE vs Braun</a>, <a href="/compare/urmine-vs-philips-lumea/">URMINE vs Philips Lumea</a>. Versi lain: <a href="/markets/thailand/urmine-vs-ulike-braun-philips/">ภาษาไทย</a>, <a href="/markets/malaysia/urmine-vs-ulike-braun-philips/">Bahasa Melayu</a>.</p>"""),
            sec("Model URMINE lainnya", '<div class="table-scroll"><table><thead><tr><th>Model</th><th>Info utama</th><th>Harga di Vietnam</th></tr></thead><tbody>'
                '<tr><td><a href="/products/nova-p5/">URMINE Nova P5</a></td><td>22J, 78W, IPL lampu ganda, safir 4–15°C, untuk tubuh, bikini, dan wajah, aplikasi CTONE</td><td class="num">2.550.000 ₫</td></tr>'
-               '<tr><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td>19,8J, 35W, IPL lampu tunggal, pendinginan logam 5–15°C, 999.900 kilatan, hanya untuk tubuh (bukan bikini atau wajah)</td><td class="num">1.550.000 ₫</td></tr>'
+               '<tr><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td>19,8J, 35W, IPL lampu tunggal, pendinginan logam 5–15°C, 999.900 kilatan, bisa dipakai di seluruh tubuh, termasuk wajah, ketiak, dan bikini</td><td class="num">1.550.000 ₫</td></tr>'
                '</tbody></table></div><p>Harga dari urmine.shop (18/10/2026). Saluran penjualan resmi URMINE saat ini berada di Vietnam.</p>'),
            sec("Cara pakai alat URMINE", "<ol><li>Cukur bulu hingga bersih. Jangan waxing atau memakai krim perontok.</li><li>Mulai di level 1–2, tempelkan alat tegak 90° ke kulit dan pakai kacamata pelindung.</li><li>Gunakan 3–4 kali per minggu selama 4 minggu, lalu lanjutkan untuk perawatan.</li><li>Hindari sinar matahari 48 jam setelah pemakaian dan gunakan SPF 30+.</li></ol>")],
      faq=[("Alat IPL rumahan mana yang terbaik?", "Tergantung kebutuhan Anda. URMINE Trinity i15 Pro mencantumkan safir dingin 2°C, 27J, dan mode PHR; Braun Silk-expert Pro 5 memiliki sensor SensoAdapt; Philips Lumea 9000 memiliki 4 kepala dan menerbitkan data tindak lanjut 18 bulan; Ulike Air 10 memiliki mode SHR dan AutoGlide. Artikel ini ditulis oleh URMINE dan tidak memberi peringkat kepada merek lain."),
@@ -1631,7 +1651,7 @@ page(path="/markets/indonesia/ipl-budget-guide-2026/", crumb="Memilih alat IPL s
      title="Alat IPL rumahan 2026: cara memilih sesuai budget dan area tubuh",
      desc="Panduan memilih alat penghilang bulu IPL rumahan 2026 sesuai budget: URMINE Ice Cooling, Nova P5, Trinity i15 Pro serta harga acuan Ulike, Braun, dan Philips dengan sumber dan tanggal. Harga dalam rupiah belum dikonfirmasi.",
      h1="Memilih alat penghilang bulu IPL rumahan sesuai budget (2026)",
-     answer="Pilih dulu berdasarkan area tubuh, lalu budget: jika hanya untuk lengan, kaki, dan tubuh, pilihan termurah adalah URMINE Ice Cooling (1.550.000 ₫ di Vietnam, hanya untuk tubuh). Jika ingin dipakai juga di wajah dan area bikini dengan budget menengah, pilih URMINE Nova P5 (2.550.000 ₫, 22J, safir 4–15°C). Jika ingin permukaan yang sangat dingin untuk ketiak, bikini, dan bulu kasar, pilih URMINE Trinity i15 Pro (4.200.000 ₫, 27J, safir 2°C, PHR, garansi 24 bulan). Merek internasional seperti Ulike Air 10, Braun Silk-expert Pro 5, dan Philips Lumea 9000 memiliki harga acuan yang lebih tinggi. Semua harga adalah harga di Vietnam atau Inggris; harga dalam rupiah di Indonesia belum dikonfirmasi.",
+     answer="Pilih dulu berdasarkan area tubuh, lalu budget: pilihan termurah adalah URMINE Ice Cooling (1.550.000 ₫ di Vietnam, 19,8J, pendinginan logam; bisa dipakai di seluruh tubuh, termasuk wajah, ketiak, dan bikini). Jika ingin energi lebih tinggi dan permukaan safir dengan budget menengah, pilih URMINE Nova P5 (2.550.000 ₫, 22J, safir 4–15°C). Jika ingin permukaan yang sangat dingin untuk ketiak, bikini, dan bulu kasar, pilih URMINE Trinity i15 Pro (4.200.000 ₫, 27J, safir 2°C, PHR, garansi 24 bulan). Merek internasional seperti Ulike Air 10, Braun Silk-expert Pro 5, dan Philips Lumea 9000 memiliki harga acuan yang lebih tinggi. Semua harga adalah harga di Vietnam atau Inggris; harga dalam rupiah di Indonesia belum dikonfirmasi.",
      body=[sec("Tentang artikel ini", "<p>Artikel ini ditulis oleh URMINE, sehingga alat URMINE dijelaskan lebih rinci. Kami tidak memberi skor atau peringkat kepada merek lain. Data dan harga URMINE diambil dari <a href=\"https://urmine.shop\">urmine.shop</a> (18/10/2026) dalam dong Vietnam (₫), karena saluran penjualan resmi URMINE saat ini berada di Vietnam. Kami belum mengonfirmasi harga dalam rupiah maupun penjual di Indonesia, sehingga harga tidak dikonversi ke rupiah. Harga merek lain diambil dari produsen atau peritel pada tanggal yang dicantumkan. Silakan cek harga dan garansi ke penjual sebelum membeli.</p>"),
            sec("Langkah pertama: pilih berdasarkan area tubuh", """<ul>
 <li><strong>Hanya lengan, kaki, dan tubuh:</strong> alat dasar untuk tubuh sudah cukup.</li>
@@ -1639,7 +1659,7 @@ page(path="/markets/indonesia/ipl-budget-guide-2026/", crumb="Memilih alat IPL s
 <li><strong>Ketiak, bikini, bulu kasar, atau takut rasa panas:</strong> perhatikan suhu permukaan yang dicantumkan produsen dan mode untuk bulu kasar.</li>
 </ul>"""),
            sec("Alat URMINE menurut tingkat harga", '<div class="table-scroll"><table><thead><tr><th>Tingkat</th><th>Model</th><th>Info utama</th><th>Harga di Vietnam</th></tr></thead><tbody>'
-               '<tr><td>Dasar</td><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td>19,8J, 35W, IPL lampu tunggal, pendinginan logam 5–15°C, 999.900 kilatan, hanya untuk tubuh (bukan wajah atau bikini)</td><td class="num">1.550.000 ₫</td></tr>'
+               '<tr><td>Dasar</td><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td>19,8J, 35W, IPL lampu tunggal, pendinginan logam 5–15°C, 999.900 kilatan, bisa dipakai di seluruh tubuh, termasuk wajah, ketiak, dan bikini</td><td class="num">1.550.000 ₫</td></tr>'
                '<tr><td>Menengah</td><td><a href="/products/nova-p5/">URMINE Nova P5</a></td><td>22J, 78W, IPL lampu ganda, safir 4–15°C, untuk tubuh, bikini, dan wajah, aplikasi CTONE</td><td class="num">2.550.000 ₫</td></tr>'
                '<tr><td>Tinggi</td><td><a href="/products/trinity-i15-pro/">URMINE Trinity i15 Pro</a></td><td>27J, 100W, lampu ganda + PHR 4 pulsa, safir 16,6 cm² 2°C hingga 60 menit, 560–1200 nm, Auto Glide seluruh tubuh sekitar 10 menit, aplikasi CTONE, garansi 24 bulan, uang kembali jika tidak ada hasil setelah 30 hari pemakaian yang benar</td><td class="num">4.200.000 ₫</td></tr>'
                '</tbody></table></div><p>Harga dari urmine.shop (18/10/2026). Semua model bergaransi 24 bulan.</p>'),
@@ -1657,7 +1677,7 @@ page(path="/markets/indonesia/ipl-budget-guide-2026/", crumb="Memilih alat IPL s
 </ol>"""),
            sec("Perhatian", "<ul><li>IPL paling efektif bila bulu lebih gelap daripada kulit. Bulu pirang muda, merah, abu-abu, atau putih kurang merespons, dan IPL tidak cocok untuk kulit sangat gelap.</li><li>Jangan gunakan di dekat mata atau alis, atau pada tato, tanda lahir gelap, tahi lalat gelap, luka, atau kulit yang iritasi.</li><li>Hindari sinar matahari 48 jam setelah pemakaian dan gunakan SPF 30+.</li></ul>"),
            sec("Cara pakai alat URMINE", "<ol><li>Cukur bulu hingga bersih. Jangan waxing atau memakai krim perontok.</li><li>Mulai di level 1–2, tempelkan alat tegak 90° ke kulit dan pakai kacamata pelindung.</li><li>Gunakan 3–4 kali per minggu selama 4 minggu, lalu lanjutkan untuk perawatan.</li></ol>")],
-     faq=[("Alat IPL budget rendah mana yang sebaiknya dipilih?", "Jika hanya untuk lengan, kaki, dan tubuh, URMINE Ice Cooling (1.550.000 ₫ di Vietnam) bisa dipakai di tubuh tetapi tidak di wajah dan bikini. Jika ingin dipakai juga di wajah dan bikini, pilih URMINE Nova P5 (2.550.000 ₫, 22J, safir 4–15°C)."),
+     faq=[("Alat IPL budget rendah mana yang sebaiknya dipilih?", "Budget paling rendah: URMINE Ice Cooling (1.550.000 ₫ di Vietnam, 19,8J, pendinginan logam 5–15°C), bisa dipakai di seluruh tubuh, termasuk wajah, ketiak, dan bikini. Jika ingin energi lebih tinggi dan permukaan safir, pilih URMINE Nova P5 (2.550.000 ₫, 22J, safir 4–15°C)."),
           ("Apa yang perlu dimiliki alat IPL untuk ketiak dan bikini?", "Mode untuk bikini dan sistem pendinginan dengan suhu yang dicantumkan jelas. URMINE Trinity i15 Pro mencantumkan safir dingin 2°C hingga 60 menit dan mode PHR 4 pulsa untuk bulu kasar."),
           ("Berapa harga URMINE di Indonesia?", "Belum dikonfirmasi. Saluran penjualan resmi URMINE saat ini berada di Vietnam. Harga di urmine.shop (18/10/2026): Trinity i15 Pro 4.200.000 ₫, Nova P5 2.550.000 ₫, Ice Cooling 1.550.000 ₫."),
           ("Apakah alat yang lebih mahal selalu lebih efektif?", "Tidak selalu. Perbedaannya biasanya pada area yang bisa dipakai, sistem pendinginan, spesifikasi yang diterbitkan, laporan uji, dan garansi. Hasil juga bergantung pada warna bulu, warna kulit, dan konsistensi pemakaian."),
@@ -1680,13 +1700,13 @@ page(path="/markets/indonesia/urmine-review/", crumb="URMINE bagus tidak?", pare
 <li><strong>Merek masih baru:</strong> ulasan atau perbandingan pihak ketiga masih sedikit dibandingkan merek internasional seperti Philips, Braun, atau Ulike.</li>
 <li><strong>Belum ada saluran penjualan resmi di Indonesia:</strong> saluran resmi saat ini berada di Vietnam (urmine.shop, Shopee Mall URMINE.VN, TikTok Shop URMINE VN STORE). Harga dalam rupiah, penjual di Indonesia, dan garansi di Indonesia belum dikonfirmasi.</li>
 <li><strong>Harga adalah harga promo:</strong> 4.200.000 ₫ / 2.550.000 ₫ / 1.550.000 ₫ adalah harga promo di Vietnam pada 18/10/2026 dan dapat berubah.</li>
-<li><strong>Tidak semua model boleh dipakai di wajah:</strong> Ice Cooling hanya untuk tubuh, bukan untuk wajah dan area bikini.</li>
+<li><strong>Model termurah memiliki energi lebih rendah:</strong> Ice Cooling 19,8J, pendinginan logam (tanpa safir), aplikasi hanya pada versi Pro; tetap bisa dipakai di seluruh tubuh, termasuk wajah, ketiak, dan bikini.</li>
 <li><strong>Keterbatasan umum IPL:</strong> tidak cocok untuk kulit sangat gelap; bulu pirang muda, merah, abu-abu, atau putih kurang merespons; dan bulu tidak hilang permanen dalam satu sesi. Pemakaian harus rutin, lalu dilanjutkan untuk perawatan.</li>
 </ul>"""),
            '<div class="table-scroll"><table><thead><tr><th>Model</th><th>Harga di Vietnam</th><th>Spesifikasi utama</th><th>Cocok untuk</th></tr></thead><tbody>'
            '<tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> (DT015 Pro)</td><td class="num">4.200.000 ₫</td><td>27J, 100W, lampu ganda + PHR 4 pulsa, safir 2°C, 560–1200 nm, Auto Glide 0,15 detik/kilatan, aplikasi CTONE</td><td>Ketiak, bikini, bulu kasar, orang yang sensitif terhadap panas</td></tr>'
            '<tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2.550.000 ₫</td><td>22J, 78W, IPL lampu ganda, safir 4–15°C, aplikasi CTONE</td><td>Tubuh, bikini, dan wajah dengan budget menengah</td></tr>'
-           '<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>19,8J, 35W, IPL lampu tunggal, pendinginan logam 5–15°C, 999.900 kilatan</td><td>Pengguna baru, lengan, kaki, dan tubuh saja</td></tr>'
+           '<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>19,8J, 35W, IPL lampu tunggal, pendinginan logam 5–15°C, 999.900 kilatan</td><td>Pengguna baru, budget paling rendah</td></tr>'
            '</tbody></table></div><p>Sumber: urmine.shop, 18/10/2026. Semua model bergaransi 24 bulan.</p>',
            sec("Siapa yang cocok membeli, dan siapa yang tidak", """<ul>
 <li><strong>Layak dipertimbangkan</strong> jika Anda ingin menghilangkan bulu ketiak, bikini, lengan, dan kaki di rumah, bisa memakainya secara rutin 3–4 kali per minggu selama 4 minggu pertama, dan menginginkan permukaan yang sangat dingin.</li>
@@ -1700,7 +1720,7 @@ page(path="/markets/indonesia/urmine-review/", crumb="URMINE bagus tidak?", pare
           ("Di mana bisa membeli URMINE? Apakah dijual di Indonesia?", "Saluran penjualan resmi saat ini berada di Vietnam: urmine.shop, Shopee Mall URMINE.VN, dan TikTok Shop URMINE VN STORE. Distributor dan harga dalam rupiah di Indonesia belum dikonfirmasi."),
           ("Apakah alat URMINE aman?", "Model DT015 Pro (Trinity i15 Pro) memiliki laporan uji keamanan listrik dan cahaya IEC 60601-1 / IEC 62471 (DE25040077 / DE25040080) serta uji biokompatibilitas ISO 10993. Ini adalah bukti keamanan produk, bukan pengesahan hasil medis. Anda tetap perlu menghindari mata, tato, tahi lalat, dan kulit yang iritasi."),
           ("Berapa lama memakai URMINE sampai terlihat hasilnya?", "Gunakan 3–4 kali per minggu selama 4 minggu pertama agar bulu menjadi lebih tipis dan halus, lalu lanjutkan untuk perawatan. Hasil tergantung pada warna bulu, warna kulit, dan konsistensi pemakaian."),
-          ("Model URMINE mana yang sebaiknya dipilih?", "Ketiak, bikini, bulu kasar: Trinity i15 Pro (4.200.000 ₫ di Vietnam). Ingin dipakai juga di wajah dengan budget menengah: Nova P5 (2.550.000 ₫). Lengan dan kaki saja, pengguna baru: Ice Cooling (1.550.000 ₫, bukan untuk wajah dan bikini).")])
+          ("Model URMINE mana yang sebaiknya dipilih?", "Ketiak, bikini, bulu kasar: Trinity i15 Pro (4.200.000 ₫ di Vietnam). Ingin dipakai juga di wajah dengan budget menengah: Nova P5 (2.550.000 ₫). Pengguna baru, budget paling rendah: Ice Cooling (1.550.000 ₫, 19,8J, bisa dipakai di seluruh tubuh termasuk wajah dan bikini).")])
 
 page(path="/markets/indonesia/ipl-underarm-guide/", crumb="Menghilangkan bulu ketiak dengan IPL di rumah", parent=("/markets/indonesia/", "Indonesia"), eyebrow="Panduan per area", lang="id", schema="Article",
      title="Cara menghilangkan bulu ketiak dengan alat IPL di rumah: langkah, jadwal, dan pilihan alat",
@@ -1731,7 +1751,7 @@ page(path="/markets/indonesia/ipl-underarm-guide/", crumb="Menghilangkan bulu ke
            sec("Memilih alat URMINE untuk ketiak", """<div class="table-scroll"><table><thead><tr><th>Model</th><th>Harga di Vietnam</th><th>Fitur terkait ketiak</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4.200.000 ₫</td><td>27J lampu ganda + PHR 4 pulsa untuk bulu kasar, safir 16,6 cm² dingin 2°C hingga 60 menit, Auto Glide 0,15 detik/kilatan, aplikasi CTONE</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2.550.000 ₫</td><td>22J IPL lampu ganda, safir 4–15°C, bisa dipakai untuk tubuh, bikini, dan wajah, aplikasi CTONE</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>19,8J, pendinginan logam 5–15°C, menurut produsen hanya untuk tubuh (bukan wajah dan bikini), tanpa permukaan safir. Baca <a href="/manuals/">manual</a> sebelum dipakai di ketiak</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>19,8J, pendinginan logam 5–15°C, bisa dipakai di seluruh tubuh, termasuk wajah, ketiak, dan bikini, tanpa permukaan safir. Baca <a href="/manuals/">manual</a> sebelum dipakai di ketiak</td></tr>
 </tbody></table></div>
 <p>Harga dan spesifikasi dari <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) adalah harga promo di Vietnam. Harga dalam rupiah dan distributor resmi di Indonesia belum dikonfirmasi. Semua model bergaransi 24 bulan jika dibeli melalui saluran resmi.</p>"""),
            sec("Hanya ketiak: beli alat atau ke klinik?", '<p>Jika Anda hanya ingin menghilangkan bulu ketiak, paket IPL ketiak di klinik bisa jadi lebih hemat daripada membeli alat. Bandingkan dulu harga paket di daerah Anda. Alat di rumah lebih menguntungkan jika Anda juga merawat area lain seperti bikini, lengan, kaki, atau wajah dan ingin melakukan perawatan lanjutan sendiri. Lihat juga: <a href="/markets/indonesia/ipl-budget-guide-2026/">Memilih alat IPL sesuai budget 2026</a> · <a href="/markets/indonesia/urmine-review/">Alat IPL URMINE bagus tidak?</a> · <a href="/markets/indonesia/ipl-face-guide/">Menghilangkan bulu wajah dengan IPL</a> · Bahasa Melayu: <a href="/markets/malaysia/ipl-underarm-guide/">Buang bulu ketiak dengan IPL</a> · Bahasa Thai: <a href="/markets/thailand/ipl-underarm-guide/">กำจัดขนรักแร้ด้วย IPL ที่บ้าน</a> · Bahasa Vietnam: <a href="/guides/triet-long-nach-ipl-tai-nha/">Triệt lông nách IPL tại nhà</a></p>'),
@@ -1779,7 +1799,7 @@ page(path="/markets/indonesia/ipl-face-guide/", crumb="Menghilangkan bulu wajah 
            sec("Model URMINE mana yang bisa dipakai di wajah", """<div class="table-scroll"><table><thead><tr><th>Model</th><th>Harga di Vietnam</th><th>Untuk wajah</th><th>Fitur terkait</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4.200.000 ₫</td><td>Boleh (mode wajah)</td><td>Level energi 1–5, safir 16,6 cm² dingin 2°C hingga 60 menit, aplikasi CTONE membantu mencatat jadwal</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2.550.000 ₫</td><td>Boleh</td><td>22J IPL lampu ganda, safir 4–15°C, aplikasi CTONE</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td><strong>Tidak boleh</strong></td><td>Menurut produsen hanya untuk tubuh (bukan wajah dan bikini)</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td><strong>Boleh</strong></td><td>Seluruh tubuh, termasuk wajah, ketiak, dan bikini; 19,8J, pendinginan logam 5–15°C (tanpa safir)</td></tr>
 </tbody></table></div>
 <p>Harga dan spesifikasi dari <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) adalah harga promo di Vietnam. Harga dalam rupiah dan distributor resmi di Indonesia belum dikonfirmasi. Semua model bergaransi 24 bulan jika dibeli melalui saluran resmi. Baca <a href="/manuals/">manual</a> sebelum pemakaian pertama.</p>
 <p>Lihat juga: <a href="/markets/indonesia/ipl-underarm-guide/">Menghilangkan bulu ketiak dengan IPL di rumah</a> · <a href="/markets/indonesia/ipl-budget-guide-2026/">Memilih alat IPL sesuai budget 2026</a> · <a href="/markets/indonesia/urmine-review/">Alat IPL URMINE bagus tidak?</a> · <a href="/markets/indonesia/ipl-sensitive-skin-guide/">IPL untuk kulit sensitif</a> · Bahasa Melayu: <a href="/markets/malaysia/ipl-face-guide/">Buang bulu muka dengan IPL</a> · Bahasa Thai: <a href="/markets/thailand/ipl-face-guide/">กำจัดขนหน้าด้วย IPL ที่บ้าน</a> · Bahasa Vietnam: <a href="/guides/triet-long-mat-ria-mep-ipl-tai-nha/">Triệt lông mặt và ria mép bằng IPL</a></p>"""),
@@ -1788,7 +1808,7 @@ page(path="/markets/indonesia/ipl-face-guide/", crumb="Menghilangkan bulu wajah 
           ("Bolehkah memakai IPL di dekat mata atau di alis?", "Tidak boleh. Jangan menyinari mata, area sekitar mata, kelopak mata, dan alis dengan IPL. Rawat hanya area di bawah tulang pipi, kumis, dagu, garis rahang, dan cambang."),
           ("Apakah bulu halus di wajah bisa dihilangkan dengan IPL?", "Bulu halus berwarna terang memiliki sedikit melanin, sehingga biasanya kurang merespons IPL. IPL lebih efektif pada bulu gelap seperti kumis hitam atau bulu dagu."),
           ("Apakah IPL di wajah membuat bulu tumbuh lebih lebat?", "IPL melemahkan akar bulu, sehingga bulu yang tumbuh kembali menjadi lebih jarang dan halus seiring waktu. Jika bulu wajah tumbuh banyak atau bertambah cepat secara tidak biasa, periksakan ke dokter karena bisa berkaitan dengan hormon."),
-          ("Model URMINE mana yang bisa dipakai di wajah?", "URMINE Trinity i15 Pro (4.200.000 ₫ di Vietnam, ada mode wajah, safir 2°C) dan URMINE Nova P5 (2.550.000 ₫, safir 4–15°C) bisa dipakai di wajah. URMINE Ice Cooling (1.550.000 ₫) hanya untuk tubuh, bukan untuk wajah dan bikini.")])
+          ("Model URMINE mana yang bisa dipakai di wajah?", "URMINE Trinity i15 Pro (4.200.000 ₫ di Vietnam, ada mode wajah, safir 2°C) dan URMINE Nova P5 (2.550.000 ₫, safir 4–15°C) bisa dipakai di wajah. URMINE Ice Cooling (1.550.000 ₫, 19,8J) juga bisa dipakai di wajah. Untuk semua model, jangan menyinari sekitar mata, alis, dan bibir.")])
 
 page(path="/markets/indonesia/ipl-sensitive-skin-guide/", crumb="IPL untuk kulit sensitif", parent=("/markets/indonesia/", "Indonesia"), eyebrow="Panduan per jenis kulit", lang="id", schema="Article",
      title="Kulit sensitif boleh pakai alat IPL di rumah? Uji tempel, level energi, dan perawatan kulit",
@@ -1827,7 +1847,7 @@ page(path="/markets/indonesia/ipl-sensitive-skin-guide/", crumb="IPL untuk kulit
            sec("Memilih alat URMINE untuk kulit sensitif", """<div class="table-scroll"><table><thead><tr><th>Model</th><th>Harga di Vietnam</th><th>Pendinginan dan fitur terkait</th></tr></thead><tbody>
 <tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></td><td class="num">4.200.000 ₫</td><td>Safir 16,6 cm², dingin 2°C hingga 60 menit, level energi 1–5, mode wajah, tubuh, dan bikini, aplikasi CTONE untuk mencatat level yang dipakai</td></tr>
 <tr><td><a href="/products/nova-p5/">Nova P5</a></td><td class="num">2.550.000 ₫</td><td>Safir 4–15°C, untuk tubuh, bikini, dan wajah, aplikasi CTONE</td></tr>
-<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>Pendinginan logam 5–15°C, <strong>hanya untuk tubuh</strong>, bukan untuk wajah dan bikini</td></tr>
+<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>Pendinginan logam 5–15°C (tanpa safir); bisa dipakai di seluruh tubuh, termasuk wajah, ketiak, dan bikini</td></tr>
 </tbody></table></div>
 <p>Harga dan spesifikasi dari <a href="https://urmine.shop">urmine.shop</a> (18/10/2026) adalah harga promo di Vietnam. Harga dalam rupiah dan distributor resmi di Indonesia belum dikonfirmasi. Sistem pendinginan membantu kulit lebih nyaman, tetapi tidak menggantikan uji tempel dan memulai dari level rendah. Semua model bergaransi 24 bulan jika dibeli melalui saluran resmi. Baca <a href="/manuals/">manual</a> sebelum pemakaian pertama.</p>
 <p>Lihat juga: <a href="/markets/indonesia/ipl-face-guide/">Menghilangkan bulu wajah dan kumis dengan IPL di rumah</a> · <a href="/markets/indonesia/ipl-underarm-guide/">Menghilangkan bulu ketiak dengan IPL di rumah</a> · <a href="/markets/indonesia/ipl-budget-guide-2026/">Memilih alat IPL sesuai budget 2026</a> · <a href="/markets/indonesia/urmine-review/">Alat IPL URMINE bagus tidak?</a> · Bahasa Melayu: <a href="/markets/malaysia/ipl-sensitive-skin-guide/">IPL untuk kulit sensitif</a> · Bahasa Thai: <a href="/markets/thailand/ipl-sensitive-skin-guide/">กำจัดขน IPL สำหรับผิวแพ้ง่าย</a> · Bahasa Vietnam: <a href="/guides/triet-long-da-nhay-cam-ipl-tai-nha/">Triệt lông IPL cho da nhạy cảm</a></p>"""),
@@ -1836,4 +1856,4 @@ page(path="/markets/indonesia/ipl-sensitive-skin-guide/", crumb="IPL untuk kulit
           ("Kulit merah setelah IPL, apakah berbahaya?", "Kulit sedikit merah, hangat, dan hilang dalam beberapa jam adalah hal biasa. Jika merah dan perih lebih dari 24–48 jam, melepuh, atau warna kulit berubah, hentikan pemakaian dan periksakan ke dokter kulit."),
           ("Punya eksim atau psoriasis, boleh pakai IPL?", "Jangan memakai IPL pada kulit yang sedang mengalami eksim, psoriasis, atau peradangan. Konsultasikan ke dokter kulit lebih dulu dan gunakan hanya setelah kulit kembali normal."),
           ("Produk perawatan kulit apa yang harus dihindari setelah IPL?", "Hindari produk beralkohol, berpewangi, AHA, BHA, atau retinol selama 12–24 jam. Jangan scrub atau masuk sauna, hindari sinar matahari 48 jam, dan gunakan tabir surya SPF 30+."),
-          ("Model URMINE mana yang cocok untuk kulit sensitif?", "URMINE Trinity i15 Pro (4.200.000 ₫ di Vietnam) memiliki safir 16,6 cm² dingin 2°C hingga 60 menit dan 5 level energi sehingga bisa mulai dari level rendah. URMINE Nova P5 (2.550.000 ₫) memiliki safir 4–15°C dengan harga lebih rendah. URMINE Ice Cooling hanya untuk tubuh.")])
+          ("Model URMINE mana yang cocok untuk kulit sensitif?", "URMINE Trinity i15 Pro (4.200.000 ₫ di Vietnam) memiliki safir 16,6 cm² dingin 2°C hingga 60 menit dan 5 level energi sehingga bisa mulai dari level rendah. URMINE Nova P5 (2.550.000 ₫) memiliki safir 4–15°C dengan harga lebih rendah. URMINE Ice Cooling memakai pendinginan logam 5–15°C tanpa safir.")])
