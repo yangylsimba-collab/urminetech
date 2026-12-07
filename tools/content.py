@@ -137,6 +137,7 @@ def page(**kw):
 VN_TM = "Giấy chứng nhận đăng ký nhãn hiệu số 628120 (VN 4-0628120)"
 VN_TM_LINE = "URMINE là nhãn hiệu đã đăng ký tại Việt Nam: " + VN_TM + ", nhóm 10 (máy triệt lông, máy massage mặt, thiết bị xoa bóp…), do Cục Sở hữu trí tuệ cấp ngày 21/07/2026, hiệu lực đến 09/05/2035. URMINE đang nộp đơn đăng ký nhãn hiệu tại Hoa Kỳ, Trung Quốc và Thái Lan."
 VN_IMPORTER = "Công ty TNHH Simba Aesthetic Technology"
+VN_ADDRESS = "Lô A15, 6 Đường số 7, Khu dân cư Trần Thái, Nhà Bè, TP. Hồ Chí Minh"
 VN_DEVICE_ROWS = [
     ("Trinity i15 Pro (DT015 Pro) và Nova P5 (CTU05): công bố tiêu chuẩn áp dụng trang thiết bị y tế loại B", "260000409/PCBB-HCM", "Sở Y tế TP. Hồ Chí Minh", "09/02/2026"),
     ("Ice Cooling (CT05, “máy triệt lông cầm tay mini”): công bố tiêu chuẩn áp dụng trang thiết bị y tế loại B", "260000410/PCBB-HCM", "Sở Y tế TP. Hồ Chí Minh", "09/02/2026"),
@@ -157,7 +158,7 @@ page(path="/brand/", crumb="Thương hiệu", eyebrow="Thương hiệu",
              ("Website bán hàng", '<a href="https://urmine.shop">urmine.shop</a>'), ("Website thông tin", "urminetech.com"),
              ("Email hỗ trợ", EMAIL),
              ("Nhãn hiệu", "Đã đăng ký tại Việt Nam, GCN số 628120, nhóm 10 (21/07/2026); đang nộp đơn tại Hoa Kỳ, Trung Quốc, Thái Lan"),
-             ("Đơn vị nhập khẩu và công bố tại Việt Nam", VN_IMPORTER), ("Thiết bị y tế", 'Loại B, đã công bố tại Sở Y tế TP.HCM (<a href="/compliance/#viet-nam">số công bố</a>)')]),
+             ("Đơn vị nhập khẩu và công bố tại Việt Nam", VN_IMPORTER), ("Địa chỉ công ty", VN_ADDRESS), ("Thiết bị y tế", 'Loại B, đã công bố tại Sở Y tế TP.HCM (<a href="/compliance/#viet-nam">số công bố</a>)')]),
          sec("URMINE muốn được biết đến vì điều gì", """
 <ul>
 <li><strong>Triệt lông không rát:</strong> mặt sapphire làm lạnh đến 2°C trên dòng Trinity i15 Pro.</li>
@@ -983,7 +984,8 @@ page(path="/contact/", crumb="Liên hệ", eyebrow="Liên hệ",
      answer=f"Câu hỏi về sản phẩm: {EMAIL}. Đơn hàng và bảo hành: liên hệ qua đúng kênh bạn đã mua.",
      body=[kv([("Email hỗ trợ sản phẩm", EMAIL), ("Facebook", f'<a href="{FB}">Urmine Vietnam</a>'), ("Website bán hàng", f'<a href="{SHOP}">urmine.shop</a>'),
                ("Shopee Mall", f'<a href="{SHOPEE}">URMINE.VN</a>'), ("TikTok Shop", f'<a href="{TIKTOK}">URMINE VN STORE</a>'),
-               ("Zalo bảo hành", "Mã QR trên thiệp cảm ơn trong hộp máy")])])
+               ("Zalo bảo hành", "Mã QR trên thiệp cảm ơn trong hộp máy"),
+               ("Công ty tại Việt Nam", VN_IMPORTER), ("Địa chỉ", VN_ADDRESS)])])
 
 page(path="/privacy/", crumb="Quyền riêng tư", eyebrow="Pháp lý",
      title="Chính sách quyền riêng tư | URMINE Tech",
