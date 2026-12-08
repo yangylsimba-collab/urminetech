@@ -33,6 +33,16 @@ def header(market="/markets/vietnam/"):
 </div></header>'''
 
 body_src = open("body.html", encoding="utf-8").read()
+# Rating numbers on the homepage come only from content.RATINGS (placeholders {{R_...}} in body.html)
+_tok = {"R_DATE": C.RATINGS_DATE}
+for _k in ("shop", "trinity", "nova", "ice"):
+    _a, _n = C.rating_total(_k)
+    _tok[f"R_{_k.upper()}_AVG"], _tok[f"R_{_k.upper()}_N"] = C.vnum(_a, 2), C.vnum(_n)
+for _plat, _key in (("Shopee", "SHOPEE"), ("TikTok Shop", "TIKTOK")):
+    _a, _n = C._avg(C.RATINGS["shop"][_plat])
+    _tok[f"R_{_key}_AVG"], _tok[f"R_{_key}_N"] = C.vnum(_a, 2), C.vnum(_n)
+body_src = re.sub(r"\{\{(R_[A-Z_]+)\}\}", lambda m: _tok[m.group(1)], body_src)
+assert "{{" not in body_src
 FOOTER = re.search(r"<footer>.*?</footer>", body_src, re.S).group(0)
 FOOTER = FOOTER.replace('href="https://urmine.shop/san-pham/nova-p5"', 'href="/products/nova-p5/"').replace('href="https://urmine.shop/san-pham/ice-cooling"', 'href="/products/ice-cooling/"')
 HOME_FAQ = re.findall(r"<summary>(.*?)</summary><p>(.*?)</p>", body_src)
