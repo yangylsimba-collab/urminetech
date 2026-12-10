@@ -9,7 +9,7 @@ INSTAGRAM = "https://www.instagram.com/urminevn.store/"
 YOUTUBE = "https://www.youtube.com/@urminevietnam"
 THREADS = "https://www.threads.com/@urminevn.store"
 EMAIL = "jlmcompany2024@gmail.com"
-UPDATED = "2026-12-08"
+UPDATED = "2026-12-10"
 SALLOOT_PR = "https://www.prnewswire.com/news-releases/salloot-trinity-i15-pro-high-end-salon-grade-dual-light-ipl-hair-removal-device-for-at-home-use-302407890.html"
 SALLOOT_TB = "https://www.testberichte.de/p/salloot-tests/trinity-i15-pro-testbericht.html"
 SALLOOT_MP = "https://manuals.plus/asin/B0DL9FLMH1"
@@ -237,7 +237,7 @@ page(path="/products/trinity-i15-pro/", crumb="Trinity i15 Pro", parent=("/produ
 <p>Trong các đánh giá 1–4 sao trên Shopee, nhận xét hay gặp nhất là <strong>sau 3–4 tuần chưa thấy lông giảm rõ</strong>, tiếp theo là <strong>máy ấm lên sau khoảng 5–10 phút dùng liên tục và tự chuyển chế độ</strong>, và một số ý kiến không hài lòng về việc đổi trả. Ví dụ, trích nguyên văn:</p>
 <blockquote><p>“Máy săn 3tr9. Mà kiểu xai 1 tháng rot thấy cung hiệu quả nma chậm. Hy vọng 2-3 tháng sau hiệu quả rõ rệt hơn. Máy xài ko đau rát nhưng tầm 5p -10 là nóng tự nhảy chế độ nên ko hài lòng điểm này lắm”</p><p class="src">Khách mua trên Shopee · 4 sao · 07/11/2026</p></blockquote>
 <blockquote><p>“Mình đã dùng đc hơn 3 tuần theo đúng lịch trình trên app. Tuy nhiên chưa thấy hiệu quả, có thể do lông mình hơi dày. | Máy k hề bị nóng khi dùng.”</p><p class="src">Khách mua trên Shopee · 4 sao · 15/10/2025</p></blockquote>
-<p><a href="/reviews/">Xem thêm đánh giá tốt và chưa tốt của khách mua</a>.</p>"""),
+<p><a href="/reviews/">Xem thêm đánh giá tốt và chưa tốt của khách mua</a> · <a href="/guides/urmine-may-triet-long-co-tot-khong/">Máy triệt lông URMINE có tốt không?</a></p>"""),
          SALLOOT_VI,
          vn_device_line("Trinity i15 Pro (model DT015 Pro)", "260000409/PCBB-HCM"),
          sec("Bảo hành và chương trình 30 ngày", """
@@ -945,44 +945,61 @@ page(path="/guides/may-triet-long-ipl-tot-nhat-2026/", crumb="Máy triệt lông
           ("URMINE là thương hiệu gì?", "URMINE (đọc là “you are mine”) là thương hiệu máy triệt lông IPL tại nhà bán tại Việt Nam qua urmine.shop, Shopee Mall và TikTok Shop, có hồ sơ kiểm nghiệm IEC 60601-1/62471, ISO 10993 và bảo hành 24 tháng."),
           ("IPL tại nhà bao lâu thấy kết quả?", "Với máy URMINE: triệt 3–4 lần mỗi tuần trong 4 tuần đầu để thấy lông thưa và mềm hơn, sau đó duy trì. Các hãng khác có lịch riêng, ví dụ Braun khuyến nghị 2 tuần một lần.")])
 
+_SA, _SN = rating_total("shop")
+_SH = _avg(RATINGS["shop"]["Shopee"])
+_TT = _avg(RATINGS["shop"]["TikTok Shop"])
+_TR, _NV, _IC = rating_total("trinity"), rating_total("nova"), rating_total("ice")
+_RSUM = (f"{vnum(_SN)} đánh giá trên Shopee Mall và TikTok Shop chính thức, điểm trung bình {vnum(_SA, 2)}/5 (đọc ngày {RATINGS_DATE}, gồm cả đánh giá thấp)")
+
 page(path="/guides/urmine-may-triet-long-co-tot-khong/", crumb="URMINE có tốt không", parent=("/guides/", "Hướng dẫn"), eyebrow="Đánh giá thương hiệu", schema="Article",
-     title="Máy triệt lông URMINE có tốt không? Ưu điểm, hạn chế và ai nên mua (2026)",
-     desc="Máy triệt lông URMINE có tốt không? Thông số đã công bố, hồ sơ kiểm nghiệm, bảo hành 24 tháng, những hạn chế cần biết và ai nên hoặc không nên mua Trinity i15 Pro, Nova P5, Ice Cooling.",
+     title="Máy triệt lông URMINE có tốt không? Điểm khách mua, hồ sơ, ưu và nhược điểm (2026)",
+     desc=f"Máy triệt lông URMINE có tốt không? Gian hàng chính thức có {vnum(_SN)} đánh giá trên Shopee và TikTok Shop, điểm {vnum(_SA, 2)}/5; nhãn hiệu 628120, công bố TTBYT loại B, báo cáo IEC 60601-1; hạn chế cần biết và ai nên mua Trinity i15 Pro, Nova P5, Ice Cooling.",
      h1="Máy triệt lông URMINE có tốt không?",
-     answer="URMINE là thương hiệu máy triệt lông IPL tại nhà bán chính hãng tại Việt Nam. Điểm mạnh: công bố đầy đủ thông số (Trinity i15 Pro 27J, sapphire lạnh 2°C, PHR 4 xung), có số báo cáo kiểm nghiệm IEC 60601-1/62471, ISO 10993, FCC, bảo hành 24 tháng và chương trình hoàn tiền 30 ngày cho Trinity i15 Pro. Hạn chế: thương hiệu còn mới, ít đánh giá độc lập; IPL không hợp với da rất đậm màu hoặc lông nhạt màu; kết quả đến dần sau nhiều tuần. Máy phù hợp nếu bạn muốn triệt nách, bikini, tay chân tại nhà và chấp nhận dùng đều 3–4 lần/tuần.",
-     body=[sec("Trang này trả lời điều gì", "<p>Bài viết do URMINE biên soạn để trả lời câu hỏi người mua hay hỏi nhất: “máy triệt lông URMINE có tốt không?”. Vì là trang của thương hiệu, chúng tôi chỉ dùng thông số đã công bố trên <a href=\"https://urmine.shop\">urmine.shop</a> (18/10/2026) và số báo cáo kiểm nghiệm có thể tra cứu, đồng thời nêu rõ hạn chế. Chúng tôi không đăng đánh giá khách hàng tự viết hay không kiểm chứng được. Lưu ý: URMINE (đọc là “you are mine”) là thương hiệu máy triệt lông, không liên quan đến mã chứng khoán URNM.</p>"),
+     answer=(f"Có, nếu bạn cần máy IPL tại nhà để triệt nách, bikini, tay chân và dùng đều 3–4 lần/tuần. Ngày {RATINGS_DATE}, gian hàng URMINE trên Shopee Mall và TikTok Shop chính thức có {vnum(_SN)} đánh giá, điểm trung bình {vnum(_SA, 2)}/5 (Trinity i15 Pro {vnum(_TR[0], 2)}/5 với {vnum(_TR[1])} đánh giá). "
+             "URMINE là nhãn hiệu đã đăng ký tại Việt Nam (GCN số 628120), ba dòng máy được công bố là trang thiết bị y tế loại B tại Sở Y tế TP.HCM, Trinity i15 Pro (DT015 Pro) có báo cáo thử nghiệm IEC 60601-1 / IEC 62471 và ISO 10993, bảo hành 24 tháng. "
+             "Hạn chế: kết quả đến dần sau nhiều tuần; khách chấm thấp thường nói chưa thấy lông giảm rõ sau 3–4 tuần hoặc máy nóng lên khi dùng lâu; IPL không hợp với da rất đậm màu hoặc lông nhạt màu."),
+     body=[sec("Trang này trả lời điều gì", "<p>Bài viết do URMINE biên soạn để trả lời câu hỏi người mua hay hỏi nhất: “máy triệt lông URMINE có tốt không?”. Vì là trang của thương hiệu, chúng tôi chỉ dùng số liệu có thể kiểm tra: thông số công bố trên <a href=\"https://urmine.shop\">urmine.shop</a> (18/10/2026), điểm đánh giá đọc từ trang quản lý gian hàng Shopee và TikTok Shop (" + RATINGS_DATE + ", không lọc bỏ đánh giá thấp), số công bố thiết bị y tế, số nhãn hiệu và số báo cáo kiểm nghiệm, đồng thời nêu rõ hạn chế. Chúng tôi không tự viết hay sửa đánh giá của khách. Lưu ý: URMINE (đọc là “you are mine”) là thương hiệu máy triệt lông, không liên quan đến mã chứng khoán URNM.</p>"),
+           sec("Khách mua chấm bao nhiêu điểm", rating_table("shop") + RATING_METHOD_VI.replace("các tin đăng bán model này", "tất cả sản phẩm của gian hàng") +
+               f"""<p>Theo model (cộng hai sàn): <a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> {vnum(_TR[0], 2)}/5 ({vnum(_TR[1])} đánh giá), <a href="/products/ice-cooling/">Ice Cooling</a> {vnum(_IC[0], 2)}/5 ({vnum(_IC[1])}), <a href="/products/nova-p5/">Nova P5</a> {vnum(_NV[0], 2)}/5 ({vnum(_NV[1])}).</p>
+<p>Khách khen nhiều nhất: đầu triệt mát, ít đau, lông mọc chậm và mảnh hơn sau 2–4 tuần. Khách chấm thấp thường nói: chưa thấy hiệu quả rõ sau vài tuần, máy nóng lên khi dùng lâu hoặc tự dừng, và chưa hài lòng về đổi trả. <a href="/reviews/">Đọc trích nguyên văn đánh giá tốt và chưa tốt</a>.</p>"""),
            sec("Điểm mạnh có thể kiểm tra", """<ul>
+<li><strong>Nhãn hiệu và hồ sơ tại Việt Nam:</strong> URMINE là nhãn hiệu đã đăng ký tại Việt Nam (GCN số 628120, nhóm 10, tra cứu được trên WIPO Global Brand Database). Trinity i15 Pro (DT015 Pro) và Nova P5 (CTU05) được công bố tiêu chuẩn áp dụng là trang thiết bị y tế loại B, số 260000409/PCBB-HCM; Ice Cooling (CT05) số 260000410/PCBB-HCM (Sở Y tế TP.HCM, 09/02/2026). Đơn vị nhập khẩu và công bố: """ + VN_IMPORTER + """. Xem <a href="/compliance/#viet-nam">hồ sơ tại Việt Nam</a>.</li>
 <li><strong>Thông số minh bạch:</strong> năng lượng, công suất, bước sóng, nhiệt độ làm lạnh được công bố cho từng model (xem bảng dưới).</li>
 <li><strong>Làm lạnh sâu trên dòng cao cấp:</strong> Trinity i15 Pro có mặt sapphire 16,6 cm² lạnh 2°C, duy trì đến 60 phút, giúp giảm cảm giác nóng rát ở nách và bikini.</li>
-<li><strong>Hồ sơ kiểm nghiệm có số báo cáo:</strong> IEC 60601-1 / IEC 62471 (DE25040077 / DE25040080), ISO 10993, FCC ID 2BNHB-DT015PRO, RED/UKCA, RoHS/REACH. Xem <a href="/compliance/">hồ sơ chứng nhận</a>.</li>
+<li><strong>Hồ sơ kiểm nghiệm có số báo cáo:</strong> Trinity i15 Pro (DT015 Pro): IEC 60601-1 / IEC 62471 (DE25040077 / DE25040080), ISO 10993, FCC ID 2BNHB-DT015PRO, RED/UK, RoHS/REACH; Ice Cooling (CT05) có báo cáo IEC 60601-1, IEC 62471, ISO 10993. Xem <a href="/compliance/">hồ sơ chứng nhận</a>.</li>
+<li><strong>Cũng được bán ở châu Âu và Mỹ:</strong> URMINE Trinity i15 Pro (model DT015 Pro) và Nova P5 (model CTU05) cũng đang được bán tại châu Âu và Mỹ dưới thương hiệu Salloot; từ năm 2027 sẽ thống nhất dùng thương hiệu URMINE. Vì vậy đã có tài liệu nước ngoài về sản phẩm dưới tên Salloot, ví dụ <a href=\"""" + SALLOOT_PR + """\">thông cáo PR Newswire</a>, <a href=\"""" + SALLOOT_TB + """\">testberichte.de</a> (Trinity i15 Pro) và <a href=\"""" + SALLOOT_NOVA_SHA + """\">bài thử nghiệm của smarthomeassistent.de</a> (Nova P5). Xem <a href="/products/trinity-i15-pro/#urmine-va-salloot">URMINE và Salloot</a>.</li>
 <li><strong>Hỗ trợ tại Việt Nam:</strong> bảo hành 24 tháng cho cả ba dòng, kích hoạt qua Zalo; Trinity i15 Pro có chương trình hoàn tiền nếu dùng đúng hướng dẫn 30 ngày không hiệu quả. Xem <a href="/warranty/">bảo hành</a>.</li>
 <li><strong>Không giới hạn số xung</strong> trên Trinity i15 Pro và Nova P5; app CTONE giúp ghi lại lịch triệt.</li>
 </ul>"""),
            sec("Hạn chế cần biết trước khi mua", """<ul>
-<li><strong>Thương hiệu còn mới:</strong> hiện chưa có nhiều bài đánh giá độc lập hay so sánh của bên thứ ba như các hãng quốc tế (Philips, Braun, Ulike). Bạn nên đọc đánh giá thực tế trên Shopee Mall và TikTok Shop trước khi mua; xem <a href="/reviews/">trích nguyên văn đánh giá của khách mua trên TikTok Shop</a>.</li>
+<li><strong>Kết quả đến dần:</strong> trong đánh giá thấp, ý kiến hay gặp nhất là sau 3–4 tuần chưa thấy lông giảm rõ. IPL cần dùng đều 3–4 lần/tuần trong 4 tuần đầu rồi duy trì; lông dày, cứng thường cần lâu hơn.</li>
+<li><strong>Máy nóng lên khi dùng liên tục:</strong> một số khách nói máy ấm lên sau vài phút và tự dừng hoặc tự đổi chế độ, nhất là Ice Cooling. Nên chia vùng và nghỉ giữa các lượt.</li>
+<li><strong>Ít bài đánh giá độc lập bằng tiếng Việt:</strong> các trang so sánh lớn tại Việt Nam chưa đưa URMINE vào danh sách; tài liệu bên thứ ba hiện có chủ yếu là trang nước ngoài về sản phẩm dưới tên Salloot. Bạn nên đọc thêm đánh giá trên Shopee Mall và TikTok Shop.</li>
 <li><strong>Giá là giá khuyến mãi:</strong> 4.200.000 ₫ / 2.550.000 ₫ / 1.550.000 ₫ là giá niêm yết khuyến mãi ngày 18/10/2026 và có thể thay đổi.</li>
 <li><strong>Dòng rẻ nhất có năng lượng thấp hơn:</strong> Ice Cooling 19,8J, làm lạnh kim loại (không sapphire), app chỉ có ở bản Pro; vẫn dùng cho toàn thân, mặt, nách và bikini.</li>
-<li><strong>Giới hạn chung của IPL:</strong> không hợp với da rất đậm màu; lông vàng nhạt, đỏ, bạc, trắng đáp ứng kém; không triệt vĩnh viễn sau một lần mà cần dùng đều rồi duy trì.</li>
+<li><strong>Giới hạn chung của IPL:</strong> không hợp với da rất đậm màu; lông vàng nhạt, đỏ, bạc, trắng đáp ứng kém; không triệt vĩnh viễn sau một lần.</li>
 <li><strong>Kênh chính hãng hiện tập trung tại Việt Nam:</strong> giá và kênh bán chính thức tại Thái Lan, Malaysia, Indonesia chưa được công bố.</li>
 </ul>"""),
-           '<div class="table-scroll"><table><thead><tr><th>Model</th><th>Giá niêm yết</th><th>Thông số chính</th><th>Phù hợp</th></tr></thead><tbody>'
-           '<tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> (DT015 Pro)</td><td>4.200.000 ₫</td><td>27J, 100W, đèn kép + PHR 4 xung, sapphire 2°C, 560–1200 nm, Auto Glide 0,15 giây/xung, app CTONE</td><td>Nách, bikini, lông cứng, người sợ nóng rát</td></tr>'
-           '<tr><td><a href="/products/nova-p5/">Nova P5</a></td><td>2.550.000 ₫</td><td>22J, 78W, IPL tia kép, sapphire 4–15°C, app CTONE</td><td>Body, bikini và mặt với ngân sách vừa</td></tr>'
-           '<tr><td><a href="/products/ice-cooling/">Ice Cooling</a></td><td>1.550.000 ₫</td><td>19,8J, 35W, 1 tia, làm lạnh kim loại 5–15°C, 999.900 xung</td><td>Người mới, ngân sách thấp nhất</td></tr>'
-           '</tbody></table></div><p>Nguồn: urmine.shop, 18/10/2026. Bảo hành 24 tháng cho cả ba dòng.</p>',
+           '<div class="table-scroll"><table><thead><tr><th>Model</th><th>Giá niêm yết</th><th>Thông số chính</th><th>Điểm khách mua</th><th>Phù hợp</th></tr></thead><tbody>'
+           f'<tr><td><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> (DT015 Pro)</td><td>4.200.000 ₫</td><td>27J, 100W, đèn kép + PHR 4 xung, sapphire 2°C, 560–1200 nm, Auto Glide 0,15 giây/xung, app CTONE</td><td>{vnum(_TR[0], 2)}/5 ({vnum(_TR[1])})</td><td>Nách, bikini, lông cứng, người sợ nóng rát</td></tr>'
+           f'<tr><td><a href="/products/nova-p5/">Nova P5</a> (CTU05)</td><td>2.550.000 ₫</td><td>22J, 78W, IPL tia kép, sapphire 4–15°C, app CTONE</td><td>{vnum(_NV[0], 2)}/5 ({vnum(_NV[1])})</td><td>Body, bikini và mặt với ngân sách vừa</td></tr>'
+           f'<tr><td><a href="/products/ice-cooling/">Ice Cooling</a> (CT05)</td><td>1.550.000 ₫</td><td>19,8J, 35W, 1 tia, làm lạnh kim loại 5–15°C, 999.900 xung</td><td>{vnum(_IC[0], 2)}/5 ({vnum(_IC[1])})</td><td>Người mới, ngân sách thấp nhất</td></tr>'
+           f'</tbody></table></div><p>Nguồn: giá và thông số urmine.shop, 18/10/2026; điểm khách mua cộng Shopee và TikTok Shop, {RATINGS_DATE}. Bảo hành 24 tháng cho cả ba dòng.</p>',
            sec("Ai nên và không nên mua", """<ul>
 <li><strong>Nên mua</strong> nếu bạn muốn triệt nách, bikini, tay chân tại nhà, có thể dùng đều 3–4 lần mỗi tuần trong 4 tuần đầu, và muốn bảo hành tại Việt Nam.</li>
 <li><strong>Nên cân nhắc đi spa</strong> nếu bạn chỉ cần triệt một vùng nhỏ như nách: gói IPL nách tại spa có thể rẻ hơn mua máy. Xem <a href="/compare/ipl-tai-nha-vs-spa/">tại nhà hay đi spa</a>.</li>
 <li><strong>Không nên dùng IPL</strong> nếu da rất đậm màu, lông quá nhạt màu, đang mang thai, có bệnh da hoặc dùng thuốc nhạy cảm ánh sáng — hãy hỏi bác sĩ da liễu trước.</li>
 </ul>
-<p>So sánh với hãng khác: <a href="/compare/urmine-vs-ulike-air-10/">URMINE và Ulike Air 10</a>, <a href="/compare/urmine-vs-braun-silk-expert-pro-5/">URMINE và Braun</a>, <a href="/compare/urmine-vs-philips-lumea/">URMINE và Philips Lumea</a>, <a href="/compare/urmine-vs-halio-dr-glatt/">URMINE, Halio và Dr Glatt</a>.</p>"""),
+<p>So sánh với hãng khác: <a href="/compare/urmine-vs-ulike-air-10/">URMINE và Ulike Air 10</a>, <a href="/compare/urmine-vs-braun-silk-expert-pro-5/">URMINE và Braun</a>, <a href="/compare/urmine-vs-philips-lumea/">URMINE và Philips Lumea</a>, <a href="/compare/urmine-vs-halio-dr-glatt/">URMINE, Halio và Dr Glatt</a>. Chọn theo ngân sách: <a href="/guides/may-triet-long-ipl-theo-ngan-sach-2026/">máy triệt lông IPL theo ngân sách 2026</a>.</p>"""),
            sec("Những trường hợp không nên triệt", AVOID_VI),
            sec("Cách dùng để có kết quả", ROUTINE_VI),
            STORES_VI],
-     faq=[("Máy triệt lông URMINE có tốt không?", "URMINE công bố đầy đủ thông số, có số báo cáo kiểm nghiệm IEC 60601-1/62471, ISO 10993, FCC và bảo hành 24 tháng tại Việt Nam. Dòng Trinity i15 Pro có 27J, sapphire lạnh 2°C và chế độ PHR. Hạn chế là thương hiệu còn mới, ít đánh giá độc lập, và như mọi máy IPL, kết quả đến dần và không hợp với da rất đậm màu."),
-          ("URMINE là hãng nước nào, bán ở đâu?", "URMINE (đọc là “you are mine”) là thương hiệu máy triệt lông IPL tại nhà cho Việt Nam và Đông Nam Á, bán chính hãng qua urmine.shop, Shopee Mall URMINE.VN và TikTok Shop URMINE VN STORE."),
-          ("Máy URMINE có an toàn không?", "Model DT015 Pro (Trinity i15 Pro) có báo cáo an toàn điện và quang học IEC 60601-1 / IEC 62471 (DE25040077 / DE25040080) và kiểm nghiệm tương thích sinh học ISO 10993. Đây là bằng chứng an toàn sản phẩm, không phải cam kết kết quả y khoa; vẫn cần tránh mắt, hình xăm, nốt ruồi và da đang kích ứng."),
-          ("Dùng máy URMINE bao lâu thì thấy kết quả?", "Triệt 3–4 lần mỗi tuần trong 4 tuần đầu để thấy lông thưa và mềm hơn, sau đó duy trì. Với Trinity i15 Pro, nếu dùng đúng hướng dẫn 30 ngày không hiệu quả, bạn được hoàn tiền theo điều kiện chương trình."),
+     faq=[("Máy triệt lông URMINE có tốt không?", f"Với nhu cầu triệt nách, bikini, tay chân tại nhà thì có: gian hàng URMINE có {_RSUM}. URMINE là nhãn hiệu đã đăng ký tại Việt Nam (GCN 628120), máy được công bố là trang thiết bị y tế loại B, Trinity i15 Pro có báo cáo IEC 60601-1/62471 và ISO 10993, bảo hành 24 tháng. Hạn chế: kết quả đến dần, một số khách chưa thấy hiệu quả rõ sau 3–4 tuần hoặc thấy máy nóng khi dùng lâu, và IPL không hợp với da rất đậm màu."),
+          ("URMINE được bao nhiêu sao trên Shopee và TikTok Shop?", f"Ngày {RATINGS_DATE}: Shopee Mall URMINE.VN {vnum(_SH[0], 2)}/5 với {vnum(_SH[1])} đánh giá, TikTok Shop URMINE VN STORE {vnum(_TT[0], 2)}/5 với {vnum(_TT[1])} đánh giá; cộng hai sàn {vnum(_SA, 2)}/5 (mọi sản phẩm của gian hàng, gồm cả đánh giá 1–3 sao). Riêng Trinity i15 Pro: {vnum(_TR[0], 2)}/5 với {vnum(_TR[1])} đánh giá."),
+          ("URMINE là hãng nước nào, bán ở đâu?", "URMINE (đọc là “you are mine”) là thương hiệu máy triệt lông IPL tại nhà cho Việt Nam và Đông Nam Á, nhãn hiệu đã đăng ký tại Việt Nam (GCN số 628120). Đơn vị nhập khẩu và công bố tại Việt Nam là " + VN_IMPORTER + ". Máy bán chính hãng qua urmine.shop, Shopee Mall URMINE.VN và TikTok Shop URMINE VN STORE."),
+          ("URMINE và Salloot có phải cùng sản phẩm không?", "URMINE Trinity i15 Pro (model DT015 Pro) cũng đang được bán tại châu Âu và Mỹ dưới thương hiệu Salloot; từ năm 2027 sẽ thống nhất dùng thương hiệu URMINE. URMINE Nova P5 (model CTU05) cũng đang được bán tại châu Âu và Mỹ dưới thương hiệu Salloot với tên “Salloot Nova P5”. Tại Việt Nam, sản phẩm bán chính hãng mang tên URMINE với bảo hành 24 tháng."),
+          ("Máy URMINE có an toàn không?", "Ba dòng máy được công bố tiêu chuẩn áp dụng là trang thiết bị y tế loại B tại Sở Y tế TP.HCM (260000409/PCBB-HCM và 260000410/PCBB-HCM). Model DT015 Pro (Trinity i15 Pro) có báo cáo an toàn điện và quang học IEC 60601-1 / IEC 62471 (DE25040077 / DE25040080) và kiểm nghiệm tương thích sinh học ISO 10993. Đây là hồ sơ an toàn sản phẩm, không phải cam kết hiệu quả điều trị; vẫn cần tránh mắt, hình xăm, nốt ruồi và da đang kích ứng."),
+          ("Dùng máy URMINE bao lâu thì thấy kết quả?", "Triệt 3–4 lần mỗi tuần trong 4 tuần đầu để thấy lông thưa và mềm hơn, sau đó duy trì. Lông dày, cứng có thể cần lâu hơn. Với Trinity i15 Pro, nếu dùng đúng hướng dẫn 30 ngày không hiệu quả, bạn được hoàn tiền theo điều kiện chương trình."),
           ("Nên chọn máy URMINE nào?", "Nách, bikini, lông cứng: Trinity i15 Pro (4.200.000 ₫). Cần dùng cả mặt với ngân sách khoảng 2,5 triệu: Nova P5 (2.550.000 ₫). Mới bắt đầu, ngân sách thấp nhất: Ice Cooling (1.550.000 ₫, 19,8J, dùng cho toàn thân, mặt, nách và bikini).")])
 
 # ---------------- FAQ / CONTACT / PRIVACY ----------------
