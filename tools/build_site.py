@@ -84,11 +84,12 @@ ORG = {"@context": "https://schema.org", "@type": "Organization", "@id": BASE + 
        "legalName": C.VN_IMPORTER,
        "address": {"@type": "PostalAddress", "streetAddress": "Lô A15, 6 Đường số 7, Khu dân cư Trần Thái", "addressLocality": "Nhà Bè", "addressRegion": "Hồ Chí Minh", "addressCountry": "VN"}}
 
-def product_ld(p):
-    o = {"@context": "https://schema.org", "@type": "Product", "name": p["name"], "brand": {"@type": "Brand", "name": "URMINE"},
-         "category": "Máy triệt lông IPL tại nhà", "description": p["desc"], "url": p["url"],
+def product_ld(p, path, specs=()):
+    o = {"@context": "https://schema.org", "@type": "Product", "@id": BASE + path + "#product", "name": p["name"], "brand": {"@type": "Brand", "name": "URMINE"},
+         "category": "Máy triệt lông IPL tại nhà", "description": p["desc"], "url": BASE + path, "mainEntityOfPage": BASE + path,
          "offers": {"@type": "Offer", "price": p["price"], "priceCurrency": "VND", "availability": "https://schema.org/InStock", "url": p["url"],
                     "priceValidUntil": "2026-12-31", "seller": {"@id": BASE + "/#organization"}}}
+    if specs: o["additionalProperty"] = [{"@type": "PropertyValue", "name": k, "value": v} for k, v in specs]
     if p.get("model"): o["model"] = p["model"]; o["mpn"] = p["model"]
     if p.get("image"): o["image"] = p["image"]
     if p.get("alt"): o["alternateName"] = p["alt"]
@@ -122,7 +123,7 @@ hb = re.sub(r"<footer>.*?</footer>", FOOTER, hb, flags=re.S)
 hb = hb.replace('https://urmine.shop/san-pham/trinity-i15-pro">Xem Trinity', '/products/trinity-i15-pro/">Xem Trinity')
 home_ld = [ORG, {"@context": "https://schema.org", "@type": "WebSite", "name": "URMINE", "url": BASE, "inLanguage": "vi-VN", "publisher": {"@id": BASE + "/#organization"}}]
 for p in [x for x in C.PAGES if x.get("product")]:
-    home_ld.append(product_ld(p["product"]))
+    home_ld.append(product_ld(p["product"], p["path"]))
 home_ld.append(faq_ld(HOME_FAQ))
 write("/", head("URMINE | Máy triệt lông IPL tại nhà Trinity i15 Pro, Nova P5, Ice Cooling",
                 "URMINE (đọc là “you are mine”) là thương hiệu máy triệt lông IPL tại nhà. Trinity i15 Pro: 27J, sapphire lạnh 2°C, PHR 4 xung, app CTONE, bảo hành 24 tháng. So sánh 3 dòng máy, kiểm tra da, chứng nhận IEC và ISO.",
@@ -140,7 +141,7 @@ for p in C.PAGES:
     if p.get("faq_from_home"):
         faqs = HOME_FAQ + [f for q in C.PAGES if q["lang"] == "vi" for f in q["faq"] if f not in HOME_FAQ]
     if p.get("product"):
-        lds.append(product_ld(p["product"]))
+        lds.append(product_ld(p["product"], path, p.get("specs", ())))
     if p["schema"] == "Article":
         lds.append({"@context": "https://schema.org", "@type": "Article", "headline": p["h1"], "description": p["desc"], "inLanguage": HREFLANG[p["lang"]],
                     "datePublished": C.UPDATED, "dateModified": C.UPDATED, "author": {"@id": BASE + "/#organization"}, "publisher": {"@id": BASE + "/#organization"},
