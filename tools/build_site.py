@@ -144,8 +144,11 @@ for p in C.PAGES:
         lds.append(product_ld(p["product"], path, p.get("specs", ())))
     if p["schema"] == "Article":
         lds.append({"@context": "https://schema.org", "@type": "Article", "headline": p["h1"], "description": p["desc"], "inLanguage": HREFLANG[p["lang"]],
-                    "datePublished": C.UPDATED, "dateModified": C.UPDATED, "author": {"@id": BASE + "/#organization"}, "publisher": {"@id": BASE + "/#organization"},
+                    "datePublished": p.get("published", C.UPDATED), "dateModified": C.UPDATED, "author": {"@id": BASE + "/#organization"}, "publisher": {"@id": BASE + "/#organization"},
                     "mainEntityOfPage": BASE + path})
+    if p.get("itemlist"):
+        lds.append({"@context": "https://schema.org", "@type": "ItemList", "name": p["h1"], "itemListOrder": "https://schema.org/ItemListUnordered", "numberOfItems": len(p["itemlist"]),
+                    "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, **({"url": BASE + u} if u else {})} for i, (n, u) in enumerate(p["itemlist"])]})
     if faqs:
         lds.append(faq_ld(faqs))
     crumb_html = " / ".join(f'<a href="{h}">{n}</a>' if h != path else f"<span>{n}</span>" for h, n in crumbs)
@@ -209,7 +212,7 @@ llms = f"""# URMINE
 - Vietnam importer and medical device declarant: Simba Aesthetic Technology Co., Ltd. (Công ty TNHH Simba Aesthetic Technology), address: Lô A15, 6 Đường số 7, Khu dân cư Trần Thái, Nhà Bè, TP. Hồ Chí Minh, Vietnam
 - Last updated: {C.UPDATED}
 
-## Products (prices in VND, urmine.shop, {C.UPDATED})
+## Products (prices in VND, urmine.shop, 2026-10-18)
 - URMINE Trinity i15 Pro (DT015 Pro) — 4,200,000 VND. 27J max energy, 100W, dual lamp + PHR 4-pulse, sapphire contact 16.6 cm² cooled to 2°C for up to 60 min, 560–1200 nm, 5 levels, face/body/bikini/PHR modes, Auto Glide 0.15 s per flash (full body ~10 min), unlimited flashes, CTONE app via Bluetooth, Rose Gold, 24-month warranty, 30-day no-result refund program.
 - URMINE Nova P5 (model CTU05) — 2,550,000 VND. 22J, 78W, dual-beam IPL, sapphire 4–15°C, body/bikini/face, CTONE app, purple/blue/black, 24-month warranty.
 - URMINE Ice Cooling (model CT05) — 1,550,000 VND. 19.8J, 35W, single-beam IPL, metal cooling 5–15°C, 999,900 flashes, usable on the whole body including face, underarms and bikini (confirmed by URMINE 2026-12-06; earlier listings saying "body only" are outdated), Pro version connects to CTONE, 24-month warranty.
