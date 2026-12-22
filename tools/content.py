@@ -9,7 +9,7 @@ INSTAGRAM = "https://www.instagram.com/urminevn.store/"
 YOUTUBE = "https://www.youtube.com/@urminevietnam"
 THREADS = "https://www.threads.com/@urminevn.store"
 EMAIL = "jlmcompany2024@gmail.com"
-UPDATED = "2026-12-17"
+UPDATED = "2026-12-22"
 SALLOOT_PR = "https://www.prnewswire.com/news-releases/salloot-trinity-i15-pro-high-end-salon-grade-dual-light-ipl-hair-removal-device-for-at-home-use-302407890.html"
 SALLOOT_TB = "https://www.testberichte.de/p/salloot-tests/trinity-i15-pro-testbericht.html"
 SALLOOT_MP = "https://manuals.plus/asin/B0DL9FLMH1"
@@ -915,12 +915,25 @@ page(path="/compare/ipl-tai-nha-vs-spa/", crumb="IPL tại nhà và đi spa", pa
 PV_CAT = '<a href="https://phongvu.vn/c/may-triet-long">Phong Vũ</a>'
 CPS_CAT = '<a href="https://cellphones.com.vn/nha-thong-minh/suc-khoe-lam-dep/may-triet-long.html">CellphoneS</a>'
 DMX = '<a href="https://www.dienmayxanh.com/may-triet-long">Điện Máy Xanh</a>'
-page(path="/guides/may-triet-long-ipl-theo-ngan-sach-2026/", crumb="Chọn máy theo ngân sách 2026", parent=("/guides/", "Hướng dẫn"), eyebrow="Hướng dẫn chọn mua", schema="Article",
+def rating_cell(key):
+    a, n = rating_total(key)
+    return f"{vnum(a, 2)}/5 ({vnum(n)} đánh giá)"
+
+
+page(path="/guides/may-triet-long-ipl-theo-ngan-sach-2026/", crumb="Chọn máy theo ngân sách 2026", parent=("/guides/", "Hướng dẫn"), eyebrow="Hướng dẫn chọn mua", schema="Article", published="2026-10-21",
      title="Máy triệt lông IPL tại nhà 2026: chọn theo ngân sách dưới 3 triệu và dưới 5 triệu",
-     desc="Gợi ý máy triệt lông IPL tại nhà 2026 theo ngân sách dưới 3 triệu và 3–5 triệu đồng, kèm giá niêm yết có ghi nguồn và ngày: URMINE, Halio, Lock&Lock, Dr Glatt; tiêu chí chọn máy.",
+     desc="Máy triệt lông IPL tại nhà 2026 theo ngân sách: dưới 2 triệu, 2–3 triệu, 3–5 triệu và trên 5 triệu đồng. Giá có ghi nguồn và ngày (Halio 17/12/2026), thêm tiền thì được gì, điểm khách mua URMINE, khi nào đi spa rẻ hơn.",
      h1="Chọn máy triệt lông IPL tại nhà 2026 theo ngân sách",
-     answer="Dưới 3 triệu đồng: URMINE Ice Cooling (1.550.000 ₫, 19,8J, làm lạnh kim loại) hoặc URMINE Nova P5 (2.550.000 ₫, 22J, sapphire 4–15°C); cả hai dùng cho toàn thân, mặt, nách và bikini; các lựa chọn khác tại chuỗi điện máy gồm Halio IPL Cooling (1.680.000–1.790.000 ₫) và Lock&Lock ENC311PUP (1.990.000 ₫). Từ 3 đến 5 triệu: URMINE Trinity i15 Pro (4.200.000 ₫, 27J, sapphire 2°C, PHR, bảo hành 24 tháng); các lựa chọn khác gồm Halio InfinityGlow Advanced (2.980.000–3.290.000 ₫), Lock&Lock ENC312IVY (3.390.000 ₫), Dr Glatt IPL Pro (3.500.000 ₫) và Halio SilkGlow (4.390.000–4.690.000 ₫). Giá Halio đọc ngày 17/12/2026, giá Lock&Lock và Dr Glatt ngày 21/10/2026; giá có thể thay đổi.",
+     answer="Dưới 2 triệu đồng: URMINE Ice Cooling (1.550.000 ₫, 19,8J, làm lạnh kim loại 5–15°C) hoặc Halio IPL Cooling (1.680.000–1.790.000 ₫). Khoảng 2–3 triệu: URMINE Nova P5 (2.550.000 ₫, 22J, sapphire 4–15°C) hoặc Halio InfinityGlow Advanced (2.980.000–3.290.000 ₫). Từ 3 đến 5 triệu: URMINE Trinity i15 Pro (4.200.000 ₫, 27J, sapphire 2°C, PHR, bảo hành 24 tháng), Dr Glatt IPL Pro (3.500.000 ₫) hoặc Halio SilkGlow (4.390.000–4.690.000 ₫). Cả ba máy URMINE dùng cho toàn thân, mặt, nách và bikini. Nếu chỉ triệt nách, gói IPL tại spa (300.000–500.000 ₫ theo Finhay 03/2026) rẻ hơn mua máy. Giá Halio đọc ngày 17/12/2026, Dr Glatt và Lock&Lock ngày 21/10/2026, URMINE ngày 18/10/2026 (giá khuyến mãi); giá có thể thay đổi.",
      body=[sec("Về bài viết này", f"<p>Bài viết do URMINE biên soạn, nên các máy URMINE được mô tả chi tiết hơn. Chúng tôi chỉ ghi số liệu của thương hiệu khác khi có nguồn công khai: giá Halio trên {CPS_CAT} và {PV_CAT} (17/12/2026), giá Lock&amp;Lock trên {DMX} và giá Dr Glatt trên <a href=\"https://drglatt.vn/product/may-triet-long-ipl-pro/\">drglatt.vn</a> (cùng truy cập 21/10/2026). Số liệu URMINE lấy từ <a href=\"https://urmine.shop\">urmine.shop</a> (18/10/2026). Chúng tôi không tự đo đạc máy của hãng khác và không xếp hạng chúng; giá khuyến mãi thay đổi thường xuyên, hãy kiểm tra lại trước khi mua.</p>"),
+           sec("Chọn nhanh theo số tiền", """<ul>
+<li><strong>Dưới 2 triệu:</strong> <a href="/products/ice-cooling/">URMINE Ice Cooling</a> (1.550.000 ₫) hoặc Halio IPL Cooling (từ 1.680.000 ₫). Cả hai có làm lạnh nhưng không có mặt sapphire; hợp với người mới thử IPL, lông tay chân và nách.</li>
+<li><strong>2–3 triệu:</strong> <a href="/products/nova-p5/">URMINE Nova P5</a> (2.550.000 ₫, sapphire 4–15°C, app CTONE, nặng 188 g) hoặc Halio InfinityGlow Advanced (từ 2.980.000 ₫, sapphire khoảng 10°C). Hợp với người triệt mặt, bikini và cần máy nhỏ gọn.</li>
+<li><strong>3–5 triệu:</strong> <a href="/products/trinity-i15-pro/">URMINE Trinity i15 Pro</a> (4.200.000 ₫) nếu lông cứng, triệt bikini hoặc sợ nóng rát; Halio SilkGlow (từ 4.390.000 ₫) hoặc Dr Glatt IPL Pro (3.500.000 ₫) nếu muốn mua tại chuỗi điện máy hoặc website hãng.</li>
+<li><strong>Trên 5 triệu:</strong> Braun Silk-expert Pro 5 (cảm biến SensoAdapt), Ulike Air 10 hoặc <a href="/compare/urmine-vs-philips-lumea/">Philips Lumea</a> (Lumea 8000: 12.000.000 ₫ tại nhabep89.vn, 27/10/2026).</li>
+<li><strong>Chỉ triệt nách:</strong> cân nhắc gói IPL tại spa trước, xem <a href="/compare/ipl-tai-nha-vs-spa/">so sánh chi phí tại nhà và spa</a>.</li>
+</ul>
+<p>Cần danh sách theo nhu cầu thay vì theo giá: xem <a href="/guides/may-triet-long-ipl-tot-nhat-2026/">máy triệt lông IPL tại nhà đáng mua 2026</a>.</p>"""),
            sec("Dưới 3 triệu đồng", '<div class="table-scroll"><table><thead><tr><th>Máy</th><th>Giá niêm yết</th><th>Thông tin công bố</th><th>Nguồn</th></tr></thead><tbody>'
                '<tr><td><a href="/products/ice-cooling/">URMINE Ice Cooling</a></td><td class="num">1.550.000 ₫</td><td>19,8J, 1 tia đơn, làm lạnh kim loại 5–15°C, 999.900 xung, dùng cho toàn thân, mặt, nách và bikini; bảo hành 24 tháng</td><td>urmine.shop, 18/10/2026</td></tr>'
                '<tr><td>Halio IPL Cooling Hair Removal Device</td><td class="num">1.680.000 ₫ (CellphoneS, bản nâng cấp); 1.790.000 ₫ (Phong Vũ)</td><td>Làm lạnh bán dẫn, 5 mức, 999.999 xung</td><td>CellphoneS, Phong Vũ, 17/12/2026</td></tr>'
@@ -930,30 +943,43 @@ page(path="/guides/may-triet-long-ipl-theo-ngan-sach-2026/", crumb="Chọn máy 
            sec("Từ 3 đến 5 triệu đồng", '<div class="table-scroll"><table><thead><tr><th>Máy</th><th>Giá niêm yết</th><th>Thông tin công bố</th><th>Nguồn</th></tr></thead><tbody>'
                '<tr><td>Halio InfinityGlow Advanced IPL</td><td class="num">2.980.000 ₫ (CellphoneS); 3.290.000 ₫ (Phong Vũ)</td><td>Sapphire khoảng 10°C, 4 chế độ, 5 mức, xung không giới hạn</td><td>CellphoneS, Phong Vũ, 17/12/2026</td></tr>'
                '<tr><td>Lock&amp;Lock Sapphire ENC312IVY</td><td class="num">3.390.000 ₫</td><td>Sapphire, 4 chế độ, 5 mức</td><td>Điện Máy Xanh, 21/10/2026</td></tr>'
-               '<tr><td>Dr Glatt IPL Pro</td><td class="num">3.500.000 ₫</td><td>Khoảng 1 triệu xung, Ice-Cool làm vùng da xuống 10°C, 9 mức, đầu phát 4 cm²; bảo hành 2 năm (1 đổi 1)</td><td>drglatt.vn, 21/10/2026</td></tr>'
+               '<tr><td>Dr Glatt IPL Pro</td><td class="num">3.500.000 ₫</td><td>Khoảng 1 triệu xung, Ice-Cool làm vùng da xuống 10°C, 9 mức, đầu phát 4 cm²; bảo hành 2 năm (1 đổi 1)</td><td>drglatt.vn, 21/10/2026; meta.vn ghi “hàng dừng bán” ngày 28/10/2026</td></tr>'
                '<tr><td><a href="/products/trinity-i15-pro/">URMINE Trinity i15 Pro</a></td><td class="num">4.200.000 ₫</td><td>27J, 100W, đèn kép + PHR 4 xung, sapphire 16,6 cm² 2°C duy trì 60 phút, Auto Glide toàn thân khoảng 10 phút, app CTONE; bảo hành 24 tháng, hoàn tiền nếu dùng đúng 30 ngày không hiệu quả</td><td>urmine.shop, 18/10/2026</td></tr>'
                '<tr><td>Halio SilkGlow IPL</td><td class="num">4.390.000 ₫ (CellphoneS); 4.690.000 ₫ (Phong Vũ)</td><td>24J, sapphire 10°C, 5 chế độ, 5 mức, xung không giới hạn</td><td>CellphoneS, Phong Vũ, 17/12/2026</td></tr>'
                '</tbody></table></div><p>Ô để trống nghĩa là nguồn không công bố số liệu đó (ví dụ số Joule), không có nghĩa là máy thiếu tính năng.</p>'),
+           sec("Thêm tiền thì được gì: ba máy URMINE", f"""<p>Giá dưới đây là giá khuyến mãi trên urmine.shop ngày 18/10/2026 (giá gốc lần lượt 3.000.000 ₫, 6.000.000 ₫ và 8.800.000 ₫). Điểm khách mua cộng Shopee Mall và TikTok Shop chính thức ngày {RATINGS_DATE}, gồm cả đánh giá thấp.</p>
+<div class="table-scroll"><table><thead><tr><th></th><th><a href="/products/ice-cooling/">Ice Cooling</a> (CT05)</th><th><a href="/products/nova-p5/">Nova P5</a> (CTU05)</th><th><a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> (DT015 Pro)</th></tr></thead><tbody>
+<tr><td>Giá</td><td class="num">1.550.000 ₫</td><td class="num">2.550.000 ₫ (+1.000.000 ₫)</td><td class="num">4.200.000 ₫ (+1.650.000 ₫)</td></tr>
+<tr><td>Năng lượng tối đa</td><td>19,8J, 1 tia đơn</td><td>22J, tia kép</td><td>27J, đèn kép + PHR 4 xung</td></tr>
+<tr><td>Làm lạnh</td><td>Kim loại 5–15°C</td><td>Sapphire 4–15°C</td><td>Sapphire 16,6 cm², 2°C, duy trì đến 60 phút</td></tr>
+<tr><td>Số xung</td><td class="num">999.900</td><td>Không giới hạn</td><td>Không giới hạn</td></tr>
+<tr><td>Tốc độ</td><td>Không công bố</td><td>Không công bố</td><td>0,15 giây/xung, toàn thân khoảng 10 phút</td></tr>
+<tr><td>App CTONE</td><td>Chỉ bản Pro</td><td>Có</td><td>Có</td></tr>
+<tr><td>Vùng dùng được</td><td colspan="3">Cả ba: toàn thân, mặt, nách và bikini (tránh các vùng cấm ở cuối trang)</td></tr>
+<tr><td>Bảo hành</td><td colspan="3">24 tháng tại kênh chính hãng</td></tr>
+<tr><td>Điểm khách mua</td><td>{rating_cell("ice")}</td><td>{rating_cell("nova")}</td><td>{rating_cell("trinity")}</td></tr>
+</tbody></table></div>
+<p>Tóm lại: thêm 1 triệu từ Ice Cooling lên Nova P5 là để có mặt sapphire, năng lượng cao hơn và máy nhỏ gọn; thêm 1,65 triệu nữa lên Trinity i15 Pro là để có mặt lạnh 2°C rộng hơn, PHR cho lông cứng và Auto Glide triệt nhanh. Phàn nàn hay gặp trong đánh giá thấp là chưa thấy giảm lông rõ sau 3–4 tuần và máy ấm lên khi dùng lâu; xem <a href="/reviews/">nguyên văn đánh giá</a> và <a href="/guides/urmine-may-triet-long-co-tot-khong/">URMINE có tốt không</a>. Chúng tôi không có số liệu đánh giá tương đương của hãng khác nên không so điểm.</p>"""),
            sec("Trên 5 triệu: thương hiệu quốc tế", '<p>Ulike Air 10 và Braun Silk-expert Pro 5 là hai máy quốc tế hay được nhắc đến. Chúng tôi chưa xác minh được giá chính hãng tại Việt Nam; giá niêm yết tại Anh lần lượt là £399,99 (uk.ulike.com, 19/10/2026) và £610 cho mã PL5137 (braunshop.co.uk, 20/10/2026). Xem so sánh chi tiết: <a href="/compare/urmine-vs-ulike-air-10/">URMINE và Ulike Air 10</a>, <a href="/compare/urmine-vs-braun-silk-expert-pro-5/">URMINE và Braun Silk-expert Pro 5</a>.</p>'),
            sec("5 tiêu chí chọn máy", """<ol>
-<li><strong>Vùng cần triệt:</strong> mặt và bikini cần máy có chế độ riêng; máy chỉ dành cho body không nên dùng ở vùng này.</li>
+<li><strong>Vùng cần triệt:</strong> chỉ dùng cho mặt và bikini khi hãng ghi rõ máy dùng được ở vùng đó; máy ghi “chỉ dành cho body” thì không dùng cho mặt.</li>
 <li><strong>Làm lạnh:</strong> sapphire thường lạnh sâu hơn làm lạnh kim loại; nhiệt độ công bố giúp so sánh (URMINE Trinity i15 Pro: 2°C).</li>
 <li><strong>Thông số công bố rõ:</strong> năng lượng, bước sóng, số xung. Thiếu số liệu thì khó so sánh.</li>
-<li><strong>Hồ sơ kiểm nghiệm:</strong> ví dụ IEC 60601-1, IEC 62471, ISO 10993. Xem <a href="/compliance/">chứng nhận của URMINE</a>.</li>
+<li><strong>Hồ sơ:</strong> số công bố thiết bị y tế tại Việt Nam và báo cáo kiểm nghiệm (ví dụ IEC 60601-1, IEC 62471, ISO 10993). Máy URMINE đã công bố là trang thiết bị y tế loại B, số 260000409/PCBB-HCM (Trinity i15 Pro, Nova P5) và 260000410/PCBB-HCM (Ice Cooling); xem <a href="/compliance/">hồ sơ của URMINE</a>.</li>
 <li><strong>Bảo hành và kênh mua:</strong> mua tại kênh chính hãng có bảo hành rõ ràng tại Việt Nam.</li>
 </ol>
 <p>Nếu chỉ cần triệt nách, gói IPL tại spa có thể rẻ hơn mua máy; xem <a href="/compare/ipl-tai-nha-vs-spa/">so sánh chi phí tại nhà và spa</a>.</p>"""),
+           sec("Ai không nên dùng IPL tại nhà", AVOID_VI),
            sec("Lịch triệt với máy URMINE", ROUTINE_VI),
            STORES_VI],
      faq=[("Máy triệt lông IPL dưới 3 triệu nên mua loại nào?", "Ngân sách thấp nhất: URMINE Ice Cooling (1.550.000 ₫, 19,8J, làm lạnh kim loại 5–15°C). Muốn năng lượng cao hơn và mặt sapphire: URMINE Nova P5 (2.550.000 ₫, 22J, sapphire 4–15°C). Cả hai dùng cho toàn thân, mặt, nách và bikini. Ngoài ra còn có Halio IPL Cooling (1.680.000 ₫ tại CellphoneS, 1.790.000 ₫ tại Phong Vũ, 17/12/2026) và Lock&Lock ENC311PUP (1.990.000 ₫, Điện Máy Xanh, 21/10/2026)."),
           ("Máy triệt lông IPL dưới 5 triệu nên mua loại nào?", "URMINE Trinity i15 Pro (4.200.000 ₫) công bố 27J, sapphire 2°C, chế độ PHR cho lông cứng, Auto Glide toàn thân khoảng 10 phút và bảo hành 24 tháng. Các lựa chọn khác trong tầm giá gồm Halio InfinityGlow Advanced (2.980.000–3.290.000 ₫) và Halio SilkGlow (4.390.000–4.690.000 ₫), giá CellphoneS và Phong Vũ ngày 17/12/2026; Lock&Lock ENC312IVY (3.390.000 ₫, Điện Máy Xanh) và Dr Glatt IPL Pro (3.500.000 ₫, drglatt.vn), giá ngày 21/10/2026."),
+          ("Thêm tiền từ Ice Cooling lên Nova P5 hay Trinity i15 Pro thì được gì?", "Nova P5 (2.550.000 ₫, thêm 1.000.000 ₫) có mặt sapphire 4–15°C, 22J, xung không giới hạn và app CTONE. Trinity i15 Pro (4.200.000 ₫, thêm 1.650.000 ₫ so với Nova P5) có mặt sapphire 16,6 cm² lạnh 2°C, 27J, chế độ PHR cho lông cứng và Auto Glide triệt toàn thân khoảng 10 phút. Cả ba máy dùng cho toàn thân, mặt, nách và bikini, bảo hành 24 tháng."),
+          ("Giá máy URMINE trong bài là giá gì?", "Là giá niêm yết đang khuyến mãi trên urmine.shop ngày 18/10/2026: Ice Cooling 1.550.000 ₫ (giá gốc 3.000.000 ₫), Nova P5 2.550.000 ₫ (giá gốc 6.000.000 ₫), Trinity i15 Pro 4.200.000 ₫ (giá gốc 8.800.000 ₫). Giá trên Shopee Mall và TikTok Shop có thể khác theo chương trình; hãy kiểm tra trước khi mua."),
           ("Máy triệt lông giá rẻ có hiệu quả không?", "Máy giá thấp vẫn có thể hiệu quả với tay chân nếu lông sẫm màu hơn da và triệt đều đặn. Khác biệt thường nằm ở năng lượng, làm lạnh, vùng dùng được, kiểm nghiệm và bảo hành."),
           ("Vì sao bài viết không xếp hạng các thương hiệu?", "Bài viết do URMINE biên soạn. Để công bằng, chúng tôi chỉ liệt kê giá và thông số từ nguồn công khai có ghi ngày, không tự chấm điểm máy của hãng khác."),
           ("Mua máy URMINE chính hãng ở đâu?", "Tại urmine.shop, Shopee Mall URMINE.VN và TikTok Shop URMINE VN STORE. Máy được bảo hành 24 tháng.")])
 
-def rating_cell(key):
-    a, n = rating_total(key)
-    return f"{vnum(a, 2)}/5 ({vnum(n)} đánh giá)"
 
 
 page(path="/guides/may-triet-long-ipl-tot-nhat-2026/", crumb="Máy triệt lông IPL đáng mua 2026", parent=("/guides/", "Hướng dẫn"), eyebrow="Danh sách 2026", schema="Article", published="2026-10-21",
