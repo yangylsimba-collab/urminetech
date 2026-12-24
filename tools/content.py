@@ -9,7 +9,7 @@ INSTAGRAM = "https://www.instagram.com/urminevn.store/"
 YOUTUBE = "https://www.youtube.com/@urminevietnam"
 THREADS = "https://www.threads.com/@urminevn.store"
 EMAIL = "jlmcompany2024@gmail.com"
-UPDATED = "2026-12-22"
+UPDATED = "2026-12-24"
 SALLOOT_PR = "https://www.prnewswire.com/news-releases/salloot-trinity-i15-pro-high-end-salon-grade-dual-light-ipl-hair-removal-device-for-at-home-use-302407890.html"
 SALLOOT_TB = "https://www.testberichte.de/p/salloot-tests/trinity-i15-pro-testbericht.html"
 SALLOOT_MP = "https://manuals.plus/asin/B0DL9FLMH1"
@@ -74,6 +74,11 @@ def rating_table(key):
                  + "".join(f'<td class="num">{vnum(k)}</td>' for k in c) + "</tr>")
     return ('<div class="table-scroll"><table><thead><tr><th>Sàn</th><th>Số đánh giá</th><th>Điểm trung bình</th>'
             '<th>5★</th><th>4★</th><th>3★</th><th>2★</th><th>1★</th></tr></thead><tbody>' + rows + "</tbody></table></div>")
+
+
+def rating_cell(key):
+    a, n = rating_total(key)
+    return f"{vnum(a, 2)}/5 ({vnum(n)} đánh giá)"
 
 
 def rating_ld(key):
@@ -740,36 +745,55 @@ page(path="/compare/trinity-i15-pro-vs-entry-ipl/", crumb="Trinity i15 Pro và I
            '<tr><td>Số xung</td><td class="col-hero">Không giới hạn</td><td class="num">999.900</td></tr>'
            '</tbody></table></div>', STORES_VI])
 
-page(path="/compare/urmine-vs-ulike-air-10/", crumb="URMINE và Ulike Air 10", parent=("/compare/", "So sánh"), eyebrow="So sánh", schema="Article",
-     title="URMINE Trinity i15 Pro và Ulike Air 10: so sánh máy triệt lông IPL",
-     desc="So sánh URMINE Trinity i15 Pro (27J, sapphire 2°C, PHR, bảo hành 24 tháng tại Việt Nam) với Ulike Air 10 (sapphire 18°C, chế độ SHR và AutoGlide) theo số liệu công bố, có ghi nguồn và ngày.",
+page(path="/compare/urmine-vs-ulike-air-10/", crumb="URMINE và Ulike Air 10", parent=("/compare/", "So sánh"), eyebrow="So sánh", schema="Article", published="2026-10-19",
+     title="URMINE Trinity i15 Pro hay Ulike Air 10: máy triệt lông IPL nào hợp với bạn?",
+     desc=f"So sánh URMINE Trinity i15 Pro (DT015 Pro, 27J, sapphire 2°C, 4.200.000 ₫, bảo hành 24 tháng, {rating_cell('trinity')}) với Ulike Air 10 (sapphire 18°C, SHR, AutoGlide, 279–349 USD tại Mỹ) theo số liệu công bố, có nguồn và ngày.",
      h1="URMINE Trinity i15 Pro và Ulike Air 10",
-     answer="Cả hai đều là máy IPL đèn kép có làm lạnh sapphire và chế độ lướt tự động. Trinity i15 Pro công bố nhiệt độ mặt lạnh 2°C, chế độ PHR 4 xung, app CTONE, giá 4.200.000 ₫ và bảo hành 24 tháng tại Việt Nam. Ulike Air 10 công bố mặt lạnh 18°C, chế độ SHR và AutoGlide, là thương hiệu toàn cầu có nhiều đánh giá quốc tế. Hãy chọn theo giá thực tế tại Việt Nam, vùng cần triệt và kênh bảo hành.",
-     body=[sec("Cách chúng tôi so sánh", "<p>Trang này chỉ dùng số liệu do hãng công bố hoặc từ bài đánh giá có thể kiểm tra. Số liệu URMINE lấy từ <a href=\"https://urmine.shop\">urmine.shop</a> (18/10/2026). Số liệu Ulike Air 10 lấy từ trang sản phẩm chính thức <a href=\"https://uk.ulike.com/products/ulike-air-10-ipl-hair-removal\">uk.ulike.com</a> (truy cập 19/10/2026) và bài đánh giá của <a href=\"https://www.tomsguide.com/home/ulike-air-10-review\">Tom's Guide</a> (30/04/2026). Chúng tôi không tự đo đạc thiết bị Ulike. Thông số có thể thay đổi theo phiên bản và thị trường.</p>"),
+     answer=("Nếu bạn mua ở Việt Nam và muốn mặt lạnh sâu, giá thấp hơn và bảo hành qua kênh chính thức trong nước, URMINE Trinity i15 Pro hợp hơn; "
+             "nếu bạn ưu tiên thương hiệu quốc tế có nhiều bài đánh giá độc lập và chấp nhận mua qua nhà phân phối hoặc hàng xách tay, Ulike Air 10 là lựa chọn quen thuộc. "
+             f"Trinity i15 Pro (model DT015 Pro) công bố mặt sapphire 2°C, 27J, chế độ PHR 4 xung, giá 4.200.000 ₫, bảo hành 24 tháng, được khách mua chấm {rating_cell('trinity')} trên Shopee và TikTok Shop ({RATINGS_DATE}). "
+             "Ulike Air 10 công bố nhiệt độ tiếp xúc khoảng 18°C (65°F), 26J cho mỗi chùm 4 xung ở chế độ SHR, bảo hành 2 năm, giá 349 USD, đang giảm còn 279 USD trên ulike.com (24/12/2026). "
+             "Cả hai đều là IPL đèn kép, có chế độ lướt tự động và chỉ hiệu quả khi lông sẫm màu hơn da."),
+     body=[sec("Cách chúng tôi so sánh", "<p>Trang này do URMINE biên soạn, vì vậy chúng tôi chỉ dùng số liệu do hãng công bố hoặc từ nguồn có thể kiểm tra, ghi rõ nguồn và ngày, và không chấm điểm sản phẩm của hãng khác. "
+               "Số liệu URMINE lấy từ <a href=\"https://urmine.shop\">urmine.shop</a> (18/10/2026) và <a href=\"/compliance/\">hồ sơ kiểm nghiệm</a>. "
+               "Số liệu Ulike Air 10 lấy từ trang sản phẩm chính thức <a href=\"https://ulike.com/products/sapphire-air-10-ipl-hair-removal\">ulike.com</a> (truy cập 24/12/2026), "
+               "<a href=\"https://uk.ulike.com/products/ulike-air-10-ipl-hair-removal\">uk.ulike.com</a> (truy cập 19/10/2026) và bài đánh giá của <a href=\"https://www.tomsguide.com/home/ulike-air-10-review\">Tom's Guide</a> (30/04/2026). "
+               "Chúng tôi không tự đo đạc thiết bị Ulike. Thông số và giá có thể thay đổi theo phiên bản, thị trường và đợt khuyến mãi.</p>"),
            '<div class="table-scroll"><table><thead><tr><th>Tiêu chí</th><th class="col-hero">URMINE Trinity i15 Pro</th><th>Ulike Air 10</th></tr></thead><tbody>'
-           '<tr><td>Công nghệ</td><td class="col-hero">IPL đèn kép + PHR 4 xung</td><td>IPL, chế độ SHR cho lông cứng (nguồn: uk.ulike.com, 19/10/2026)</td></tr>'
-           '<tr><td>Năng lượng công bố</td><td class="col-hero num">27J (tối đa), 100W</td><td>"26J mỗi giây" ở chế độ SHR (uk.ulike.com). Đơn vị công bố khác nhau nên không so sánh trực tiếp được.</td></tr>'
-           '<tr><td>Làm lạnh</td><td class="col-hero">Sapphire 16,6 cm², 2°C, duy trì đến 60 phút</td><td>Sapphire Ice Cooling, nhiệt độ tiếp xúc 18°C (uk.ulike.com)</td></tr>'
-           '<tr><td>Chế độ lướt nhanh</td><td class="col-hero">Auto Glide 0,15 giây/xung, toàn thân khoảng 10 phút</td><td>AutoGlide; không dùng đồng thời với SHR (uk.ulike.com)</td></tr>'
-           '<tr><td>Bước sóng</td><td class="col-hero">560–1200 nm</td><td>Không ghi trên trang sản phẩm (uk.ulike.com)</td></tr>'
+           '<tr><td>Mã model</td><td class="col-hero">DT015 Pro</td><td>Air 10</td></tr>'
+           '<tr><td>Công nghệ</td><td class="col-hero">IPL đèn kép + PHR 4 xung</td><td>IPL đèn kép (Dual Lights), chế độ SHR \"4 flashes per second\" (ulike.com, 24/12/2026)</td></tr>'
+           '<tr><td>Năng lượng công bố</td><td class="col-hero num">27J (tối đa), 100W</td><td>\"26J per 4-pulse burst\" ở chế độ SHR (ulike.com, 24/12/2026); trang Anh từng ghi \"26J per second\" (uk.ulike.com, 19/10/2026). Cách công bố khác nhau nên không so sánh trực tiếp được.</td></tr>'
+           '<tr><td>Làm lạnh</td><td class="col-hero">Sapphire 16,6 cm², 2°C, duy trì đến 60 phút</td><td>Sapphire Ice Cooling, nhiệt độ tiếp xúc 65°F, khoảng 18°C (ulike.com 24/12/2026; uk.ulike.com 19/10/2026 ghi 18°C)</td></tr>'
+           '<tr><td>Chế độ lướt nhanh</td><td class="col-hero">Auto Glide 0,15 giây/xung, toàn thân khoảng 10 phút</td><td>AutoGlide; chế độ nhanh \"flashing every 0.5 seconds\"; hãng ghi \"10-minute full-body sessions\" (ulike.com, 24/12/2026)</td></tr>'
+           '<tr><td>Bước sóng</td><td class="col-hero">560–1200 nm</td><td>Không ghi trên trang sản phẩm</td></tr>'
            '<tr><td>App</td><td class="col-hero">CTONE qua Bluetooth</td><td>Không ghi trên trang sản phẩm</td></tr>'
-           '<tr><td>Bảo hành</td><td class="col-hero">24 tháng tại Việt Nam, kích hoạt qua Zalo</td><td>2 năm, có thể gia hạn lên 5 năm khi đăng ký Ulike Care (Tom\'s Guide, 30/04/2026). Điều kiện tại Việt Nam tùy nhà phân phối.</td></tr>'
-           '<tr><td>Cam kết kết quả</td><td class="col-hero">Hoàn tiền nếu dùng đúng hướng dẫn 30 ngày không hiệu quả</td><td>"100-Day Money Back" tại Anh (uk.ulike.com)</td></tr>'
-           '<tr><td>Giá</td><td class="col-hero num">4.200.000 ₫ (giá gốc 8.800.000 ₫)</td><td>£399,99 giá niêm yết tại Anh (uk.ulike.com, 19/10/2026); 349 USD trên Amazon Mỹ (Tom\'s Guide, 30/04/2026). Chưa xác minh được giá chính hãng tại Việt Nam.</td></tr>'
-           '<tr><td>Kiểm nghiệm công bố</td><td class="col-hero">IEC 60601-1/62471 (DE25040077/080), ISO 10993, FCC ID 2BNHB-DT015PRO, RED/UKCA</td><td>Xem trên trang chính thức của Ulike</td></tr>'
+           '<tr><td>Bảo hành</td><td class="col-hero">24 tháng tại Việt Nam, kích hoạt qua Zalo</td><td>\"2-Year Warranty\" (ulike.com, 24/12/2026); có thể gia hạn lên 5 năm khi đăng ký Ulike Care (Tom\'s Guide, 30/04/2026). Điều kiện tại Việt Nam tùy nơi bán.</td></tr>'
+           '<tr><td>Cam kết kết quả</td><td class="col-hero">Hoàn tiền nếu dùng đúng hướng dẫn 30 ngày không hiệu quả</td><td>\"100-Day Guarantee\" hoàn tiền (ulike.com, 24/12/2026), áp dụng theo chính sách từng thị trường</td></tr>'
+           '<tr><td>Giá</td><td class="col-hero num">4.200.000 ₫ (giá gốc 8.800.000 ₫)</td><td>349 USD, đang giảm còn 279 USD trên ulike.com (24/12/2026); £399,99 tại Anh (uk.ulike.com, 19/10/2026). Chưa xác minh được giá Air 10 chính hãng tại Việt Nam.</td></tr>'
+           f'<tr><td>Đánh giá khách mua tại Việt Nam</td><td class="col-hero">{rating_cell("trinity")}, Shopee + TikTok Shop, {RATINGS_DATE}, gồm cả đánh giá thấp (<a href="/reviews/">xem</a>)</td><td>Chưa có số liệu tổng hợp tại Việt Nam mà chúng tôi kiểm tra được</td></tr>'
+           '<tr><td>Hồ sơ công bố</td><td class="col-hero">Công bố TTBYT loại B số 260000409/PCBB-HCM; nhãn hiệu tại Việt Nam GCN 628120; IEC 60601-1/62471 (DE25040077/080), ISO 10993, FCC ID 2BNHB-DT015PRO, RED/UKCA (<a href="/compliance/">chi tiết</a>)</td><td>Hãng ghi \"FDA-Cleared\" và chứng nhận Skin Health Alliance (ulike.com, 24/12/2026)</td></tr>'
            '</tbody></table></div>',
-           sec("Nên chọn máy nào", """<ul>
-<li><strong>Chọn URMINE Trinity i15 Pro</strong> nếu bạn ở Việt Nam, muốn mặt lạnh sâu (2°C) cho bikini và nách, cần chế độ PHR cho lông cứng, theo dõi lịch triệt bằng app CTONE và muốn bảo hành, hỗ trợ tiếng Việt qua Shopee Mall, TikTok Shop hoặc urmine.shop.</li>
-<li><strong>Chọn Ulike Air 10</strong> nếu bạn ưu tiên thương hiệu quốc tế có nhiều bài đánh giá tiếng Anh và mua được qua nhà phân phối chính hãng tại Việt Nam với bảo hành rõ ràng.</li>
-<li><strong>Với cả hai:</strong> IPL hiệu quả nhất khi lông sẫm hơn da; không phù hợp với da rất đậm hoặc lông vàng nhạt, bạc, trắng (Tom's Guide cũng ghi nhận giới hạn này với Air 10).</li>
+           sec("Khác nhau ở điểm nào", """<ul>
+<li><strong>Làm lạnh:</strong> đây là khác biệt rõ nhất theo số liệu công bố. Trinity i15 Pro ghi mặt sapphire 2°C, Ulike Air 10 ghi khoảng 18°C. Mặt lạnh hơn giúp giảm cảm giác nóng ở vùng nhạy cảm như nách và bikini; mức độ cảm nhận tùy từng người.</li>
+<li><strong>Năng lượng:</strong> URMINE ghi tối đa 27J, Ulike ghi 26J cho mỗi chùm 4 xung. Hai hãng không công bố theo cùng một cách, nên con số J không cho biết máy nào triệt nhanh hơn.</li>
+<li><strong>Giá và kênh mua tại Việt Nam:</strong> Trinity i15 Pro bán qua urmine.shop, Shopee Mall URMINE.VN và TikTok Shop URMINE VN STORE với giá 4.200.000 ₫ (giá khuyến mãi; giá gốc 8.800.000 ₫). Với Ulike Air 10, chúng tôi chưa tìm được kênh phân phối chính hãng tại Việt Nam có thể kiểm tra; giá 279 USD (khoảng hơn 7 triệu đồng trước thuế và phí vận chuyển) là giá tại Mỹ.</li>
+<li><strong>Độ phổ biến và đánh giá độc lập:</strong> Ulike có nhiều bài đánh giá quốc tế (Tom's Guide và các báo tiếng Anh). URMINE là thương hiệu mới tại Việt Nam, đánh giá tiếng Việt độc lập còn ít; cùng sản phẩm này đang bán ở châu Âu và Mỹ dưới tên Salloot (<a href="/products/trinity-i15-pro/#urmine-va-salloot">xem nguồn</a>).</li>
 </ul>"""),
+           sec("Nên chọn máy nào", """<ul>
+<li><strong>Chọn URMINE Trinity i15 Pro</strong> nếu bạn ở Việt Nam, muốn mặt lạnh sâu cho bikini và nách, cần chế độ PHR cho lông cứng, theo dõi lịch triệt bằng app CTONE và muốn bảo hành, hỗ trợ tiếng Việt qua kênh chính thức.</li>
+<li><strong>Chọn Ulike Air 10</strong> nếu bạn ưu tiên thương hiệu quốc tế có nhiều bài đánh giá tiếng Anh, có người mua giúp hoặc nhà phân phối với bảo hành rõ ràng, và ngân sách cao hơn.</li>
+<li><strong>Chưa nên chọn máy nào trong hai máy</strong> nếu bạn chỉ triệt nách (đi spa theo gói có thể rẻ hơn, xem <a href="/compare/ipl-tai-nha-vs-spa/">IPL tại nhà hay đi spa</a>), ngân sách dưới 3 triệu (xem <a href="/guides/may-triet-long-ipl-theo-ngan-sach-2026/">chọn máy theo ngân sách</a>), hoặc lông vàng nhạt, bạc, trắng, da rất đậm (IPL đáp ứng kém; Tom's Guide cũng ghi nhận giới hạn này với Air 10).</li>
+</ul>
+<p>Muốn xem thêm lựa chọn: <a href="/guides/may-triet-long-ipl-tot-nhat-2026/">máy triệt lông IPL đáng mua 2026</a>, <a href="/guides/urmine-may-triet-long-co-tot-khong/">máy triệt lông URMINE có tốt không</a>, <a href="/products/trinity-i15-pro/">thông số đầy đủ Trinity i15 Pro</a>.</p>"""),
            sec("Lịch triệt với Trinity i15 Pro", ROUTINE_VI),
            STORES_VI],
-     faq=[("URMINE và Ulike Air 10 máy nào lạnh hơn?", "Theo số liệu hãng công bố, URMINE Trinity i15 Pro làm lạnh mặt sapphire tới 2°C, còn Ulike Air 10 công bố nhiệt độ tiếp xúc 18°C (uk.ulike.com, truy cập 19/10/2026)."),
-          ("Năng lượng 27J của URMINE có mạnh hơn 26J của Ulike không?", "Không thể kết luận trực tiếp. URMINE công bố năng lượng tối đa 27J, còn Ulike công bố \"26J mỗi giây\" ở chế độ SHR. Hai cách đo khác nhau. Hãy xem thêm làm lạnh, chế độ và bảo hành."),
-          ("Ulike Air 10 giá bao nhiêu ở Việt Nam?", "Chúng tôi chưa xác minh được giá chính hãng tại Việt Nam. Giá niêm yết tại Anh là £399,99 (uk.ulike.com, 19/10/2026). Hãy kiểm tra giá và chế độ bảo hành của nhà phân phối chính hãng trước khi mua."),
+     faq=[("URMINE Trinity i15 Pro và Ulike Air 10 nên mua máy nào?", "Nếu bạn ở Việt Nam và muốn mặt lạnh sâu (2°C), giá 4.200.000 ₫ và bảo hành 24 tháng qua kênh chính thức trong nước, chọn Trinity i15 Pro. Nếu bạn ưu tiên thương hiệu quốc tế nhiều đánh giá và mua được Air 10 với bảo hành rõ ràng, chọn Ulike. Cả hai chỉ hiệu quả khi lông sẫm màu hơn da."),
+          ("URMINE và Ulike Air 10 máy nào lạnh hơn?", "Theo số liệu hãng công bố, URMINE Trinity i15 Pro làm lạnh mặt sapphire tới 2°C, còn Ulike Air 10 công bố nhiệt độ tiếp xúc 65°F, khoảng 18°C (ulike.com, truy cập 24/12/2026)."),
+          ("Năng lượng 27J của URMINE có mạnh hơn 26J của Ulike không?", "Không thể kết luận trực tiếp. URMINE công bố năng lượng tối đa 27J, còn Ulike công bố \"26J per 4-pulse burst\" (26J cho mỗi chùm 4 xung) ở chế độ SHR (ulike.com, 24/12/2026). Hai cách công bố khác nhau. Hãy xem thêm làm lạnh, chế độ và bảo hành."),
+          ("Ulike Air 10 giá bao nhiêu?", "Trên ulike.com (Mỹ) giá niêm yết 349 USD, đang giảm còn 279 USD (24/12/2026); tại Anh £399,99 (uk.ulike.com, 19/10/2026). Chúng tôi chưa xác minh được giá Air 10 chính hãng tại Việt Nam, hãy kiểm tra nhà phân phối và chế độ bảo hành trước khi mua."),
+          ("Trinity i15 Pro được khách mua đánh giá thế nào?", f"Trên Shopee Mall URMINE.VN và TikTok Shop URMINE VN STORE, Trinity i15 Pro được chấm {rating_cell('trinity')} (đọc ngày {RATINGS_DATE}, gồm cả đánh giá thấp). Phàn nàn thường gặp là kết quả đến chậm sau 3–4 tuần đầu và máy nóng khi dùng lâu. Xem trang đánh giá khách mua."),
           ("Trinity i15 Pro bảo hành bao lâu?", "24 tháng khi mua qua kênh chính thức (urmine.shop, Shopee Mall URMINE.VN, TikTok Shop URMINE VN STORE), kèm chương trình hoàn tiền nếu dùng đúng hướng dẫn 30 ngày không hiệu quả."),
-          ("Bao lâu triệt một lần?", "Với URMINE: 3–4 lần mỗi tuần trong 4 tuần đầu, sau đó duy trì theo tình trạng lông.")])
+          ("Bao lâu triệt một lần?", "Với URMINE: 3–4 lần mỗi tuần trong 4 tuần đầu, sau đó duy trì theo tình trạng lông. Ulike có hướng dẫn riêng của hãng.")])
 
 page(path="/compare/urmine-vs-braun-silk-expert-pro-5/", crumb="URMINE và Braun Silk-expert Pro 5", parent=("/compare/", "So sánh"), eyebrow="So sánh", schema="Article",
      title="URMINE Trinity i15 Pro và Braun Silk-expert Pro 5: so sánh máy triệt lông IPL",
@@ -915,9 +939,6 @@ page(path="/compare/ipl-tai-nha-vs-spa/", crumb="IPL tại nhà và đi spa", pa
 PV_CAT = '<a href="https://phongvu.vn/c/may-triet-long">Phong Vũ</a>'
 CPS_CAT = '<a href="https://cellphones.com.vn/nha-thong-minh/suc-khoe-lam-dep/may-triet-long.html">CellphoneS</a>'
 DMX = '<a href="https://www.dienmayxanh.com/may-triet-long">Điện Máy Xanh</a>'
-def rating_cell(key):
-    a, n = rating_total(key)
-    return f"{vnum(a, 2)}/5 ({vnum(n)} đánh giá)"
 
 
 page(path="/guides/may-triet-long-ipl-theo-ngan-sach-2026/", crumb="Chọn máy theo ngân sách 2026", parent=("/guides/", "Hướng dẫn"), eyebrow="Hướng dẫn chọn mua", schema="Article", published="2026-10-21",
@@ -1007,7 +1028,7 @@ page(path="/guides/may-triet-long-ipl-tot-nhat-2026/", crumb="Máy triệt lông
            '<tr><td>Halio SilkGlow</td><td class="num">4.390.000 ₫ (CellphoneS); 4.690.000 ₫ (Phong Vũ)</td><td>24J (sách hướng dẫn), 5 mức</td><td>Sapphire 10°C</td><td>Không giới hạn</td><td>Giá: 17/12/2026; <a href="https://cdn.tgdd.vn/Products/PDF/3/358312/HDSD/sapphire-halio-silk-glow-ipl.pdf">sách hướng dẫn</a>, 28/10/2026</td></tr>'
            '<tr><td>Dr Glatt IPL Pro</td><td class="num">3.500.000 ₫</td><td>Không ghi số Joule; 9 mức</td><td>Ice-Cool, vùng da khoảng 10°C</td><td>Khoảng 1 triệu</td><td>drglatt.vn, 21/10/2026; meta.vn ghi “hàng dừng bán” ngày 28/10/2026</td></tr>'
            '<tr><td>Braun Silk-expert Pro 5</td><td>Chưa xác minh giá chính hãng tại Việt Nam; £610 tại Anh (PL5137)</td><td>Không ghi số Joule; 10 mức, SensoAdapt</td><td>Không ghi</td><td>400.000</td><td>uk.braun.com, braunshop.co.uk, 20/10/2026</td></tr>'
-           '<tr><td>Ulike Air 10</td><td>Chưa xác minh giá chính hãng tại Việt Nam; £399,99 tại Anh</td><td>Hãng ghi 26J mỗi giây ở chế độ SHR, không so trực tiếp với số J mỗi xung</td><td>Sapphire 18°C</td><td>Xem tài liệu của hãng</td><td>uk.ulike.com, 19/10/2026</td></tr>'
+           '<tr><td>Ulike Air 10</td><td>Chưa xác minh giá chính hãng tại Việt Nam; 279 USD (giảm từ 349 USD) tại Mỹ, £399,99 tại Anh</td><td>Hãng ghi 26J mỗi chùm 4 xung ở chế độ SHR, không so trực tiếp với số J của máy khác</td><td>Sapphire khoảng 18°C</td><td>Không ghi</td><td>uk.ulike.com 19/10/2026; ulike.com 24/12/2026</td></tr>'
            '</tbody></table></div>',
            sec("Khách mua chấm máy URMINE bao nhiêu điểm", f"""<p>Tính đến {RATINGS_DATE}, cộng Shopee Mall và TikTok Shop chính thức, gồm cả đánh giá thấp:</p>
 <ul>
