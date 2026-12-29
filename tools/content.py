@@ -9,7 +9,7 @@ INSTAGRAM = "https://www.instagram.com/urminevn.store/"
 YOUTUBE = "https://www.youtube.com/@urminevietnam"
 THREADS = "https://www.threads.com/@urminevn.store"
 EMAIL = "jlmcompany2024@gmail.com"
-UPDATED = "2026-12-24"
+UPDATED = "2026-12-29"
 SALLOOT_PR = "https://www.prnewswire.com/news-releases/salloot-trinity-i15-pro-high-end-salon-grade-dual-light-ipl-hair-removal-device-for-at-home-use-302407890.html"
 SALLOOT_TB = "https://www.testberichte.de/p/salloot-tests/trinity-i15-pro-testbericht.html"
 SALLOOT_MP = "https://manuals.plus/asin/B0DL9FLMH1"
@@ -105,7 +105,7 @@ TRINITY_SPECS = [
 NOVA_SPECS = [
     ("Tên", "URMINE Nova P5"), ("Mã model", "CTU05"), ("Giá niêm yết", "2.550.000 ₫ (giá gốc 6.000.000 ₫)"),
     ("Năng lượng tối đa", "22J"), ("Công suất", "78W"), ("Công nghệ", "IPL tia kép"),
-    ("Làm lạnh", "Sapphire 4–15°C"), ("Vùng triệt", "Body, bikini, mặt"),
+    ("Làm lạnh", "Sapphire 4–15°C"), ("Vùng triệt", "Toàn thân, gồm mặt, nách và bikini (tránh quanh mắt, lông mày, môi đỏ)"),
     ("Bước sóng", "560–1200 nm"), ("Số xung", "Không giới hạn"), ("App", "CTONE"),
     ("Trọng lượng", "188 g"), ("Điện áp", "100–240V"), ("Màu", "Tím, xanh, đen"), ("Bảo hành", "24 tháng"),
 ]
@@ -208,7 +208,7 @@ page(path="/products/", crumb="Sản phẩm", eyebrow="Sản phẩm",
      answer="Trinity i15 Pro (4.200.000 ₫, 27J, sapphire 2°C) cho bikini, nách và lông cứng; Nova P5 (2.550.000 ₫, 22J) cho toàn thân với ngân sách vừa phải; Ice Cooling (1.550.000 ₫, 19,8J, làm lạnh kim loại 5–15°C) cho người mới bắt đầu với ngân sách thấp nhất. Cả ba dòng đều dùng cho toàn thân, mặt, nách và bikini.",
      body=[
          cards([("Cao cấp · 4.200.000 ₫", "Trinity i15 Pro", "27J, đèn kép + PHR 4 xung, sapphire 16,6 cm² lạnh 2°C, Auto Glide, app CTONE", "/products/trinity-i15-pro/"),
-                ("Tối ưu · 2.550.000 ₫", "Nova P5", "22J, IPL tia kép, sapphire 4°C, dùng cho body, bikini và mặt, app CTONE", "/products/nova-p5/"),
+                ("Tối ưu · 2.550.000 ₫", "Nova P5", "22J, IPL tia kép, sapphire 4–15°C, dùng cho toàn thân, mặt, nách và bikini, app CTONE", "/products/nova-p5/"),
                 ("Cơ bản · 1.550.000 ₫", "Ice Cooling", "19,8J, làm lạnh kim loại 5°C, 999.900 xung, dùng cho toàn thân, mặt, nách và bikini", "/products/ice-cooling/")]),
          sec("Nên chọn máy nào", """
 <ul>
@@ -290,23 +290,48 @@ page(path="/products/trinity-i15-pro/", crumb="Trinity i15 Pro", parent=("/produ
           ("Trinity i15 Pro giá bao nhiêu?", "Giá niêm yết khuyến mãi 4.200.000 ₫ (giá gốc 8.800.000 ₫) trên urmine.shop ngày 18/10/2026.")])
 
 # ---------------- PRODUCT: NOVA ----------------
+NOVA_VS_VI = sec("So với Trinity i15 Pro và Ice Cooling", '<div class="table-scroll"><table><thead><tr><th>Tiêu chí</th><th class="col-hero">Nova P5</th><th>Trinity i15 Pro</th><th>Ice Cooling</th></tr></thead><tbody>'
+    '<tr><td>Mã model</td><td class="col-hero">CTU05</td><td>DT015 Pro</td><td>CT05</td></tr>'
+    '<tr><td>Giá niêm yết</td><td class="col-hero num">2.550.000 ₫</td><td class="num">4.200.000 ₫ (+1.650.000 ₫)</td><td class="num">1.550.000 ₫ (−1.000.000 ₫)</td></tr>'
+    '<tr><td>Năng lượng tối đa</td><td class="col-hero num">22J</td><td class="num">27J</td><td class="num">19,8J</td></tr>'
+    '<tr><td>Công suất</td><td class="col-hero num">78W</td><td class="num">100W</td><td class="num">35W</td></tr>'
+    '<tr><td>Công nghệ</td><td class="col-hero">IPL tia kép</td><td>IPL đèn kép + PHR 4 xung</td><td>IPL 1 tia đơn</td></tr>'
+    '<tr><td>Làm lạnh</td><td class="col-hero">Sapphire 4–15°C</td><td>Sapphire 16,6 cm², 2°C</td><td>Kim loại 5–15°C</td></tr>'
+    '<tr><td>Tốc độ</td><td class="col-hero">—</td><td>Auto Glide 0,15 giây/xung, toàn thân khoảng 10 phút</td><td>—</td></tr>'
+    '<tr><td>Số xung</td><td class="col-hero">Không giới hạn</td><td>Không giới hạn</td><td class="num">999.900</td></tr>'
+    '<tr><td>App CTONE</td><td class="col-hero">Có</td><td>Có</td><td>Chỉ bản Pro</td></tr>'
+    '<tr><td>Trọng lượng</td><td class="col-hero num">188 g</td><td>700 g (gồm hộp)</td><td class="num">298 g</td></tr>'
+    '<tr><td>Hồ sơ</td><td class="col-hero">Công bố TTBYT loại B tại Việt Nam</td><td>Công bố TTBYT loại B; báo cáo IEC 60601, IEC 62471, ISO 10993</td><td>Công bố TTBYT loại B; báo cáo IEC 60601, IEC 62471, ISO 10993</td></tr>'
+    '<tr><td>Điểm khách mua (' + RATINGS_DATE + ')</td>' + "".join(
+        f'<td class="{c}">{vnum(rating_total(k)[0], 2)}/5 ({vnum(rating_total(k)[1])})</td>' for k, c in (("nova", "col-hero num"), ("trinity", "num"), ("ice", "num"))) + '</tr>'
+    '</tbody></table></div>'
+    '<p>Cả ba dòng dùng cho toàn thân, gồm mặt, nách và bikini, bảo hành 24 tháng. Giá là giá niêm yết khuyến mãi trên urmine.shop ngày 18/10/2026; giá gốc lần lượt 6.000.000 ₫, 8.800.000 ₫ và 3.000.000 ₫. “—”: URMINE không công bố thông số này cho model đó.</p>'
+    '<p>So với thương hiệu khác: <a href="/compare/urmine-vs-halio-dr-glatt/">Halio và Dr Glatt</a> (cùng tầm giá) · <a href="/compare/urmine-vs-ulike-air-10/">Ulike Air 10</a> · <a href="/compare/urmine-vs-philips-lumea/">Philips Lumea</a> · <a href="/compare/urmine-vs-braun-silk-expert-pro-5/">Braun Silk-expert Pro 5</a>. Chọn theo số tiền: <a href="/guides/may-triet-long-ipl-theo-ngan-sach-2026/">máy triệt lông IPL theo ngân sách 2026</a> · <a href="/guides/may-triet-long-ipl-tot-nhat-2026/">máy triệt lông IPL đáng mua 2026</a>.</p>')
+
+NOVA_TESTS_VI = sec("Hồ sơ của Nova P5 (model CTU05)", """
+<p>Hồ sơ hiện có của Nova P5 là bản <strong>công bố tiêu chuẩn áp dụng trang thiết bị y tế loại B</strong> tại Sở Y tế TP. Hồ Chí Minh, số <strong>260000409/PCBB-HCM</strong> (09/02/2026, cùng số với Trinity i15 Pro), đơn vị công bố """ + VN_IMPORTER + """. URMINE hiện chưa công bố báo cáo thử nghiệm IEC hoặc ISO riêng cho model CTU05. Nếu bạn cần máy có báo cáo IEC 60601, IEC 62471 và ISO 10993, hãy xem <a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> (DT015 Pro) hoặc <a href="/products/ice-cooling/">Ice Cooling</a> (CT05). Tra cứu số công bố trên hệ thống quản lý trang thiết bị y tế của Bộ Y tế (dmec.moh.gov.vn). <a href="/compliance/#viet-nam">Xem hồ sơ tại Việt Nam</a>.</p>""")
+
 page(path="/products/nova-p5/", crumb="Nova P5", parent=("/products/", "Sản phẩm"), eyebrow="Sản phẩm tối ưu",
      specs=[x for x in NOVA_SPECS if x[0] not in ("Tên thương mại", "Tên", "Mã model", "Giá niêm yết")], schema="Product", product=dict(name="URMINE Nova P5", model="CTU05", price="2550000", url=SHOP + "/san-pham/nova-p5", image=None,
                                      alt=["Salloot Nova P5"], same=[SALLOOT_NOVA_PR, SALLOOT_NOVA_SHA],
-                                     desc="Máy triệt lông IPL tia kép 22J, sapphire 4°C, dùng cho body, bikini và mặt, app CTONE, bảo hành 24 tháng.", rating=rating_ld("nova")),
-     title="URMINE Nova P5: máy triệt lông IPL 22J, sapphire 4°C, giá 2.550.000 ₫",
-     desc="Thông số URMINE Nova P5: 22J, 78W, IPL tia kép, sapphire 4–15°C, triệt body, bikini và mặt, app CTONE, 3 màu. Giá 2.550.000 ₫, bảo hành 24 tháng.",
+                                     desc="Máy triệt lông IPL tia kép 22J, sapphire 4–15°C, dùng cho toàn thân gồm mặt, nách và bikini, app CTONE, bảo hành 24 tháng.", rating=rating_ld("nova")),
+     title="Máy triệt lông URMINE Nova P5 (CTU05): thông số, giá, đánh giá",
+     desc="Máy triệt lông IPL URMINE Nova P5: 22J, sapphire 4–15°C, nặng 188 g, giá 2.550.000 ₫. " + vnum(rating_total("nova")[0], 2) + "/5 từ " + vnum(rating_total("nova")[1]) + " đánh giá, công bố thiết bị y tế loại B, bảo hành 24 tháng.",
      h1="URMINE Nova P5",
-     answer="Nova P5 là máy triệt lông IPL tia kép 22J của URMINE, có mặt sapphire làm lạnh 4°C, dùng cho body, bikini và mặt, kết nối app CTONE. Giá 2.550.000 ₫, bảo hành 24 tháng, có 3 màu tím, xanh, đen. Trên Shopee và TikTok Shop chính thức, Nova P5 có " + vnum(rating_total("nova")[1]) + " đánh giá, điểm trung bình " + vnum(rating_total("nova")[0], 2) + "/5 (" + RATINGS_DATE + ").",
+     answer="URMINE Nova P5 (model CTU05) là máy triệt lông IPL tia kép dùng tại nhà, dòng tầm trung của URMINE, giá 2.550.000 ₫, bảo hành 24 tháng. Máy có năng lượng tối đa 22J, công suất 78W, mặt sapphire làm lạnh 4–15°C, số xung không giới hạn, nặng 188 g, kết nối app CTONE và dùng cho toàn thân, gồm mặt, nách và bikini. Máy hợp với người muốn có đầu làm lạnh sapphire với ngân sách khoảng 2,5 triệu đồng; người có lông rất cứng nên cân nhắc Trinity i15 Pro (27J, sapphire 2°C), còn ngân sách dưới 2 triệu đồng thì có Ice Cooling. Trên Shopee và TikTok Shop chính thức, Nova P5 có " + vnum(rating_total("nova")[1]) + " đánh giá, trung bình " + vnum(rating_total("nova")[0], 2) + "/5 (" + RATINGS_DATE + "), chưa có đánh giá 1–2 sao. Tại Việt Nam, máy đã công bố tiêu chuẩn áp dụng là thiết bị y tế loại B, số 260000409/PCBB-HCM. Tại châu Âu và Mỹ, cùng sản phẩm này đang bán với tên Salloot Nova P5.",
      body=[kv(NOVA_SPECS),
            sec("Nova P5 phù hợp với ai", """
 <ul>
-<li>Người muốn triệt toàn thân, gồm cả bikini và mặt, với ngân sách khoảng 2,5 triệu đồng.</li>
-<li>Người cần máy nhẹ (188 g), dễ cầm khi triệt lâu.</li>
-<li>Nếu chủ yếu triệt lông cứng vùng nách, bikini hoặc da nhạy nhiệt, hãy cân nhắc <a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> (27J, sapphire 2°C, PHR 4 xung).</li>
+<li><strong>Nên chọn</strong> nếu bạn muốn triệt toàn thân, gồm mặt, nách và bikini, cần mặt làm lạnh sapphire và có ngân sách khoảng 2,5 triệu đồng; hoặc cần máy nhẹ (188 g), dễ cầm khi triệt lâu.</li>
+<li><strong>Thêm 1.650.000 ₫ để lấy <a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></strong> nếu lông cứng, chủ yếu triệt nách và bikini, da nhạy với nhiệt hoặc muốn triệt toàn thân nhanh: 27J, sapphire 2°C, PHR 4 xung, Auto Glide, có báo cáo thử nghiệm IEC/ISO và chương trình 30 ngày.</li>
+<li><strong>Bớt 1.000.000 ₫ với <a href="/products/ice-cooling/">Ice Cooling</a></strong> nếu mới thử triệt lông tại nhà và lông không quá dày: 19,8J, làm lạnh kim loại 5–15°C, 999.900 xung.</li>
+<li><strong>Không nên mua</strong> nếu da rất đậm màu (không dùng IPL trên da này) hoặc lông vàng nhạt, đỏ, bạc, trắng (thường đáp ứng kém với IPL).</li>
+<li><strong>Cần kiên trì:</strong> lịch dùng là 3–4 lần mỗi tuần trong 4 tuần đầu; IPL làm lông thưa và mọc chậm dần, không hết lông sau vài lần.</li>
 </ul>"""),
+           NOVA_VS_VI,
+           sec("Cách dùng", ROUTINE_VI), sec("Không dùng khi", AVOID_VI),
            sec("Đánh giá của khách mua trên Shopee và TikTok Shop", rating_table("nova") + RATING_METHOD_VI +
-               '<p>Nova P5 bán sau hai dòng còn lại nên số đánh giá còn ít; trên Shopee chưa có đánh giá 1–2 sao. <a href="/reviews/">Xem đánh giá của khách mua các dòng máy URMINE</a>.</p>'),
+               '<p>Nova P5 bán sau hai dòng còn lại nên số đánh giá còn ít (' + vnum(rating_total("nova")[1]) + ' so với ' + vnum(rating_total("trinity")[1]) + ' của Trinity i15 Pro). Chưa có đánh giá 1–2 sao trên cả hai sàn; điểm trên TikTok Shop (' + vnum(_avg(RATINGS["nova"]["TikTok Shop"])[0], 2) + ') thấp hơn Shopee (' + vnum(_avg(RATINGS["nova"]["Shopee"])[0], 2) + '). Vì số đánh giá còn ít, hãy xem thêm nhận xét về các dòng máy URMINE khác: khách chấm thấp thường nói chưa thấy lông giảm rõ sau 3–4 tuần và máy ấm lên khi dùng lâu. <a href="/reviews/">Xem đánh giá tốt và chưa tốt của khách mua</a> · <a href="/guides/urmine-may-triet-long-co-tot-khong/">Máy triệt lông URMINE có tốt không?</a></p>'),
            sec("URMINE Nova P5 và Salloot Nova P5: cùng một sản phẩm", f"""
 <p><strong>URMINE Nova P5 (model CTU05) cũng đang được bán tại châu Âu và Mỹ dưới thương hiệu Salloot với tên “Salloot Nova P5”; từ năm 2027 sẽ thống nhất dùng thương hiệu URMINE.</strong></p>
 <p>Các tài liệu nước ngoài nhắc đến “Salloot Nova P5” là nói về cùng sản phẩm này, ví dụ:</p>
@@ -315,11 +340,16 @@ page(path="/products/nova-p5/", crumb="Nova P5", parent=("/products/", "Sản ph
 <li><a href="{SALLOOT_NOVA_SHA}">smarthomeassistent.de: bài thử nghiệm Salloot Nova P5</a> (tiếng Đức)</li>
 </ul>
 <p class="src">Liên kết kiểm tra ngày 07/12/2026. Giá, bảo hành 24 tháng và kênh bán chính hãng tại Việt Nam áp dụng theo thông tin URMINE trên trang này, không theo các trang nước ngoài.</p>""").replace('<div class="prose">', '<div class="prose" id="nova-p5-va-salloot">', 1),
-           vn_device_line("Nova P5 (model CTU05)", "260000409/PCBB-HCM"),
-           sec("Cách dùng", ROUTINE_VI), sec("Không dùng khi", AVOID_VI), STORES_VI],
-     faq=[("Nova P5 khác Trinity i15 Pro thế nào?", "Nova P5 có năng lượng 22J, sapphire 4°C, IPL tia kép. Trinity i15 Pro mạnh hơn với 27J, sapphire 16,6 cm² lạnh 2°C, thêm PHR 4 xung và Auto Glide."),
+           NOVA_TESTS_VI,
+           STORES_VI],
+     faq=[("URMINE Nova P5 là gì?", "URMINE Nova P5 là máy triệt lông IPL tia kép dùng tại nhà của thương hiệu URMINE, mã model CTU05, dòng tầm trung giữa Trinity i15 Pro và Ice Cooling. Máy có năng lượng tối đa 22J, mặt sapphire làm lạnh 4–15°C, nặng 188 g và kết nối app CTONE."),
+          ("Nova P5 giá bao nhiêu?", "Giá niêm yết khuyến mãi 2.550.000 ₫ (giá gốc 6.000.000 ₫) trên urmine.shop ngày 18/10/2026, bảo hành 24 tháng. Mua chính hãng tại urmine.shop, Shopee Mall URMINE.VN và TikTok Shop URMINE VN STORE."),
+          ("Nova P5 khác Trinity i15 Pro thế nào?", "Nova P5 có năng lượng 22J, IPL tia kép, sapphire 4–15°C, nặng 188 g, giá 2.550.000 ₫. Trinity i15 Pro giá 4.200.000 ₫, mạnh hơn với 27J, sapphire 16,6 cm² lạnh 2°C, thêm PHR 4 xung và Auto Glide (toàn thân khoảng 10 phút), có báo cáo thử nghiệm IEC/ISO và chương trình 30 ngày."),
+          ("Nên mua Nova P5 hay Ice Cooling?", "Chọn Nova P5 (2.550.000 ₫) nếu muốn năng lượng cao hơn (22J so với 19,8J), mặt làm lạnh sapphire và số xung không giới hạn. Chọn Ice Cooling (1.550.000 ₫) nếu ngân sách dưới 2 triệu đồng và lông không quá dày; Ice Cooling làm lạnh bằng kim loại 5–15°C, 999.900 xung, chỉ bản Pro có app CTONE. Cả hai dùng cho toàn thân, gồm mặt, nách và bikini."),
+          ("Nova P5 có an toàn không?", "Nova P5 (CTU05) đã công bố tiêu chuẩn áp dụng là trang thiết bị y tế loại B tại Sở Y tế TP.HCM, số 260000409/PCBB-HCM. URMINE hiện chưa công bố báo cáo thử nghiệm IEC/ISO riêng cho model này. Hãy bắt đầu ở mức thấp, đeo kính bảo hộ, không chiếu quanh mắt, lông mày, môi đỏ và không dùng khi đang mang thai hoặc cho con bú."),
           ("Salloot Nova P5 và URMINE Nova P5 có phải cùng một máy không?", "Đúng. URMINE Nova P5 (model CTU05) cũng đang được bán tại châu Âu và Mỹ dưới thương hiệu Salloot với tên “Salloot Nova P5”; từ năm 2027 sẽ thống nhất dùng thương hiệu URMINE. Tại Việt Nam, sản phẩm bán chính hãng mang tên URMINE với bảo hành 24 tháng."),
-          ("Nova P5 có triệt mặt được không?", "Có, Nova P5 dùng được cho body, bikini và vùng mặt phù hợp. Tránh vùng quanh mắt và lông mày.")])
+          ("Nova P5 có triệt mặt được không?", "Có. Nova P5 dùng cho toàn thân, gồm mặt, nách và bikini. Không chiếu vào hoặc quanh mắt, lông mày, môi đỏ, bên trong mũi và tai."),
+          ("Bao lâu thì thấy kết quả?", "Lịch dùng là 3–4 lần mỗi tuần trong 4 tuần đầu, sau đó triệt duy trì. IPL làm lông thưa và mọc chậm dần qua nhiều tuần; kết quả khác nhau tùy màu da, màu lông và mức độ đều đặn.")])
 
 # ---------------- PRODUCT: ICE ----------------
 page(path="/products/ice-cooling/", crumb="Ice Cooling", parent=("/products/", "Sản phẩm"), eyebrow="Sản phẩm cơ bản",
