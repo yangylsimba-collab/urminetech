@@ -9,7 +9,7 @@ INSTAGRAM = "https://www.instagram.com/urminevn.store/"
 YOUTUBE = "https://www.youtube.com/@urminevietnam"
 THREADS = "https://www.threads.com/@urminevn.store"
 EMAIL = "jlmcompany2024@gmail.com"
-UPDATED = "2026-12-29"
+UPDATED = "2026-12-31"
 SALLOOT_PR = "https://www.prnewswire.com/news-releases/salloot-trinity-i15-pro-high-end-salon-grade-dual-light-ipl-hair-removal-device-for-at-home-use-302407890.html"
 SALLOOT_TB = "https://www.testberichte.de/p/salloot-tests/trinity-i15-pro-testbericht.html"
 SALLOOT_MP = "https://manuals.plus/asin/B0DL9FLMH1"
@@ -209,7 +209,7 @@ page(path="/products/", crumb="Sản phẩm", eyebrow="Sản phẩm",
      body=[
          cards([("Cao cấp · 4.200.000 ₫", "Trinity i15 Pro", "27J, đèn kép + PHR 4 xung, sapphire 16,6 cm² lạnh 2°C, Auto Glide, app CTONE", "/products/trinity-i15-pro/"),
                 ("Tối ưu · 2.550.000 ₫", "Nova P5", "22J, IPL tia kép, sapphire 4–15°C, dùng cho toàn thân, mặt, nách và bikini, app CTONE", "/products/nova-p5/"),
-                ("Cơ bản · 1.550.000 ₫", "Ice Cooling", "19,8J, làm lạnh kim loại 5°C, 999.900 xung, dùng cho toàn thân, mặt, nách và bikini", "/products/ice-cooling/")]),
+                ("Cơ bản · 1.550.000 ₫", "Ice Cooling", "19,8J, làm lạnh kim loại 5–15°C, 999.900 xung, dùng cho toàn thân, mặt, nách và bikini", "/products/ice-cooling/")]),
          sec("Nên chọn máy nào", """
 <ul>
 <li><strong>Triệt bikini, nách, lông cứng hoặc da nhạy cảm với nhiệt:</strong> Trinity i15 Pro.</li>
@@ -352,31 +352,70 @@ page(path="/products/nova-p5/", crumb="Nova P5", parent=("/products/", "Sản ph
           ("Bao lâu thì thấy kết quả?", "Lịch dùng là 3–4 lần mỗi tuần trong 4 tuần đầu, sau đó triệt duy trì. IPL làm lông thưa và mọc chậm dần qua nhiều tuần; kết quả khác nhau tùy màu da, màu lông và mức độ đều đặn.")])
 
 # ---------------- PRODUCT: ICE ----------------
+ICE_VS_VI = sec("So với Nova P5 và Trinity i15 Pro", '<div class="table-scroll"><table><thead><tr><th>Tiêu chí</th><th class="col-hero">Ice Cooling</th><th>Nova P5</th><th>Trinity i15 Pro</th></tr></thead><tbody>'
+    '<tr><td>Mã model</td><td class="col-hero">CT05</td><td>CTU05</td><td>DT015 Pro</td></tr>'
+    '<tr><td>Giá niêm yết</td><td class="col-hero num">1.550.000 ₫</td><td class="num">2.550.000 ₫ (+1.000.000 ₫)</td><td class="num">4.200.000 ₫ (+2.650.000 ₫)</td></tr>'
+    '<tr><td>Năng lượng tối đa</td><td class="col-hero num">19,8J</td><td class="num">22J</td><td class="num">27J</td></tr>'
+    '<tr><td>Công suất</td><td class="col-hero num">35W</td><td class="num">78W</td><td class="num">100W</td></tr>'
+    '<tr><td>Công nghệ</td><td class="col-hero">IPL 1 tia đơn</td><td>IPL tia kép</td><td>IPL đèn kép + PHR 4 xung</td></tr>'
+    '<tr><td>Làm lạnh</td><td class="col-hero">Kim loại 5–15°C (không có mặt sapphire)</td><td>Sapphire 4–15°C</td><td>Sapphire 16,6 cm², 2°C</td></tr>'
+    '<tr><td>Tốc độ</td><td class="col-hero">—</td><td>—</td><td>Auto Glide 0,15 giây/xung, toàn thân khoảng 10 phút</td></tr>'
+    '<tr><td>Số xung</td><td class="col-hero num">999.900</td><td>Không giới hạn</td><td>Không giới hạn</td></tr>'
+    '<tr><td>App CTONE</td><td class="col-hero">Chỉ bản Pro</td><td>Có</td><td>Có</td></tr>'
+    '<tr><td>Trọng lượng</td><td class="col-hero num">298 g</td><td class="num">188 g</td><td>700 g (gồm hộp)</td></tr>'
+    '<tr><td>Hồ sơ</td><td class="col-hero">Công bố TTBYT loại B (260000410/PCBB-HCM); báo cáo IEC 60601, IEC 62471, ISO 10993</td><td>Công bố TTBYT loại B (260000409/PCBB-HCM)</td><td>Công bố TTBYT loại B (260000409/PCBB-HCM); báo cáo IEC 60601, IEC 62471, ISO 10993</td></tr>'
+    '<tr><td>Điểm khách mua (' + RATINGS_DATE + ')</td>' + "".join(
+        f'<td class="{c}">{vnum(rating_total(k)[0], 2)}/5 ({vnum(rating_total(k)[1])})</td>' for k, c in (("ice", "col-hero num"), ("nova", "num"), ("trinity", "num"))) + '</tr>'
+    '</tbody></table></div>'
+    '<p>Cả ba dòng dùng cho toàn thân, gồm mặt, nách và bikini. Giá là giá niêm yết khuyến mãi trên urmine.shop ngày 18/10/2026; giá gốc lần lượt 3.000.000 ₫, 6.000.000 ₫ và 8.800.000 ₫. “—”: URMINE không công bố thông số này cho model đó.</p>'
+    '<p>So với thương hiệu khác cùng tầm giá: <a href="/compare/urmine-vs-halio-dr-glatt/">Halio và Dr Glatt</a> · <a href="/compare/trinity-i15-pro-vs-entry-ipl/">máy IPL giá rẻ</a>. Chọn theo số tiền: <a href="/guides/may-triet-long-ipl-theo-ngan-sach-2026/">máy triệt lông IPL theo ngân sách 2026</a> · <a href="/guides/may-triet-long-ipl-tot-nhat-2026/">máy triệt lông IPL đáng mua 2026</a>. Chỉ triệt nách: xem <a href="/compare/ipl-tai-nha-vs-spa/">IPL tại nhà hay đi spa</a>.</p>')
+
+ICE_TESTS_VI = sec("Hồ sơ kiểm nghiệm (model CT05)", """
+<ul>
+<li><strong>An toàn điện và thiết bị dùng tại nhà:</strong> IEC 60601-1 (MDD01Q00081701), IEC 60601-1-11 (MDD01Q00081702), IEC 60601-2-83 cho thiết bị ánh sáng dùng tại nhà (MDD01Q00081703), Centre Testing International, 22/10/2024.</li>
+<li><strong>An toàn quang sinh học:</strong> IEC 62471 (EED31Q807356), Centre Testing International, 15/07/2024.</li>
+<li><strong>Tương thích sinh học:</strong> ISO 10993-5 độc tế bào không quá mức 2 (DE25070177E), ISO 10993-10 không gây mẫn cảm da (DE25040073E), ISO 10993-23 không ban đỏ, không phù nề (DE25040072E), STC Guangdong, 11/2025.</li>
+<li><strong>Thiết bị làm đẹp dùng ánh sáng cường độ cao:</strong> IEC 60335-2-113 (68.110.25.0159.01), TÜV SÜD thử nghiệm, 08/2025.</li>
+<li>Ngoài ra: EMC, FCC Part 15B, RoHS UK và REACH.</li>
+</ul>
+<p>Đây là báo cáo thử nghiệm về an toàn sản phẩm, không phải cam kết về kết quả triệt lông. <a href="/compliance/#ct05">Xem toàn bộ số báo cáo, đơn vị thử nghiệm và ngày cấp</a>.</p>""")
+
+_ICE_SH, _ICE_TT = _avg(RATINGS["ice"]["Shopee"]), _avg(RATINGS["ice"]["TikTok Shop"])
+
 page(path="/products/ice-cooling/", crumb="Ice Cooling", parent=("/products/", "Sản phẩm"), eyebrow="Sản phẩm cơ bản",
      specs=[x for x in ICE_SPECS if x[0] not in ("Tên thương mại", "Tên", "Mã model", "Giá niêm yết")], schema="Product", product=dict(name="URMINE Ice Cooling", model="CT05", price="1550000", url=SHOP + "/san-pham/ice-cooling", image=None,
-                                     desc="Máy triệt lông IPL cơ bản 19,8J (model CT05), làm lạnh kim loại 5°C, 999.900 xung, dùng cho toàn thân, mặt, nách và bikini, bảo hành 24 tháng.", rating=rating_ld("ice")),
-     title="URMINE Ice Cooling: máy triệt lông IPL cơ bản 19,8J, giá 1.550.000 ₫",
-     desc="Thông số URMINE Ice Cooling: 19,8J, 35W, làm lạnh kim loại 5–15°C, 999.900 xung, dùng cho toàn thân, mặt, nách và bikini, bản Pro kết nối app CTONE. Giá 1.550.000 ₫, bảo hành 24 tháng.",
+                                     desc="Máy triệt lông IPL cơ bản 19,8J (model CT05), làm lạnh kim loại 5–15°C, 999.900 xung, dùng cho toàn thân, mặt, nách và bikini, bảo hành 24 tháng.", rating=rating_ld("ice")),
+     title="Máy triệt lông URMINE Ice Cooling (CT05): thông số, giá, đánh giá",
+     desc="Máy triệt lông IPL URMINE Ice Cooling: 19,8J, làm lạnh kim loại 5–15°C, 999.900 xung, giá 1.550.000 ₫. " + vnum(rating_total("ice")[0], 2) + "/5 từ " + vnum(rating_total("ice")[1]) + " đánh giá, công bố thiết bị y tế loại B, có báo cáo IEC 60601 và ISO 10993.",
      h1="URMINE Ice Cooling",
-     answer="Ice Cooling là dòng máy triệt lông IPL cơ bản của URMINE cho người mới bắt đầu: 19,8J, làm lạnh kim loại 5°C, 999.900 xung, dùng cho toàn thân, mặt, nách và bikini. Giá 1.550.000 ₫, bảo hành 24 tháng. Trên Shopee và TikTok Shop chính thức, Ice Cooling có " + vnum(rating_total("ice")[1]) + " đánh giá, điểm trung bình " + vnum(rating_total("ice")[0], 2) + "/5 (" + RATINGS_DATE + ").",
+     answer="URMINE Ice Cooling (model CT05) là máy triệt lông IPL dùng tại nhà, dòng cơ bản và rẻ nhất của URMINE, giá 1.550.000 ₫, bảo hành 24 tháng. Máy có năng lượng tối đa 19,8J, công suất 35W, IPL 1 tia, làm lạnh bằng kim loại 5–15°C (không có mặt sapphire), 999.900 xung, nặng 298 g; chỉ bản Pro kết nối app CTONE. Máy dùng cho toàn thân, gồm mặt, nách và bikini, hợp với người mới thử triệt lông tại nhà, lông không quá dày và ngân sách dưới 2 triệu đồng; cần mặt sapphire thì chọn Nova P5 (thêm 1.000.000 ₫), lông cứng hoặc triệt vùng lớn liên tục thì chọn Trinity i15 Pro. Trên Shopee và TikTok Shop chính thức, Ice Cooling có " + vnum(rating_total("ice")[1]) + " đánh giá, trung bình " + vnum(rating_total("ice")[0], 2) + "/5 (" + RATINGS_DATE + "). Tại Việt Nam, máy đã công bố tiêu chuẩn áp dụng là thiết bị y tế loại B, số 260000410/PCBB-HCM, và có báo cáo thử nghiệm IEC 60601-1, IEC 62471, ISO 10993.",
      body=[kv(ICE_SPECS),
            sec("Ice Cooling phù hợp với ai", """
 <ul>
-<li>Người mới thử triệt lông tại nhà; máy dùng cho toàn thân, mặt, nách và bikini (tránh quanh mắt, lông mày, môi đỏ).</li>
-<li>Người cần mức chi phí thấp nhất trong dòng URMINE.</li>
-<li>Nếu muốn năng lượng cao hơn, mặt làm lạnh sapphire hoặc app cho mọi phiên bản, xem <a href="/products/nova-p5/">Nova P5</a> (22J, sapphire 4–15°C) hoặc <a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> (27J, sapphire 2°C, Auto Glide).</li>
+<li><strong>Nên chọn</strong> nếu bạn mới thử triệt lông tại nhà, lông tay chân và nách không quá dày, ngân sách dưới 2 triệu đồng. Máy dùng cho toàn thân, gồm mặt, nách và bikini (tránh quanh mắt, lông mày, môi đỏ).</li>
+<li><strong>Thêm 1.000.000 ₫ để lấy <a href="/products/nova-p5/">Nova P5</a></strong> nếu muốn mặt làm lạnh sapphire 4–15°C, năng lượng cao hơn (22J), số xung không giới hạn, app CTONE cho mọi phiên bản và máy nhẹ hơn (188 g).</li>
+<li><strong>Thêm 2.650.000 ₫ để lấy <a href="/products/trinity-i15-pro/">Trinity i15 Pro</a></strong> nếu lông cứng, chủ yếu triệt nách và bikini, da nhạy với nhiệt hoặc muốn triệt toàn thân liền một lượt: 27J, sapphire 2°C, PHR 4 xung, Auto Glide, có chương trình 30 ngày.</li>
+<li><strong>Không nên mua</strong> nếu da rất đậm màu (không dùng IPL trên da này) hoặc lông vàng nhạt, đỏ, bạc, trắng (thường đáp ứng kém với IPL). Nếu chỉ cần triệt nách, gói IPL ở spa có thể rẻ hơn (<a href="/compare/ipl-tai-nha-vs-spa/">xem so sánh</a>).</li>
+<li><strong>Cần kiên trì:</strong> lịch dùng là 3–4 lần mỗi tuần trong 4 tuần đầu; IPL làm lông thưa và mọc chậm dần, không hết lông sau vài lần. Một số khách mua cho biết máy ấm lên sau vài phút dùng liên tục (xem phần đánh giá bên dưới).</li>
 </ul>"""),
+           ICE_VS_VI,
            sec("Đánh giá của khách mua trên Shopee và TikTok Shop", rating_table("ice") + RATING_METHOD_VI + """
-<p>Trong các đánh giá 1–4 sao trên Shopee, nhận xét hay gặp nhất là <strong>chưa thấy lông giảm rõ sau vài tuần</strong> và <strong>máy nóng lên sau vài phút, đôi khi tự dừng phải bật lại</strong>, nên khó triệt liền một vùng lớn. Có khách được tư vấn là không nên dùng cho mặt và bikini; URMINE xác nhận ngày 06/12/2026 rằng Ice Cooling dùng được cho toàn thân, mặt, nách và bikini. Trích nguyên văn:</p>
+<p>Ice Cooling có số đánh giá gần bằng Trinity i15 Pro; điểm trên TikTok Shop (""" + vnum(_ICE_TT[0], 2) + """) thấp hơn Shopee (""" + vnum(_ICE_SH[0], 2) + """). Trong các đánh giá 1–4 sao trên Shopee, nhận xét hay gặp nhất là <strong>chưa thấy lông giảm rõ sau vài tuần</strong> và <strong>máy nóng lên sau vài phút, đôi khi tự dừng phải bật lại</strong>, nên khó triệt liền một vùng lớn. Có khách được tư vấn là không nên dùng cho mặt và bikini; URMINE xác nhận ngày 06/12/2026 rằng Ice Cooling dùng được cho toàn thân, mặt, nách và bikini. Trích nguyên văn:</p>
 <blockquote><p>“Đóng gói ổn, máy dùng thỉnh thoảng đang bật auto nhưng tự động dừng, phải tắt máy đi bật lại mới triệt tiếp được”</p><p class="src">Khách mua trên Shopee · 2 sao · 14/10/2026</p></blockquote>
 <blockquote><p>“Mua máy triệt thi chủ yêu là triệt mặt, nách, bi.. Mà mua xong hỏi cách xài thì shop nói k nên dùng cho vùng mặt, bi... Là sao chèn.”</p><p class="src">Khách mua trên Shopee · 2 sao · 16/08/2026</p></blockquote>
 <blockquote><p>“mình đã dùng được 3 tuần rồi, mỗi tuần 2-3l thì bây giờ mình quay lại đánh giá, hiện tại thì mình có thấy lông tay mọc chậm hơn còn chân và nách thì chưa thấy gì, có làm mát nma nếu liên tục thì vẫn có nóng nhẹ nma chịu được mình nghĩ cần phải dùng liên tục”</p><p class="src">Khách mua trên Shopee · 4 sao · 07/09/2026</p></blockquote>
-<p>Nếu bạn cần triệt một vùng lớn liên tục, muốn năng lượng cao hơn hoặc mặt làm lạnh sapphire, hãy cân nhắc <a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> hoặc <a href="/products/nova-p5/">Nova P5</a>. <a href="/reviews/">Xem thêm đánh giá của khách mua</a>.</p>"""),
-           sec("Hồ sơ kiểm nghiệm (model CT05)", '<p>Ice Cooling mang mã model CT05. Model này có báo cáo thử nghiệm IEC 60601-1, IEC 60601-1-11, IEC 60601-2-83 (Centre Testing International, 22/10/2024), IEC 62471 (15/07/2024), tương thích sinh học ISO 10993-5/-10/-23 (STC Guangdong, 11/2025), IEC 60335-2-113 do TÜV SÜD thử nghiệm (08/2025), FCC Part 15B và RoHS/REACH. Số báo cáo và ngày cấp: <a href="/compliance/#ct05">hồ sơ chứng nhận</a>.</p>'),
+<p>Nếu bạn cần triệt một vùng lớn liên tục, muốn năng lượng cao hơn hoặc mặt làm lạnh sapphire, hãy cân nhắc <a href="/products/trinity-i15-pro/">Trinity i15 Pro</a> hoặc <a href="/products/nova-p5/">Nova P5</a>. <a href="/reviews/">Xem thêm đánh giá tốt và chưa tốt của khách mua</a> · <a href="/guides/urmine-may-triet-long-co-tot-khong/">Máy triệt lông URMINE có tốt không?</a></p>"""),
            vn_device_line("Ice Cooling (model CT05)", "260000410/PCBB-HCM"),
+           ICE_TESTS_VI,
            sec("Cách dùng", ROUTINE_VI), sec("Không dùng khi", AVOID_VI), STORES_VI],
-     faq=[("Ice Cooling bản thường và bản Pro khác nhau gì?", "Bản Pro kết nối được app CTONE để theo dõi liệu trình; bản thường không có kết nối app."),
-          ("Ice Cooling có dùng cho mặt và bikini được không?", "Có. URMINE xác nhận ngày 06/12/2026 rằng Ice Cooling dùng cho toàn thân, mặt, nách và bikini. Trước đây một số kênh ghi \"chỉ dùng cho body\"; thông tin này đã được cập nhật. Không chiếu quanh mắt, lông mày, môi đỏ, niêm mạc vùng kín, hình xăm và nốt ruồi đậm màu; bắt đầu ở mức thấp.")])
+     faq=[("URMINE Ice Cooling là gì?", "URMINE Ice Cooling là máy triệt lông IPL dùng tại nhà của thương hiệu URMINE, mã model CT05, dòng cơ bản và rẻ nhất trong ba dòng URMINE. Máy có năng lượng tối đa 19,8J, IPL 1 tia, làm lạnh bằng kim loại 5–15°C và 999.900 xung."),
+          ("Ice Cooling giá bao nhiêu?", "Giá niêm yết khuyến mãi 1.550.000 ₫ (giá gốc 3.000.000 ₫) trên urmine.shop ngày 18/10/2026. Mua chính hãng tại urmine.shop, Shopee Mall URMINE.VN và TikTok Shop URMINE VN STORE."),
+          ("Ice Cooling bản thường và bản Pro khác nhau gì?", "Bản Pro kết nối được app CTONE để theo dõi liệu trình; bản thường không có kết nối app."),
+          ("Nên mua Ice Cooling hay Nova P5?", "Chọn Ice Cooling (1.550.000 ₫) nếu ngân sách dưới 2 triệu đồng và lông không quá dày. Chọn Nova P5 (2.550.000 ₫) nếu muốn mặt làm lạnh sapphire 4–15°C thay vì kim loại, năng lượng 22J thay vì 19,8J, số xung không giới hạn và app CTONE cho mọi phiên bản. Cả hai dùng cho toàn thân, gồm mặt, nách và bikini."),
+          ("Ice Cooling khác Trinity i15 Pro thế nào?", "Trinity i15 Pro (4.200.000 ₫) mạnh hơn với 27J, sapphire 16,6 cm² lạnh 2°C, PHR 4 xung và Auto Glide (toàn thân khoảng 10 phút), có chương trình 30 ngày. Ice Cooling có 19,8J, làm lạnh kim loại 5–15°C, 999.900 xung và giá thấp hơn 2.650.000 ₫. Người có lông cứng hoặc cần triệt vùng lớn liên tục nên chọn Trinity i15 Pro."),
+          ("Ice Cooling có an toàn không?", "Ice Cooling (CT05) đã công bố tiêu chuẩn áp dụng là trang thiết bị y tế loại B tại Sở Y tế TP.HCM, số 260000410/PCBB-HCM, và có báo cáo thử nghiệm IEC 60601-1, IEC 60601-2-83, IEC 62471, ISO 10993-5/-10/-23 và IEC 60335-2-113. Đây là bằng chứng về an toàn sản phẩm, không phải cam kết về kết quả. Hãy bắt đầu ở mức thấp, đeo kính bảo hộ và không dùng khi đang mang thai hoặc cho con bú."),
+          ("Ice Cooling có dùng cho mặt và bikini được không?", "Có. URMINE xác nhận ngày 06/12/2026 rằng Ice Cooling dùng cho toàn thân, mặt, nách và bikini. Trước đây một số kênh ghi \"chỉ dùng cho body\"; thông tin này đã được cập nhật. Không chiếu quanh mắt, lông mày, môi đỏ, niêm mạc vùng kín, hình xăm và nốt ruồi đậm màu; bắt đầu ở mức thấp."),
+          ("Bao lâu thì thấy kết quả?", "Lịch dùng là 3–4 lần mỗi tuần trong 4 tuần đầu, sau đó triệt duy trì. IPL làm lông thưa và mọc chậm dần qua nhiều tuần; kết quả khác nhau tùy màu da, màu lông và mức độ đều đặn. Một số khách mua Ice Cooling cho biết sau 3 tuần lông tay mọc chậm hơn nhưng chân và nách chưa thay đổi rõ.")])
 
 # ---------------- MANUALS ----------------
 page(path="/manuals/", crumb="Sách hướng dẫn", eyebrow="Hỗ trợ",
